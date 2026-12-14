@@ -85,8 +85,8 @@
         "label": "Chemical and Products Database v1",
         "type": "federal",
         "shortDescription": "Chemicals contained in the EPA's Chemical and Products Database: Version 1 (original release February 14th 2017)\r\n\r\n",
-        "longDescription": "This is a list of chemicals reported in the EPA's Chemical and Products Database Version 1 from the supplementary info file associated with the Nature Scientific Data article <a href='here' target='_blank'>https://www.nature.com/articles/sdata2018125<\/a> (original release February 14th 2017).",
-        "chemicalCount": 45381,
+        "longDescription": "This is a list of chemicals reported in the EPA's Chemical and Products Database Version 1 from the supplementary info file associated with the Nature Scientific Data article <a href='https://www.nature.com/articles/sdata2018125' target='_blank'>here<\/a> (original release February 14th 2017).",
+        "chemicalCount": 45382,
         "updatedAt": "2025-10-28T09:53:21Z"
     },
     {
@@ -176,7 +176,7 @@
         "type": "federal",
         "shortDescription": "The Substance Registry Services (SRS) is an EPA resource for information about chemicals, biological organisms, and other substances tracked or regulated by EPA. (Updated January 2023)",
         "longDescription": "Substance Registry Services (SRS) is the Environmental Protection Agency's (EPA) central system for information about substances that are tracked or regulated by EPA or other sources. It is the authoritative resource for basic information about chemicals, biological organisms, and other substances of interest to EPA and its state and tribal partners.\r\n\r\nThe SRS makes it possible to identify which EPA data systems, environmental statutes, or other sources have information about a substance and which synonym is used by that system or statute. It becomes possible therefore to map substance data across EPA programs regardless of synonym.\r\n\r\nThe system provides a common basis for identification of, and information about:\r\n\r\nChemicals\r\nBiological organisms\r\nPhysical properties\r\nMiscellaneous objects\r\n\r\n(Updated January 2023)",
-        "chemicalCount": 93691,
+        "chemicalCount": 93694,
         "updatedAt": "2023-04-16T18:58:49Z"
     },
     {
@@ -226,7 +226,7 @@
         "type": "federal",
         "shortDescription": "FDA’s Global Substance Registration System Unique Ingredient Identifiers (UNIIs) file: April 12th 2021 download subset of chemicals with CASRN and/or structure SMILES",
         "longDescription": "FDA’s Global Substance Registration System Unique Ingredient Identifiers (UNIIs) file: April 12th 2021 download subset of chemicals with CASRN and/or structure SMILES\r\n\r\nTo this end, FDA’s Health Informatics team, NIH's National Center for Advancing Translational Sciences (NCATS), and the European Medicines Agency (EMA) have collaborated to create a Global Substance Registration System (GSRS) that will enable the efficient and accurate exchange of information on what substances are in regulated products.\r\n\r\nInstead of relying on names--which vary across regulatory domains, countries, and regions—the GSRS knowledge base makes it possible for substances to be defined by standardized, scientific descriptions. It classifies substances as chemical, protein, nucleic acid, polymer, structurally diverse, or mixture as detailed in the ISO 11238  (International Organization for Standardization)  and ISO DTS 19844. FDA’s GSRS generates Unique Ingredient Identifiers (UNIIs) used in electronic listings.",
-        "chemicalCount": 61139,
+        "chemicalCount": 61146,
         "updatedAt": "2023-12-30T11:52:55Z"
     },
     {
@@ -335,7 +335,7 @@
         "label": "TOX21SL: Tox21 Screening Library",
         "type": "federal",
         "shortDescription": "TOX21SL is list of unique substances comprising the screening library for the Tox21 program, a multi-federal agency collaborative among the US EPA, NIH/NTP, NIH/NCATS, and the US FDA.",
-        "longDescription": "TOX21SL is a list of unique DSSTox substances comprising the original screening library for the Tox21 program, a multi-federal agency collaborative among US EPA, the National Institutes of Health (NIH) National Toxicology Program (NTP) and National Center for Advances in Translational Science (NCATS), and the US Food and Drug Administration (FDA). EPA, NTP and NCATS partners contributed approximately equal size inventories to the library, whereas FDA contributed a small set of drugs. EPA’s contribution to the original TOX21SL fully covered its ToxCast inventory, so retains significant overlap with the current ToxCast HTS inventory (<a href=https://comptox.epa.gov/dashboard/chemical_lists/toxcast”target=”_blank”>TOXCAST<\/a>). The NTP contribution was drawn from the NTP bioassay and research testing programs of chemicals of interest to environmental toxicology, and the NCATS contribution consisted primarily of marketed drugs. Tox21 compounds were selected based on a wide range of criteria, including, but not limited to: environmental hazard or exposure concern based on production volume (industrial chemicals) or occurrence data, availability of animal toxicity study data, food-additives, fragrances, toxicity reference chemicals, and drugs or known bioactive compounds. Chemicals in the original Tox21 program underwent screening at the intramural NCATS robotics testing facility. All HTS assay data generated in association with the Tox21 program are publicly available through PubChem (https://pubchem.ncbi.nlm.nih.gov/), as are the analytical chemistry quality control (QC) summary records generated in association with the Tox21 testing program. Tox21 assay data are also included in EPA’s ToxCast data downloads (<a href='https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data' target='_blank'>https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data)<\/a>.<br/><br/>For current information on the Tox21 program, see \r\n<a href='https://tox21.gov/page/home' target='_blank'>https://tox21.gov/page/home<\/a><br/><br/>\r\nUpdate (Nov 20, 2018):<br/><br/>The following publication coauthored by Tox21 Federal Partner Leads lays out a strategic and operational plan for the Tox21 program from 2018 onward:  <a href='https://www.ncbi.nlm.nih.gov/pubmed/29529324' target='_blank'>https://www.ncbi.nlm.nih.gov/pubmed/29529324)<\/a><br>  \r\nThe plan articulates areas of focused scientific investment, both in chemical and biological space, to which new Tox21 cross-partner projects will be directed. In keeping with the new strategic plan, the Tox21 testing library moving forward is being consolidated under EPA chemical management and includes the full, currently available EPA ToxCast chemical library as well as approx. 1300 newly added chemicals provided by the NTP that were in the original TOX21SL library. The full chemical library available to the Tox21 cross-partner projects as DMSO solutions currently exceeds 6400 chemicals, of which nearly 6000 were included in the original TOX21SL library. A snapshot of this active plating library list (dated 11/21/2018) can be accessed at <a href='https://comptox.epa.gov/dashboard/chemical_lists/epacheminv_avail' target='_blank'>EPACHEMINV_AVAIL<\/a>.\r\n\r\n ",
+        "longDescription": "TOX21SL is a list of unique DSSTox substances comprising the original screening library for the Tox21 program, a multi-federal agency collaborative among US EPA, the National Institutes of Health (NIH) National Toxicology Program (NTP) and National Center for Advances in Translational Science (NCATS), and the US Food and Drug Administration (FDA). EPA, NTP and NCATS partners contributed approximately equal size inventories to the library, whereas FDA contributed a small set of drugs. EPA’s contribution to the original TOX21SL fully covered its ToxCast inventory, so retains significant overlap with the current ToxCast HTS inventory (<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast' target='_blank'>TOXCAST<\/a>). The NTP contribution was drawn from the NTP bioassay and research testing programs of chemicals of interest to environmental toxicology, and the NCATS contribution consisted primarily of marketed drugs. Tox21 compounds were selected based on a wide range of criteria, including, but not limited to: environmental hazard or exposure concern based on production volume (industrial chemicals) or occurrence data, availability of animal toxicity study data, food-additives, fragrances, toxicity reference chemicals, and drugs or known bioactive compounds. Chemicals in the original Tox21 program underwent screening at the intramural NCATS robotics testing facility. All HTS assay data generated in association with the Tox21 program are publicly available through PubChem (https://pubchem.ncbi.nlm.nih.gov/), as are the analytical chemistry quality control (QC) summary records generated in association with the Tox21 testing program. Tox21 assay data are also included in EPA’s ToxCast data downloads (<a href='https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data' target='_blank'>https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data)<\/a>.<br/><br/>For current information on the Tox21 program, see \r\n<a href='https://tox21.gov/page/home' target='_blank'>https://tox21.gov/page/home<\/a><br/><br/>\r\nUpdate (Nov 20, 2018):<br/><br/>The following publication coauthored by Tox21 Federal Partner Leads lays out a strategic and operational plan for the Tox21 program from 2018 onward:  <a href='https://www.ncbi.nlm.nih.gov/pubmed/29529324' target='_blank'>https://www.ncbi.nlm.nih.gov/pubmed/29529324)<\/a><br>  \r\nThe plan articulates areas of focused scientific investment, both in chemical and biological space, to which new Tox21 cross-partner projects will be directed. In keeping with the new strategic plan, the Tox21 testing library moving forward is being consolidated under EPA chemical management and includes the full, currently available EPA ToxCast chemical library as well as approx. 1300 newly added chemicals provided by the NTP that were in the original TOX21SL library. The full chemical library available to the Tox21 cross-partner projects as DMSO solutions currently exceeds 6400 chemicals, of which nearly 6000 were included in the original TOX21SL library. A snapshot of this active plating library list (dated 11/21/2018) can be accessed at <a href='https://comptox.epa.gov/dashboard/chemical_lists/epacheminv_avail' target='_blank'>EPACHEMINV_AVAIL<\/a>.",
         "chemicalCount": 8947,
         "updatedAt": "2018-11-23T20:53:50Z"
     },
@@ -345,9 +345,9 @@
         "label": "TOXCAST is the complete list of chemicals having undergone some level of screening in EPA's ToxCast research program since 2007 (last updated 4/11/2017); sublists included.",
         "type": "federal",
         "shortDescription": "TOXCAST is the complete list of chemicals having undergone some level of screening in EPA's ToxCast research program since 2007 (last updated 4/11/2017); sublists included.",
-        "longDescription": "TOXCAST consists of the full list of chemicals having undergone some level of screening in EPA's ToxCast research program from 2007 to the present (last updated 4/11/2017). The list includes all chemicals available for current Phase III testing, as well as discontinued chemicals that underwent limited screening in earlier Phases I and II of the ToxCast program. Discontinued chemicals includes those that were depleted and could not be reprocured (cost, availability), and those discontinued for other reasons (e.g., limited solubility, instability, volatility). TOXCAST also includes EPA’s full, plated contribution of nearly 4000 unique chemicals to the multi-federal agency Tox21 program (<a href=https://comptox.epa.gov/dashboard/chemical_lists/tox21sl”target=”_blank”>TOX21SL<\/a>). A publication detailing the construction and composition of the ToxCast inventory (Richard et al., Chem. Res. Toxicol. 2016) can be freely downloaded from: <a href='http://pubs.acs.org/doi/abs/10.1021/acs.chemrestox.6b00135' target='_blank'>http://pubs.acs.org/doi/abs/10.1021/acs.chemrestox.6b00135<\/a> <br/> <br/>\r\n\r\nRelated sublists: <br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_phaseI' target='_blank'>TOXCAST_PhaseI: <\/a> … 310 chemicals (mostly pesticides) screened in Phase I of the ToxCast program (ph1v1 subset)<br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_phaseII' target='_blank'>TOXCAST_PhaseII: <\/a> … 1800 chemicals screened in Phase II of the ToxCast program, consisting of TOXCAST_ph1v2, ph2 and e1k sublists<br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_phaseIII' target='_blank'>TOXCAST_PhaseIII: <\/a>… 4584 chemicals available for screening in the current Phase III of the ToxCast program (as of 4/11/2017) <br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_ph1v2' target='_blank'>TOXCAST_ph1v2: <\/a>… 293 chemicals representing reprocured subset of Phase I (ph1v1) moved into Phase II testing<br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_ph2' target='_blank'>TOXCAST_ph2: <\/a>… 768 chemicals added in Phase II of the ToxCast program to increase chemical diversity and coverage of chemicals of concern to EPA programs<br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_e1k' target='_blank'>TOXCAST_e1k: <\/a>… 799 chemicals added in Phase II of the ToxCast program that were selected for screening in endocrine-related assays<br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_ph3' target='_blank'>TOXCAST_ph3: <\/a>… 2678 chemicals added in the most recent, ongoing Phase III of the ToxCast program (current as of 4/11/2017)<br/><br/>\r\n\r\n\r\nFor more information on EPA’s ToxCast program, see:\r\n<a href='https://www.epa.gov/chemical-research/toxicity-forecasting' target='_blank'>https://www.epa.gov/chemical-research/toxicity-forecasting<\/a><br/><br/>\r\n\r\n\r\nTo access the ToxCast HTS data within the EPA ToxCast Dashboard, see:\r\n<a href='https://www.epa.gov/chemical-research/toxcast-dashboard' target='_blank'>https://www.epa.gov/chemical-research/toxcast-dashboard <\/a><br/><br/>\r\n",
+        "longDescription": "TOXCAST consists of the full list of chemicals having undergone some level of screening in EPA's ToxCast research program from 2007 to the present (last updated 4/11/2017). The list includes all chemicals available for current Phase III testing, as well as discontinued chemicals that underwent limited screening in earlier Phases I and II of the ToxCast program. Discontinued chemicals includes those that were depleted and could not be reprocured (cost, availability), and those discontinued for other reasons (e.g., limited solubility, instability, volatility). TOXCAST also includes EPA’s full, plated contribution of nearly 4000 unique chemicals to the multi-federal agency Tox21 program (<a href='https://comptox.epa.gov/dashboard/chemical_lists/tox21sl' target='_blank'>TOX21SL<\/a>). A publication detailing the construction and composition of the ToxCast inventory (Richard et al., Chem. Res. Toxicol. 2016) can be freely downloaded from: <a href='http://pubs.acs.org/doi/abs/10.1021/acs.chemrestox.6b00135' target='_blank'>http://pubs.acs.org/doi/abs/10.1021/acs.chemrestox.6b00135<\/a> <br/> <br/>\r\n\r\nRelated sublists: <br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_phaseI' target='_blank'>TOXCAST_PhaseI: <\/a> … 310 chemicals (mostly pesticides) screened in Phase I of the ToxCast program (ph1v1 subset)<br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_phaseII' target='_blank'>TOXCAST_PhaseII: <\/a> … 1800 chemicals screened in Phase II of the ToxCast program, consisting of TOXCAST_ph1v2, ph2 and e1k sublists<br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_phaseIII' target='_blank'>TOXCAST_PhaseIII: <\/a>… 4584 chemicals available for screening in the current Phase III of the ToxCast program (as of 4/11/2017) <br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_ph1v2' target='_blank'>TOXCAST_ph1v2: <\/a>… 293 chemicals representing reprocured subset of Phase I (ph1v1) moved into Phase II testing<br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_ph2' target='_blank'>TOXCAST_ph2: <\/a>… 768 chemicals added in Phase II of the ToxCast program to increase chemical diversity and coverage of chemicals of concern to EPA programs<br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_e1k' target='_blank'>TOXCAST_e1k: <\/a>… 799 chemicals added in Phase II of the ToxCast program that were selected for screening in endocrine-related assays<br/><br/>\r\n\r\n<a href='https://comptox.epa.gov/dashboard/chemical_lists/toxcast_ph3' target='_blank'>TOXCAST_ph3: <\/a>… 2678 chemicals added in the most recent, ongoing Phase III of the ToxCast program (current as of 4/11/2017)<br/><br/>\r\n\r\n\r\nFor more information on EPA’s ToxCast program, see:\r\n<a href='https://www.epa.gov/chemical-research/toxicity-forecasting' target='_blank'>https://www.epa.gov/chemical-research/toxicity-forecasting<\/a><br/><br/>",
         "chemicalCount": 4746,
-        "updatedAt": "2025-09-10T08:29:11Z"
+        "updatedAt": "2026-07-08T12:09:19Z"
     },
     {
         "id": 177,
@@ -596,7 +596,7 @@
         "type": "international",
         "shortDescription": "European INventory of Existing Commercial chemical Substances",
         "longDescription": "In the EU regulatory framework, Existing Chemical substances are those substances listed in EINECS (European INventory of Existing Commercial chemical Substances), an inventory of substances that were deemed to be on the European Community market between 1 January 1971 and 18 September 1981. EINECS was drawn up by the European Commission in the application of Article 13 of Directive 67/548/EEC, as amended by Directive 79/831/EEC, and in accordance with the detailed provisions of Commission Decision 81/437/EEC. In 1993 the Council adopted Council Regulation (EEC) 793/93, more commonly known as the ESR (Existing Substances Regulation), thereby introducing a comprehensive framework for the evaluation and control of existing chemical substances",
-        "chemicalCount": 37680,
+        "chemicalCount": 37682,
         "updatedAt": "2024-10-14T23:34:49Z"
     },
     {
@@ -608,16 +608,6 @@
         "longDescription": "The annually updated List of MAK and BAT Values contains in summary the threshold limit values suggested by the Commission, along with classifications and other designations for around 1000 substances found at the workplace. It forms the scientific basis for the legislation governing occupational health and safety in Germany and beyond. In addition to the MAK values of its title (that is, the amounts of a substance that as gas, vapor or aerosol in the workplace air do not lead – according to present knowledge – to damage to the health even after long-term exposure), there is also information as to whether substances are carcinogenic, cause damage to germ cells or the developing child during pregnancy, lead to sensitization of the skin or airways or are absorbed through the skin. It also lists the concentration of a substance in the body that does not cause damage to the health in humans (BAT values). In addition it describes the Biologische Leitwerte (BLW), exposure equivalents for carcinogenic substances (EKA) and the biological reference values (BAR). This is <a href='https://series.publisso.de/sites/default/files/documents/series/mak/lmbv/Vol2024/Iss2/Doc002/mbwl_2024_eng.pdf' target='_blank'>Report 60, 2024<\/a>.",
         "chemicalCount": 1197,
         "updatedAt": "2025-02-13T18:00:20Z"
-    },
-    {
-        "id": 660,
-        "listName": "REACH2017",
-        "label": "NORMAN: REACH Chemicals List Provided to NORMAN Network",
-        "type": "international",
-        "shortDescription": "This REACH list of 57760 REACH chemicals from the <a href='https://www.norman-network.com/?q=suspect-list-exchange' target='_blank'>NORMAN Suspect List Exchange<\/a>",
-        "longDescription": "A REACH list of >68,600 REACH chemicals from the <a href='https://www.norman-network.com/?q=suspect-list-exchange' target='_blank'>NORMAN Suspect List Exchange<\/a> includes InChIKeys and spectral information, was provided by N. Alygizakis and J. Slobodnik (Environmental Institute at the University of Athens) and has been mapped to DTXSIDs by CAS Registry Number only (by E. Schymanski) for inclusion on the Dashboard. The total mappings is ~ 57760. Other REACH lists are undergoing curation by the Dashboard team and will be available in due course.",
-        "chemicalCount": 57757,
-        "updatedAt": "2020-06-05T15:18:04Z"
     },
     {
         "id": 1678,
@@ -686,7 +676,7 @@
         "type": "other",
         "shortDescription": "Chemicals identified as part of the blood exposome",
         "longDescription": "Barupal et al report on <a href='https://doi.org/10.1289/EHP4713' target='_blank'>Generating the Blood Exposome Database Using a Comprehensive Text Mining and Database Fusion Approach<\/a>. The database can be used for prioritizing chemicals for systematic reviews, developing target assays in exposome research, identifying compounds in untargeted mass spectrometry, and biological interpretation in metabolomics data. (Last remapped November 10th 2024)",
-        "chemicalCount": 32048,
+        "chemicalCount": 32087,
         "updatedAt": "2025-12-15T07:53:23Z"
     },
     {
@@ -746,7 +736,7 @@
         "type": "other",
         "shortDescription": "CERAPP uses predictive computational models trained on HTS data to evaluate thousands of chemicals for ER-related activity.",
         "longDescription": "CERAPP (Collaborative Estrogen Receptor Activity Prediction Project) is a large-scale modeling project demonstrate the efficacy of using predictive computational models trained on high-throughput screening data to evaluate thousands of chemicals for ER-related activity and prioritize them for further testing. CERAPP combined multiple models developed in collaboration with 17 groups in the United States and Europe to predict ER activity of a common set of 32,464 chemical structures. Quantitative structure–activity relationship models and docking approaches were employed, mostly using a common training set of 1,677 chemical structures provided by the U.S. EPA, to build a total of 40 categorical and 8 continuous models for binding, agonist, and antagonist ER activity. All predictions were evaluated on a set of 7,522 chemicals curated from the literature. To overcome the limitations of single models, a consensus was built by weighting models on scores based on their evaluated accuracies. The work is described in this peer-reviewed publication: <a href='https://ehp.niehs.nih.gov/doi/10.1289/ehp.1510267' target='_blank'>https://ehp.niehs.nih.gov/doi/10.1289/ehp.1510267<\/a>",
-        "chemicalCount": 26864,
+        "chemicalCount": 26905,
         "updatedAt": "2025-11-18T08:03:34Z"
     },
     {
@@ -846,7 +836,7 @@
         "type": "other",
         "shortDescription": "CTD is a robust, publicly available database that aims to advance understanding about how environmental exposures affect human health.",
         "longDescription": "CTD is a robust, publicly available database that aims to advance understanding about how environmental exposures affect human health. It provides manually curated information about chemical–gene/protein interactions, chemical–disease and gene–disease relationships. These data are integrated with functional and pathway data to aid in development of hypotheses about the mechanisms underlying environmentally influenced diseases.",
-        "chemicalCount": 56603,
+        "chemicalCount": 56605,
         "updatedAt": "2024-05-06T13:53:36Z"
     },
     {
@@ -1000,16 +990,6 @@
         "updatedAt": "2020-04-21T13:48:11Z"
     },
     {
-        "id": 571,
-        "listName": "EXPOSOMEXPL",
-        "label": "NORMAN:Exposome-Explorer",
-        "type": "other",
-        "shortDescription": "Exposome-Explorer: Biomarkers of exposure to environmental risk factors for diseases",
-        "longDescription": "<a href='http://exposome-explorer.iarc.fr/' target='_blank'>Exposome-Explorer<\/a>is a database dedicated to biomarkers of exposure to environmental risk factors for diseases. It contains detailed information on the nature of biomarkers, populations and subjects in which biomarkers have been measured, samples analysed, methods used for biomarker analyses, concentrations in biospecimens, correlations with external exposure measurements, and biological reproducibility over time. This list contains mappings to all discrete chemicals in the Exposome-Explorer. The methods are detailed in <a href='http://doi.org/10.1093/nar/gkw980' target='_blank'>Neveu et al 2017<\/a>.\r\n\r\n\r\n",
-        "chemicalCount": 440,
-        "updatedAt": "2022-06-28T18:56:41Z"
-    },
-    {
         "id": 798,
         "listName": "EXTRACTPIPES",
         "label": "EXTRACTABLES:Leachable Chemical Substances from Common Drinking Water Piping Materials",
@@ -1090,16 +1070,6 @@
         "updatedAt": "2025-11-17T13:18:47Z"
     },
     {
-        "id": 557,
-        "listName": "HDXNOEX",
-        "label": "NORMAN|MASSPECDB: Hydrogen Deuterium Exchange Standard Set - No Exchange",
-        "type": "other",
-        "shortDescription": "Environmental standard set used to investigate hydrogen deuterium exchange in small molecule high resolution mass spectrometry (Ruttkies, Schymanski et al. in prep.)\r\n",
-        "longDescription": "Environmental standard set used to investigate hydrogen deuterium exchange (HDX) in small molecule high resolution mass spectrometry (Ruttkies, Schymanski et al. in prep.). This is a set of all standards under normal chromatographic conditions; those observed under HDX are in the HDXEXCH list.\r\n",
-        "chemicalCount": 765,
-        "updatedAt": "2019-05-06T14:37:18Z"
-    },
-    {
         "id": 2210,
         "listName": "HFRLISTS",
         "label": "Collection of lists related to Hydraulic Fracturing ",
@@ -1160,26 +1130,6 @@
         "updatedAt": "2025-02-03T14:24:36Z"
     },
     {
-        "id": 646,
-        "listName": "INDOORCT16",
-        "label": "MASSPECDB|NORMAN:Indoor Environment Substances from 2016 Collaborative Trial",
-        "type": "other",
-        "shortDescription": "Lists of GC-MS and LC-MS compounds from the Indoor Dust Collaborative Trial",
-        "longDescription": "Lists of GC-MS and LC-MS compounds and DSFP output, plus merged files from the Indoor Dust Collaborative Trial, 2016 provided by Peter Haglund (UMU) and Pawel Rostkowski (NILU). Details in Rostkowski et al. 2019 DOI:<a href='https://link.springer.com/article/10.1007/s00216-019-01615-6' target='_blank'>10.1007/s00216-019-01615-6<\/a>. DTXSIDs mapped by InChIKey. Original file on the <a href='https://www.norman-network.com/?q=suspect-list-exchange' target='_blank'>NORMAN Suspect List Exchange<\/a>.",
-        "chemicalCount": 1499,
-        "updatedAt": "2019-05-06T14:35:01Z"
-    },
-    {
-        "id": 654,
-        "listName": "KEMIWWSUS",
-        "label": "WATER|NORMAN: Wastewater Suspect List based on Swedish Product Data",
-        "type": "other",
-        "shortDescription": "A subset of the prioritized list of 1,123 substances relevant for wastewater based on Swedish product registry data.",
-        "longDescription": "A subset of the prioritized list of 1,123 substances relevant for wastewater based on Swedish product registry data, including scores. Provided to the <a href='https://www.norman-network.com/?q=suspect-list-exchange' target='_blank'>NORMAN Suspect List Exchange<\/a> by Stellan Fischer of the <a href='https://www.kemi.se/en' target='_blank'>Swedish Chemicals Agency<\/a> (KEMI). Mapped to registered DTXSIDs by CAS Registry Number\r\n",
-        "chemicalCount": 991,
-        "updatedAt": "2019-09-20T14:26:30Z"
-    },
-    {
         "id": 688,
         "listName": "LEACHABLESPCDL",
         "label": "MASSPECDB: Agilent Extractables & Leachables PCDL",
@@ -1198,16 +1148,6 @@
         "longDescription": "This list is based on a thorough review of chemo-analytical studies between 1978 and 2021 to establish an open database of chemicals measured in plastics, the LitChemPlast database. It is based on the article \"LitChemPlast: An Open Database of Chemicals Measured in Plastics\" 10.1021/acs.estlett.4c00355",
         "chemicalCount": 3539,
         "updatedAt": "2024-11-04T19:13:29Z"
-    },
-    {
-        "id": 685,
-        "listName": "LITMINEDNEURO",
-        "label": "NEURO: Neurotoxicants from PubMed",
-        "type": "other",
-        "shortDescription": "Chemicals associated with neurotoxicity via PubMed Literature Mining",
-        "longDescription": "This is a list of chemicals associated with neurotoxicity compiled through automated literature mining of PubMed using MeSH terms and associating these with single chemical substances (where possible). Articles were identified in which a nervous system disease was annotated with the MeSH node C10 with disease subheading “chemically induced” and subheading “toxicity”, “poisoning”, or “adverse effects”.  We identified nervous system diseases through a look-up in the <a href='https://meshb.nlm.nih.gov/treeView' target='_blank'>MeSH tree<\/a>. Nerve diseases caused by trauma and manually identified “common English terms” that could not be associated with any specific chemicals (e.g. “particulate matter”, “contrast media”) were omitted. In total 4,528 chemicals were identified; this list contains 1243 chemicals associated with 5 or more literature references, all of which have been registered in the Dashboard. The details of this work are reported in “<a href='https://doi.org/10.1039/C9EM00068B'target='_blank'>Connecting environmental exposure and neurodegeneration using cheminformatics and high resolution mass spectrometry: potential and challenges<\/a>” by Schymanski et al, DOI: <a href='https://doi.org/10.1039/C9EM00068B'target='_blank'>10.1039/c9em00068b<\/a> \r\n\r\n\r\n",
-        "chemicalCount": 1243,
-        "updatedAt": "2022-10-25T12:24:47Z"
     },
     {
         "id": 444,
@@ -1236,7 +1176,7 @@
         "type": "other",
         "shortDescription": "The Metabolomics Workbench Metabolite Database contains structures and annotations of biologically relevant metabolites.",
         "longDescription": "The <a href='https://www.metabolomicsworkbench.org/databases/index.php' target='_blank'>https://www.metabolomicsworkbench.org/databases/index.php<\/a> contains structures and annotations of biologically relevant metabolites. Data are under constant curation.",
-        "chemicalCount": 32739,
+        "chemicalCount": 32743,
         "updatedAt": "2024-05-06T22:16:44Z"
     },
     {
@@ -1406,7 +1346,7 @@
         "type": "other",
         "shortDescription": "mzCloud is a state of the art mass spectral database that assists analysts in identifying compounds in areas such as life sciences, metabolomics, pharmaceutical research, toxicology, forensic investigations and environmental analysis. (Updated 07/05/2022)",
         "longDescription": "mzCloud is an extensively curated database of high-resolution tandem mass spectra that are arranged into spectral trees. MS/MS and multi-stage MSn spectra were acquired at various collision energies, precursor m/z, and isolation widths using Collision-induced dissociation (CID) and Higher-energy collisional dissociation (HCD). Each raw mass spectrum was filtered and recalibrated giving rise to additional filtered and recalibrated spectral trees that are fully searchable. Besides the experimental and processed data, each database record contains the compound name with synonyms, the chemical structure, computationally and manually annotated fragments (peaks), identified adducts and multiply charged ions, molecular formulas, predicted precursor structures, detailed experimental information, peak accuracies, mass resolution, InChi, InChiKey, and other identifiers. mzCloud is a fully searchable library that allows spectra searches, tree searches, structure and substructure searches, monoisotopic mass searches, peak (m/z) searches, precursor searches, and name searches.(Updated 07/05/2022)",
-        "chemicalCount": 6061,
+        "chemicalCount": 6062,
         "updatedAt": "2023-04-10T09:24:24Z"
     },
     {
@@ -1620,6 +1560,66 @@
         "updatedAt": "2026-01-26T12:17:05Z"
     },
     {
+        "id": 2321,
+        "listName": "S33_SOLUTIONSMLOS",
+        "label": "NORMAN Subject List Exchange List S33: SOLUTIONSMLOS",
+        "type": "other",
+        "shortDescription": "Chemicals used for Modelling in SOLUTIONS\r\n",
+        "longDescription": "SOLUTIONSMLOS contains the chemicals used for modelling in the SOLUTIONS project ( <a href='https://www.solutions-project.eu/' target='_blank'>www.solutions-project.eu<\/a> ), provided by Jaroslav Slobodnik (EI). Dataset DOI: <a href='https://doi.org/10.5281/zenodo.2653022' target='_blank'>10.5281/zenodo.2653022<\/a>. Based on mappings to data in the DSSTox database these may be partial datasets relative to the datasets available on Zenodo.",
+        "chemicalCount": 6236,
+        "updatedAt": "2026-02-15T23:39:16Z"
+    },
+    {
+        "id": 2322,
+        "listName": "S34_EXPOSOMEXPL",
+        "label": "NORMAN Subject List Exchange List S34:  EXPOSOMEXPL",
+        "type": "other",
+        "shortDescription": "Biomarkers from Exposome Explorer",
+        "longDescription": "This is the collection associated with list S34 EXPOSOMEXPL on the NORMAN Suspect List Exchange. <a href='https://www.norman-network.com/nds/SLE/' target='_blank'>https://www.norman-network.com/nds/SLE/<\/a> S34 | EXPOSOMEXPL | Biomarkers from Exposome Explorer Biomarkers The Exposome-Explorer ( http://exposome-explorer.iarc.fr/ ) is dedicated to biomarkers of exposure to environmental risk factors for diseases (Neveu et al 2017, DOI: <a href='https://doi.org/10.1093/nar/gkw980' target='_blank'>10.1093/nar/gkw980<\/a> ). Provided by Reza Salek and Vanessa Neveu (IARC), mapping files to all discrete chemicals by A. Williams/E. Schymanski.\r\n",
+        "chemicalCount": 440,
+        "updatedAt": "2026-02-15T23:49:13Z"
+    },
+    {
+        "id": 2323,
+        "listName": "S35_INDOORCT16",
+        "label": "NORMAN Subject List Exchange List S35: INDOORCT16",
+        "type": "other",
+        "shortDescription": "Indoor Environment Substances from 2016 Collaborative Trial",
+        "longDescription": "Merged files from the NORMAN Indoor Dust Collaborative Trial, 2016 provided by Peter Haglund (UMU) and Pawel Rostkowski (NILU). Details in Rostkowski et al . 2019 DOI: <a href='https://doi.org/10.1007/s00216-019-01615-6' target='_blank'>10.1007/s00216-019-01615-6<\/a> . Dataset DOI: <a href='https://doi.org/10.5281/zenodo.2653206' target='_blank'>10.5281/zenodo.2653206<\/a>.",
+        "chemicalCount": 1897,
+        "updatedAt": "2026-02-15T23:58:41Z"
+    },
+    {
+        "id": 685,
+        "listName": "S37_LITMINEDNEURO",
+        "label": "NORMAN Subject List Exchange List S37 LITMINEDNEURO",
+        "type": "other",
+        "shortDescription": "Neurotoxicants from literature mining PubMed\r\n",
+        "longDescription": "A list of chemicals associated with neurotoxicity compiled through systematic literature mining of PubMed using MeSH terms, compiled by Nancy Baker, Antony Williams (US EPA) and Emma Schymanski (LCSB). Details in Schymanski et al. 2019, <a href='https://doi.org/10.1039/C9EM00068B' target='_blank'>10.1039/C9EM00068B<\/a>. Dataset DOI: <a href='https://doi.org/10.5281/zenodo.2653214' target='_blank'>10.5281/zenodo.2653214<\/a>\r\n\r\n\r\n",
+        "chemicalCount": 1243,
+        "updatedAt": "2026-03-31T00:51:01Z"
+    },
+    {
+        "id": 2337,
+        "listName": "S38_SOLNSLMCTPS",
+        "label": "NORMAN Subject List Exchange List S38: SOLNSLMCTPS",
+        "type": "other",
+        "shortDescription": "SOLUTIONS Predicted Transformation Products by LMC",
+        "longDescription": "Predicted Transformation Products calculated by LMC during the SOLUTIONS project ( <a href='https://www.solutions-project.eu/' target='_blank'>www.solutions-project.eu/<\/a> ), interactive table available from <a href='https://www.normandata.eu/solutions/modelsTransformationProducts.php' target='_blank'>https://www.normandata.eu/solutions/modelsTransformationProducts.php<\/a>. Dataset DOI: <a href='https://doi.org/10.5281/zenodo.2653560' target='_blank'>10.5281/zenodo.2653560<\/a>",
+        "chemicalCount": 3013,
+        "updatedAt": "2026-04-01T20:04:33Z"
+    },
+    {
+        "id": 2338,
+        "listName": "S39_KEMIWWSUS",
+        "label": "NORMAN Subject List Exchange List S39: KEMIWWSUS",
+        "type": "other",
+        "shortDescription": "Wastewater Suspect List based on Swedish Product Data\r\n",
+        "longDescription": "A prioritized list of substances relevant for wastewater based on Swedish product registry data, including scores. Provided by Stellan Fischer, Swedish Chemicals Agency (KEMI). Dataset DOI: <a href='https://doi.org/10.5281/zenodo.2653566' target='_blank'>10.5281/zenodo.2653566<\/a>. \r\n",
+        "chemicalCount": 1090,
+        "updatedAt": "2026-04-01T20:13:32Z"
+    },
+    {
         "id": 2291,
         "listName": "S3_NORMANCT15",
         "label": "NORMAN Subject List Exchange List S3: NORMANCT15",
@@ -1630,6 +1630,16 @@
         "updatedAt": "2026-01-24T09:43:21Z"
     },
     {
+        "id": 557,
+        "listName": "S42_HDXNOEX",
+        "label": "NORMAN Subject List Exchange List S42: HDXNOEX",
+        "type": "other",
+        "shortDescription": "Environmental standard set used to investigate hydrogen deuterium exchange in small molecule high resolution mass spectrometry (Ruttkies, Schymanski et al. in prep.)\r\n",
+        "longDescription": "Environmental standard set used to investigate hydrogen deuterium exchange in small molecule HRMS (Ruttkies et al. 2019, DOI <a href='https://doi.org/10.1007/s00216-019-01885-0' target='_blank'>10.1007/s00216-019-01885-0<\/a> ). The HDXEXCH list on CompTox also contains observed deuterated species. Dataset DOI: <a href='https://doi.org/10.5281/zenodo.2656724' target='_blank'>10.5281/zenodo.2656724<\/a>. This has a partner list of deuterated species, the <a href='https://comptox.epa.gov/dashboard/chemical-lists/HDXEXCH' target='_blank'>HDXEXCH<\/a> kist associated with it that is not part of the NORMAN Suspect List Exchange (as these are not expected to occur in the environment).",
+        "chemicalCount": 765,
+        "updatedAt": "2026-04-01T20:39:27Z"
+    },
+    {
         "id": 1034,
         "listName": "SINLIST",
         "label": "ChemSEC SIN List (Substitute it now)",
@@ -1638,26 +1648,6 @@
         "longDescription": "The ChemSEC SIN List is a list of hazardous chemicals that are used in a wide variety of articles, products and manufacturing processes around the globe. The SIN abbreviation – Substitute It Now – implies that these chemicals should be removed as soon as possible as they pose a threat to human health and the environment.\r\n\r\nThe SIN List is developed by the non-profit ChemSec in close collaboration with scientists and technical experts, as well as an advisory committee of leading environmental, health, consumer organisations. The list is based on credible, publicly available information from existing databases and scientific studies.",
         "chemicalCount": 978,
         "updatedAt": "2021-08-04T22:53:36Z"
-    },
-    {
-        "id": 651,
-        "listName": "SOLNSLMCTPS",
-        "label": "NORMAN: SOLUTIONS Predicted Transformation Products",
-        "type": "other",
-        "shortDescription": "Predicted Transformation Products from the <a href='https://www.solutions-project.eu/' target='_blank'>SOLUTIONS<\/a> project.",
-        "longDescription": "Predicted Transformation Products calculated by LMC during the SOLUTIONS (<a href='https://www.solutions-project.eu/' target='_blank'>www.solutions-project.eu/<\/a>) project, <a href='https://www.normandata.eu/solutions/modelsTransformationProducts.php' target='_blank'>interactive table available here<\/a>. Mapped to registered DTXSIDs by InChIKey.\r\n\r\n",
-        "chemicalCount": 2789,
-        "updatedAt": "2019-04-29T10:14:23Z"
-    },
-    {
-        "id": 644,
-        "listName": "SOLUTIONSMLOS",
-        "label": "NORMAN: Chemicals used for Modelling in the SOLUTIONS Project",
-        "type": "other",
-        "shortDescription": "List containing the 6462 chemicals used for modelling in <a href='www.solutions-project.eu/' target='_blank'>the SOLUTIONS project<\/a>.",
-        "longDescription": "List containing the 6462 chemicals used for modelling in <a href='www.solutions-project.eu/' target='_blank'>the SOLUTIONS project<\/a>, provided by Jaroslav Slobodnik (EI). This list is the subset available on the Dashboard mapped by InChIKey; original file on the <a href='https://www.norman-network.com/?q=suspect-list-exchange' target='_blank'>NORMAN Suspect List Exchange<\/a>.",
-        "chemicalCount": 4751,
-        "updatedAt": "2019-05-03T14:04:21Z"
     },
     {
         "id": 948,
@@ -1735,9 +1725,9 @@
         "label": "EPA ToxCast invitrodb v4.1 (September 2023)",
         "type": "other",
         "shortDescription": "This list of chemicals corresponds to chemicals with bioactivity assay data in EPA's ToxCast Database, referred to as invitrodb (v4.1 public release, September 2023)",
-        "longDescription": "This list of chemicals corresponds to chemicals with bioactivity assay data in EPA's ToxCast Database, referred to as invitrodb (v4.1 public release, Sept 2023). Invitrodb contains data for chemicals in the ToxCast and Tox21 programs, with more information available here. This list is provided as a resource to support the September 2023 version of the bioactivity data in invitrodb v4.1 and can be downloaded and cited as follows: EPA Center for Computational Toxicology and Exposure. (2023). Invitrodb version 4.1 <a href='https://doi.org/10.23645/epacomptox.6062623.v11' target='_blank'>https://doi.org/10.23645/epacomptox.6062623.v11<\/a>. v4.0 was a beta release of invitrodb (DOI: <a href='https://doi.org/10.23645/epacomptox.24132942.v1' target='_blank'>https://doi.org/10.23645/epacomptox.24132942.v1<\/a>)  to accompany <a href='https://doi.org/10.3389/ftox.2023.1275980' target='_blank'>Feshuk et al, 2023<\/a> and includes the same chemicals as the TOXCAST_INVITRODB_v3_5 chemical list.",
+        "longDescription": "This list of chemicals corresponds to chemicals with bioactivity assay data in EPA's ToxCast Database, referred to as invitrodb (v4.1 public release, Sept 2023). Invitrodb contains data for chemicals in the ToxCast and Tox21 programs, with more information <a href='https://www.epa.gov/comptox-tools/exploring-toxcast-data' target='_blank'>available here<\/a>. This list is provided as a resource to support the September 2023 version of the bioactivity data in invitrodb v4.1 and can be downloaded and cited as follows: EPA Center for Computational Toxicology and Exposure. (2023). Invitrodb version 4.1 <a href='https://doi.org/10.23645/epacomptox.6062623.v11' target='_blank'>https://doi.org/10.23645/epacomptox.6062623.v11<\/a>. v4.0 was a beta release of invitrodb (DOI: <a href='https://doi.org/10.23645/epacomptox.24132942.v1' target='_blank'>https://doi.org/10.23645/epacomptox.24132942.v1<\/a>)  to accompany <a href='https://doi.org/10.3389/ftox.2023.1275980' target='_blank'>Feshuk et al, 2023<\/a> and includes the same chemicals as the TOXCAST_INVITRODB_v3_5 chemical list.",
         "chemicalCount": 9559,
-        "updatedAt": "2023-12-13T15:17:37Z"
+        "updatedAt": "2026-05-08T11:37:35Z"
     },
     {
         "id": 1141,
@@ -1755,19 +1745,9 @@
         "label": "NORMAN: REACH Registered Substances Detected in Drinking (DW) or Groundwater (GW)",
         "type": "other",
         "shortDescription": "List of REACH registered substances detected in drinking (DW) or groundwater (GW) that do not meet PMT (Persistent, Mobile and Toxic) criteria ",
-        "longDescription": "A list of REACH registered substances detected in drinking (DW) or groundwater (GW) that do not meet PMT (Persistent, Mobile and Toxic) criteria from NORMAN Suspect List Exchange proposed by the German Environment Agency, UBA, Germany. This list (Lists 5-7) is derived from a research project by the Norwegian Geotechnical Institute (NGI) and couples with UBAPMT (Lists 1-4) in this technical note. provided by Hans Peter Arp, NGI. DOI: <a href='10.5281/zenodo.3637629' target='_blank'>10.5281/zenodo.3637629<\/a>\r\n\r\n",
+        "longDescription": "A list of REACH registered substances detected in drinking (DW) or groundwater (GW) that do not meet PMT (Persistent, Mobile and Toxic) criteria from NORMAN Suspect List Exchange proposed by the German Environment Agency, UBA, Germany. This list (Lists 5-7) is derived from a research project by the Norwegian Geotechnical Institute (NGI) and couples with UBAPMT (Lists 1-4) in this technical note. provided by Hans Peter Arp, NGI. DOI: <a href='https://doi.org/10.5281/zenodo.3637629' target='_blank'>10.5281/zenodo.3637629<\/a>.",
         "chemicalCount": 91,
         "updatedAt": "2020-04-22T08:45:19Z"
-    },
-    {
-        "id": 647,
-        "listName": "UBAPMT",
-        "label": "NORMAN: Potential Persistent, Mobile and Toxic (PMT) substances",
-        "type": "other",
-        "shortDescription": "List of REACH substances that could fulfill proposed (very) Persistent, (very) Mobile and Toxic (PMT/vPvM) criteria",
-        "longDescription": "A list of REACH substances that could fulfil proposed (very) Persistent, (very) Mobile and Toxic (PMT/vPvM) criteria, proposed by the German Environment Agency, UBA, Germany. Derived from a research project by Norwegian Geotechnical Institute (NGI). Updated version provided by Hans Peter Arp, details in <a href='https://www.umweltbundesamt.de/publikationen/reach-improvement-of-guidance-methods-for-the' target='_blank'>this technical note<\/a>.\r\n",
-        "chemicalCount": 310,
-        "updatedAt": "2020-12-16T07:44:31Z"
     },
     {
         "id": 806,
@@ -1806,7 +1786,7 @@
         "type": "other",
         "shortDescription": "Wikipedia includes data for thousands of chemicals. ChemBoxes and DrugBoxes includes data such as CAS Registry Numbers, SMILES and InChIs.",
         "longDescription": "Wikipedia includes data for thousands of chemicals. ChemBoxes and DrugBoxes includes data such as CAS Registry Numbers, SMILES and InChIs. This list is an assembly from various Wikipedia pages and is a list under ongoing curation and expansion (last updated 01/07/2026).",
-        "chemicalCount": 22633,
+        "chemicalCount": 22684,
         "updatedAt": "2026-01-31T21:32:45Z"
     },
     {
@@ -1848,6 +1828,16 @@
         "longDescription": "This is the 2022 Update of the Minnesota Department of Health (MDH) Chemicals of High Concern List. The Toxic Free Kids Program published the fourth update of the Chemicals of High Concern list July 1, 2022. During the 2009 legislative session, the Toxic Free Kids Act (Minn. Stat. 2010 116.9401 – 116.9407), was passed and signed into law by the governor. MDH is required to review and revise the Chemicals of High Concern list at least every three years. A report describing this process as well as public education efforts can be found on the Reports page. The fifth update of the Chemicals of High Concern list is scheduled for July 2025. <br/> <br/>\r\n\r\nThrough the Toxic Free Kids (TFK) program, MDH is working to identify and communicate the potential for hazardous chemical exposures which could be harmful to human health, particularly to vulnerable or susceptible populations, such as children and pregnant women. <br/> <br/>\r\n\r\nURL for original data: <a href='https://www.health.state.mn.us/communities/environment/childenvhealth/tfka/index.html' target='_blank'>https://www.health.state.mn.us/communities/environment/childenvhealth/tfka/index.html<\/a> <br/> <br/>\r\n\r\n(Last updated January 27th 2023) ",
         "chemicalCount": 1727,
         "updatedAt": "2023-01-29T01:58:40Z"
+    },
+    {
+        "id": 2350,
+        "listName": "NYSDECDAR1",
+        "label": "NYS DEC DAR-1 Chemicals",
+        "type": "state",
+        "shortDescription": "These are the chemicals with annual guideline concentrations, short-term guideline concentrations, and/or toxicity classifications in the New York State Department of Environmental Conservation’s Division of Air Resources-1 (DAR-1) ",
+        "longDescription": "These are the chemicals with annual guideline concentrations, short-term guideline concentrations, and/or toxicity classifications in the New York State Department of Environmental Conservation’s Division of Air Resources-1 (DAR-1) guidance document. The name of this guidance document is “<a href='https://extapps.dec.ny.gov/docs/air_pdf/dar1.pdf' target='_blank'>DAR-1: Guidelines for the Evaluation and Control of Ambient Air Contaminants Under 6NYCRR Part 212.<\/a>\"",
+        "chemicalCount": 1698,
+        "updatedAt": "2026-04-28T11:50:53Z"
     },
     {
         "id": 378,

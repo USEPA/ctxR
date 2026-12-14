@@ -600,6 +600,66 @@
         "rank": 9
     },
     {
+        "dtxsid": "DTXSID001538680",
+        "dtxcid": null,
+        "casrn": "114352-06-6",
+        "preferredName": "Rosin, maleated, polymer with diethylene glycol, ethylene glycol, glycerol, isophthalic acid, polyethylene glycol ether with bisphenol A (2:1), rosin and terephthalic acid",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Rosin, maleated, polymer with diethylene glycol, ethylene glycol, glycerol, isophthalic acid, polyethylene glycol ether with bisphenol A (2:1), rosin and terephthalic acid",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID001538709",
+        "dtxcid": null,
+        "casrn": "180898-36-6",
+        "preferredName": "Fatty acids, C18-unsatd., dimers, polymers with acetic acid, bisphenol A, 2,2′-[1,4-butanediylbis(oxymethylene)]bis[oxirane], epichlorohydrin, formaldehyde, glycidyl Ph ether, polyethylenepolyamines and tall-oil fatty acids",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C18-unsatd., dimers, polymers with acetic acid, bisphenol A, 2,2′-[1,4-butanediylbis(oxymethylene)]bis[oxirane], epichlorohydrin, formaldehyde, glycidyl Ph ether, polyethylenepolyamines and tall-oil fatty acids",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID001538785",
+        "dtxcid": null,
+        "casrn": "128824-27-1",
+        "preferredName": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A diglycidyl ether, diethylenetriamine, glycidyl Ph ether, N-(hydroxymethyl)-2-propenamide, polyethylenepolyamines and tall-oil fatty acids",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A diglycidyl ether, diethylenetriamine, glycidyl Ph ether, N-(hydroxymethyl)-2-propenamide, polyethylenepolyamines and tall-oil fatty acids",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID001538923",
+        "dtxcid": null,
+        "casrn": "125408-55-1",
+        "preferredName": "Castor oil, polymer with bisphenol A, p-tert-butylphenol, formaldehyde, glycerol, maleic anhydride, rosin and tung oil",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Castor oil, polymer with bisphenol A, p-tert-butylphenol, formaldehyde, glycerol, maleic anhydride, rosin and tung oil",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID001545582",
+        "dtxcid": null,
+        "casrn": "1883423-01-5",
+        "preferredName": "Fatty acid, tall-oil, polymers with bisphenol A, diethanolamine, N1,N1-dimethyl-1,3-propanediamine, epichlorohydrin, glycidyl neodecanoate and triethylenetetramine, (S)-lactates (salts)",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acid, tall-oil, polymers with bisphenol A, diethanolamine, N1,N1-dimethyl-1,3-propanediamine, epichlorohydrin, glycidyl neodecanoate and triethylenetetramine, (S)-lactates (salts)",
+        "rank": 9
+    },
+    {
         "dtxsid": "DTXSID0050479",
         "dtxcid": null,
         "casrn": "25068-38-6",
@@ -1569,6 +1629,66 @@
         "isMarkush": null,
         "searchName": "Approved Name",
         "searchValue": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A, epichlorohydrin, 2-ethylhexanoic acid, polyethylene glycol ether with bisphenol A (2:1), and polymethylenepolyphenylene isocyanate, reaction products with 2-(methylamino)ethanol",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID101538552",
+        "dtxcid": null,
+        "casrn": "103069-78-9",
+        "preferredName": "Castor oil, dehydrated, polymer with bisphenol A, formaldehyde, linseed oil, pentaerythritol, rosin and tung oil",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Castor oil, dehydrated, polymer with bisphenol A, formaldehyde, linseed oil, pentaerythritol, rosin and tung oil",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID101538702",
+        "dtxcid": null,
+        "casrn": "107541-15-1",
+        "preferredName": "Linseed oil, polymer with bisphenol A, formaldehyde, glycerol, phthalic anhydride, rosin and tung oil",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Linseed oil, polymer with bisphenol A, formaldehyde, glycerol, phthalic anhydride, rosin and tung oil",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID101538752",
+        "dtxcid": null,
+        "casrn": "103069-83-6",
+        "preferredName": "Fatty acids, dehydrated castor-oil, reaction products with bisphenol A-epichlorohydrin polymer and soya fatty acids",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, dehydrated castor-oil, reaction products with bisphenol A-epichlorohydrin polymer and soya fatty acids",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID101538776",
+        "dtxcid": null,
+        "casrn": "116438-53-0",
+        "preferredName": "Fatty acids, C16-18 and C18-unsatd., polymers with bisphenol A, bisphenol A diglycidyl ether and maleic anhydride, graft",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C16-18 and C18-unsatd., polymers with bisphenol A, bisphenol A diglycidyl ether and maleic anhydride, graft",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID101538788",
+        "dtxcid": null,
+        "casrn": "157707-80-7",
+        "preferredName": "Fatty acids, C18-unsatd., dimers, reaction products with bisphenol A-epichlorohydrin copolymer, tall-oil fatty acids, tetraethylenepentamine and triethylenetetramine",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C18-unsatd., dimers, reaction products with bisphenol A-epichlorohydrin copolymer, tall-oil fatty acids, tetraethylenepentamine and triethylenetetramine",
         "rank": 9
     },
     {
@@ -2748,6 +2868,66 @@
         "rank": 9
     },
     {
+        "dtxsid": "DTXSID201538705",
+        "dtxcid": null,
+        "casrn": "111905-73-8",
+        "preferredName": "Fatty acids, sunflower-oil, conjugated, polymers with adipic acid, bisphenol A diglycidyl ether, diethylenetriamine, formaldehyde, hexahydro-1H-azepin-2-one and triethylenetetramine",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, sunflower-oil, conjugated, polymers with adipic acid, bisphenol A diglycidyl ether, diethylenetriamine, formaldehyde, hexahydro-1H-azepin-2-one and triethylenetetramine",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID201538755",
+        "dtxcid": null,
+        "casrn": "103069-93-8",
+        "preferredName": "Fatty acids, soya, reaction products with allyl alc.-styrene polymer, bisphenol A-epichlorohydrin polymer and phthalic anhydride",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, soya, reaction products with allyl alc.-styrene polymer, bisphenol A-epichlorohydrin polymer and phthalic anhydride",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID201538767",
+        "dtxcid": null,
+        "casrn": "111497-85-9",
+        "preferredName": "Propanenitrile, 3-[(6-aminotrimethylhexyl)amino]-, polymers with 5-amino-1,3,3-trimethylcyclohexanemethanamine, bisphenol A, epichlorohydrin, epichlorohydrin-polyethylene glycol reaction products, polypropylene glycol diamine and 2,2,4(or 2,4,4)-trimethyl-1,6-hexanediamine",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Propanenitrile, 3-[(6-aminotrimethylhexyl)amino]-, polymers with 5-amino-1,3,3-trimethylcyclohexanemethanamine, bisphenol A, epichlorohydrin, epichlorohydrin-polyethylene glycol reaction products, polypropylene glycol diamine and 2,2,4(or 2,4,4)-trimethyl-1,6-hexanediamine",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID201538779",
+        "dtxcid": null,
+        "casrn": "119298-91-8",
+        "preferredName": "Fatty acids, C16-18 and C18-unsatd., polymers with bisphenol A diglycidyl ether, diethylenetriamine, glycidyl Ph ether, hydrogenated C18-unsatd. fatty acid dimers, N-(hydroxymethyl)-2-propenamide and pentaethylenehexamine, carbonates (salts)",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C16-18 and C18-unsatd., polymers with bisphenol A diglycidyl ether, diethylenetriamine, glycidyl Ph ether, hydrogenated C18-unsatd. fatty acid dimers, N-(hydroxymethyl)-2-propenamide and pentaethylenehexamine, carbonates (salts)",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID201538781",
+        "dtxcid": null,
+        "casrn": "120034-78-8",
+        "preferredName": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A, Bu glycidyl ether, epichlorohydrin and triethylenetetramine",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A, Bu glycidyl ether, epichlorohydrin and triethylenetetramine",
+        "rank": 9
+    },
+    {
         "dtxsid": "DTXSID2029327",
         "dtxcid": "DTXCID909327",
         "casrn": "25327-89-3",
@@ -3684,6 +3864,42 @@
         "rank": 9
     },
     {
+        "dtxsid": "DTXSID301538760",
+        "dtxcid": null,
+        "casrn": "106232-88-6",
+        "preferredName": "Castor oil, dehydrated, polymer with bisphenol A, epichlorohydrin and rosin",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Castor oil, dehydrated, polymer with bisphenol A, epichlorohydrin and rosin",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID301538772",
+        "dtxcid": null,
+        "casrn": "113089-61-5",
+        "preferredName": "Fatty acids, coco, polymers with bisphenol A, conjugated sunflower-oil fatty acids, C18-unsatd. fatty acid dimers and epichlorohydrin",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, coco, polymers with bisphenol A, conjugated sunflower-oil fatty acids, C18-unsatd. fatty acid dimers and epichlorohydrin",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID301544438",
+        "dtxcid": null,
+        "casrn": "1402597-18-5",
+        "preferredName": "Amines, coco alkyl, polymers with bisphenol A, polypropylene glycol diamine and polypropylene glycol diglycidyl ether",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Amines, coco alkyl, polymers with bisphenol A, polypropylene glycol diamine and polypropylene glycol diglycidyl ether",
+        "rank": 9
+    },
+    {
         "dtxsid": "DTXSID3021770",
         "dtxcid": "DTXCID601770",
         "casrn": "79-95-8",
@@ -4449,6 +4665,30 @@
         "isMarkush": null,
         "searchName": "Approved Name",
         "searchValue": "Fatty acids, C18-unsatd., dimers, hydrogenated, polymers with acrylic acid, bisphenol A diglycidyl ether, 2,2′-[oxybis(methylene)]bis[2-ethyl-1,3-propanediol] and phthalic anhydride",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID401538549",
+        "dtxcid": null,
+        "casrn": "106214-76-0",
+        "preferredName": "Linseed oil, polymer with bisphenol A, formaldehyde, glycerol, phthalic anhydride and rosin",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Linseed oil, polymer with bisphenol A, formaldehyde, glycerol, phthalic anhydride and rosin",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID401538575",
+        "dtxcid": null,
+        "casrn": "105839-25-6",
+        "preferredName": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A, epichlorohydrin and triethylenetetramine",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A, epichlorohydrin and triethylenetetramine",
         "rank": 9
     },
     {
@@ -5400,6 +5640,66 @@
         "rank": 9
     },
     {
+        "dtxsid": "DTXSID501538554",
+        "dtxcid": null,
+        "casrn": "103069-99-4",
+        "preferredName": "Rosin, polymer with bisphenol A, formaldehyde, pentaerythritol and tung oil",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Rosin, polymer with bisphenol A, formaldehyde, pentaerythritol and tung oil",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID501538754",
+        "dtxcid": null,
+        "casrn": "103069-92-7",
+        "preferredName": "Fatty acids, soya, polymers with allyl alc., bisphenol A, epichlorohydrin, glycerol, phthalic anhydride and styrene",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, soya, polymers with allyl alc., bisphenol A, epichlorohydrin, glycerol, phthalic anhydride and styrene",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID501538766",
+        "dtxcid": null,
+        "casrn": "111497-84-8",
+        "preferredName": "2-Propenenitrile, reaction products with 1,3-benzenedimethanamine, polymers with bisphenol A diglycidyl ether",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "2-Propenenitrile, reaction products with 1,3-benzenedimethanamine, polymers with bisphenol A diglycidyl ether",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID501538780",
+        "dtxcid": null,
+        "casrn": "119298-94-1",
+        "preferredName": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A and epichlorohydrin, graft",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A and epichlorohydrin, graft",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID501545694",
+        "dtxcid": null,
+        "casrn": "189519-00-4",
+        "preferredName": "Hexanoic acid, 2-ethyl-, compds. with bisphenol A-epichlorohydrin-1,1′-methylenebis[isocyanatobenzene] polymer-2-methyl-1H-imidazole reaction products",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Hexanoic acid, 2-ethyl-, compds. with bisphenol A-epichlorohydrin-1,1′-methylenebis[isocyanatobenzene] polymer-2-methyl-1H-imidazole reaction products",
+        "rank": 9
+    },
+    {
         "dtxsid": "DTXSID5095597",
         "dtxcid": null,
         "casrn": "66071-05-4",
@@ -6300,6 +6600,66 @@
         "rank": 9
     },
     {
+        "dtxsid": "DTXSID601538583",
+        "dtxcid": null,
+        "casrn": "111905-65-8",
+        "preferredName": "Fatty acids, C18-unsatd., dimers, polymers with acrylonitrile-1,4-butanediol reaction product, bisphenol A, epichlorohydrin and ethylenediamine",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C18-unsatd., dimers, polymers with acrylonitrile-1,4-butanediol reaction product, bisphenol A, epichlorohydrin and ethylenediamine",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID601538676",
+        "dtxcid": null,
+        "casrn": "109909-25-3",
+        "preferredName": "Rosin, hydrogenated, polymer with ethylene glycol, isophthalic acid, polyethylene glycol ether with bisphenol A (2:1), terephthalic acid and trimethylolpropane",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Rosin, hydrogenated, polymer with ethylene glycol, isophthalic acid, polyethylene glycol ether with bisphenol A (2:1), terephthalic acid and trimethylolpropane",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID601538707",
+        "dtxcid": null,
+        "casrn": "128824-26-0",
+        "preferredName": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A diglycidyl ether, diethylenetriamine, formaldehyde, glycidyl Ph ether, polyethylenepolyamines and tall-oil fatty acids",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A diglycidyl ether, diethylenetriamine, formaldehyde, glycidyl Ph ether, polyethylenepolyamines and tall-oil fatty acids",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID601538769",
+        "dtxcid": null,
+        "casrn": "111905-62-5",
+        "preferredName": "Fatty acids, C16 and C18-unsatd., polymers with acrylonitrile-1,4-butanediol reaction product, bisphenol A, C18-unsatd. fatty acid dimers, epichlorohydrin and ethylenediamine",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C16 and C18-unsatd., polymers with acrylonitrile-1,4-butanediol reaction product, bisphenol A, C18-unsatd. fatty acid dimers, epichlorohydrin and ethylenediamine",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID601538771",
+        "dtxcid": null,
+        "casrn": "111905-66-9",
+        "preferredName": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A, C18-unsatd. fatty acid trimers, epichlorohydrin and triethylenetetramine",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C18-unsatd., dimers, polymers with bisphenol A, C18-unsatd. fatty acid trimers, epichlorohydrin and triethylenetetramine",
+        "rank": 9
+    },
+    {
         "dtxsid": "DTXSID6024624",
         "dtxcid": "DTXCID804624",
         "casrn": "1675-54-3",
@@ -7125,6 +7485,54 @@
         "isMarkush": null,
         "searchName": "Approved Name",
         "searchValue": "Propanoic acid, 2-hydroxy-, ion(1-), salts with bisphenol A-epichlorohydrin polymer benzoate 2-ethylhexanote-2-(dimethylamino)ethanol reaction products",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID701538550",
+        "dtxcid": null,
+        "casrn": "256388-41-7",
+        "preferredName": "Tar acids, polyalkylphenol fraction, polymers with bisphenol A, epichlorohydrin, formaldehyde, phenol and pyrocatechol",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Tar acids, polyalkylphenol fraction, polymers with bisphenol A, epichlorohydrin, formaldehyde, phenol and pyrocatechol",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID701538679",
+        "dtxcid": null,
+        "casrn": "111905-76-1",
+        "preferredName": "Rosin, polymer with ethylene glycol, glycerol, isophthalic acid, polyethylene glycol ether with bisphenol A (2:1) and terephthalic acid",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Rosin, polymer with ethylene glycol, glycerol, isophthalic acid, polyethylene glycol ether with bisphenol A (2:1) and terephthalic acid",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID701538700",
+        "dtxcid": null,
+        "casrn": "103759-01-9",
+        "preferredName": "Fatty acids, tall-oil, polymers with bisphenol A, p-tert-butylphenol, formaldehyde and rosin",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, tall-oil, polymers with bisphenol A, p-tert-butylphenol, formaldehyde and rosin",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID701544892",
+        "dtxcid": null,
+        "casrn": "1502809-71-3",
+        "preferredName": "Fatty acids, C_{18}-unsatd., dimers, polymers with bisphenol A, diethanolamine, diethylamine, epichlorohydrin, 2-(2-ethoxyethoxy)ethanol, 4-methyl-2-pentanone, tall-oil fatty acids, TDI and triethylenetetramine",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C_{18}-unsatd., dimers, polymers with bisphenol A, diethanolamine, diethylamine, epichlorohydrin, 2-(2-ethoxyethoxy)ethanol, 4-methyl-2-pentanone, tall-oil fatty acids, TDI and triethylenetetramine",
         "rank": 9
     },
     {
@@ -8328,6 +8736,54 @@
         "rank": 9
     },
     {
+        "dtxsid": "DTXSID801538553",
+        "dtxcid": null,
+        "casrn": "103069-94-9",
+        "preferredName": "Linseed oil, polymer with bisphenol A, formaldehyde, pentaerythritol, rosin and tung oil",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Linseed oil, polymer with bisphenol A, formaldehyde, pentaerythritol, rosin and tung oil",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID801538703",
+        "dtxcid": null,
+        "casrn": "110775-70-7",
+        "preferredName": "Fatty acids, tall-oil, polymers with bisphenol A, formaldehyde, maleic anhydride, pentaerythritol and rosin",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, tall-oil, polymers with bisphenol A, formaldehyde, maleic anhydride, pentaerythritol and rosin",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID801538753",
+        "dtxcid": null,
+        "casrn": "103069-88-1",
+        "preferredName": "Fatty acids, linseed-oil, reaction products with bisphenol A-epichlorohydrin polymer, maleic anhydride and soya fatty acids",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, linseed-oil, reaction products with bisphenol A-epichlorohydrin polymer, maleic anhydride and soya fatty acids",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID801538789",
+        "dtxcid": null,
+        "casrn": "185630-98-2",
+        "preferredName": "Benzoic acid, 2-hydroxy-, reaction products with 5-amino-1,3,3-trimethylcyclohexanemethanamine and bisphenol A-epichlorohydrin polymer",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Benzoic acid, 2-hydroxy-, reaction products with 5-amino-1,3,3-trimethylcyclohexanemethanamine and bisphenol A-epichlorohydrin polymer",
+        "rank": 9
+    },
+    {
         "dtxsid": "DTXSID8047890",
         "dtxcid": "DTXCID4027866",
         "casrn": "79-97-0",
@@ -9300,6 +9756,54 @@
         "rank": 9
     },
     {
+        "dtxsid": "DTXSID901538699",
+        "dtxcid": null,
+        "casrn": "103331-95-9",
+        "preferredName": "Fatty acids, C18-unsatd., trimers, reaction products with bisphenol A diglycidyl ether and butylated formaldehyde-melamine polymer",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C18-unsatd., trimers, reaction products with bisphenol A diglycidyl ether and butylated formaldehyde-melamine polymer",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID901538706",
+        "dtxcid": null,
+        "casrn": "119298-90-7",
+        "preferredName": "Fatty acids, C16-18 and C18-unsatd., polymers with bisphenol A diglycidyl ether, diethylenetriamine, formaldehyde, glycidyl Ph ether, hydrogenated C18-unsatd. fatty acid dimers and pentaethylenehexamine",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C16-18 and C18-unsatd., polymers with bisphenol A diglycidyl ether, diethylenetriamine, formaldehyde, glycidyl Ph ether, hydrogenated C18-unsatd. fatty acid dimers and pentaethylenehexamine",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID901538756",
+        "dtxcid": null,
+        "casrn": "103331-96-0",
+        "preferredName": "Fatty acids, C18-unsatd., trimers, reaction products with bisphenol A-epichlorohydrin polymer and tallow alkyl amines, polymers with acrylonitrile",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Fatty acids, C18-unsatd., trimers, reaction products with bisphenol A-epichlorohydrin polymer and tallow alkyl amines, polymers with acrylonitrile",
+        "rank": 9
+    },
+    {
+        "dtxsid": "DTXSID901538768",
+        "dtxcid": null,
+        "casrn": "111905-58-9",
+        "preferredName": "Castor oil, polymer with bisphenol A, diethylenetriamine, epichlorohydrin, 1-piperazineethanamine and triethylenetetramine",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Approved Name",
+        "searchValue": "Castor oil, polymer with bisphenol A, diethylenetriamine, epichlorohydrin, 1-piperazineethanamine and triethylenetetramine",
+        "rank": 9
+    },
+    {
         "dtxsid": "DTXSID9050480",
         "dtxcid": null,
         "casrn": "28906-96-9",
@@ -9516,6 +10020,18 @@
         "rank": 9
     },
     {
+        "dtxsid": "DTXSID001013757",
+        "dtxcid": null,
+        "casrn": "68318-44-5",
+        "preferredName": "Phenol, 4,4′-(1-methylethylidene)bis-, polymer with alpha-(2-aminomethylethyl)-omega-(2-aminomethylethoxy)poly[oxy(methyl-1,2-ethanediyl)] and 2-(chloromethyl)oxirane",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Expert Validated Synonym",
+        "searchValue": "Bisphenol A-epichlorohydrin-Jeffamine D 230 copolymer",
+        "rank": 10
+    },
+    {
         "dtxsid": "DTXSID001021176",
         "dtxcid": "DTXCID301506216",
         "casrn": "NOCAS_1021176",
@@ -9572,7 +10088,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Epoxide resins, bisphenol A-based",
+        "searchValue": "Bisphenol A-based epoxy resins",
         "rank": 10
     },
     {
@@ -9620,7 +10136,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Bisphenol A diglycidyl ether-hexamethylenediamine copolymer",
+        "searchValue": "Bisphenol A diglycidyl ether-1,6-diaminohexane copolymer",
         "rank": 10
     },
     {
@@ -9644,7 +10160,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Bisphenol A diglycidyl ether-resorcinol diglycidyl ether-ethanolamine copolymer",
+        "searchValue": "2-Aminoethanol-bisphenol A diglycidyl ether-resorcinol diglycidyl ether copolymer",
         "rank": 10
     },
     {
@@ -9660,6 +10176,18 @@
         "rank": 10
     },
     {
+        "dtxsid": "DTXSID101544551",
+        "dtxcid": null,
+        "casrn": "143019-21-0",
+        "preferredName": "Phenol, 4,4′-(1-methylethylidene)bis-, polymer with 2-(chloromethyl)oxirane and 2,2′-[1,6-hexanediylbis(oxymethylene)]bis[oxirane]",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Expert Validated Synonym",
+        "searchValue": "Bisphenol A-epichlorohydrin 1,6-hexanediol diglycidyl ether polymer",
+        "rank": 10
+    },
+    {
         "dtxsid": "DTXSID1066992",
         "dtxcid": "DTXCID4037081",
         "casrn": "24448-20-2",
@@ -9672,6 +10200,18 @@
         "rank": 10
     },
     {
+        "dtxsid": "DTXSID10928443",
+        "dtxcid": "DTXCID601357210",
+        "casrn": "13410-58-7",
+        "preferredName": "2,2'-{Propane-2,2-diylbis[(cyclohexane-4,1-diyl)oxymethylene]}bis(oxirane)",
+        "hasStructureImage": 1,
+        "smiles": "CC(C)(C1CCC(CC1)OCC1CO1)C1CCC(CC1)OCC1CO1",
+        "isMarkush": false,
+        "searchName": "Expert Validated Synonym",
+        "searchValue": "Hydrogenated bisphenol A diglycidyl ether",
+        "rank": 10
+    },
+    {
         "dtxsid": "DTXSID10971212",
         "dtxcid": "DTXCID901398728",
         "casrn": "5581-32-8",
@@ -9680,7 +10220,7 @@
         "smiles": "CC(C)(C1=CC=C(OCC(O)CO)C=C1)C1=CC=C(OCC(O)CO)C=C1",
         "isMarkush": false,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Bisphenol A bis(2,3-dihydroxypropyl) ether",
+        "searchValue": "Bisphenol A bis(2,3- dihydroxypropyl) ether",
         "rank": 10
     },
     {
@@ -9764,7 +10304,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Bisphenol A-bisphenol A diglycidyl ether-dicyandiamide copolymer",
+        "searchValue": "Bisphenol A-bisphenol A diglydicyl ether-dicyandiamide copolymer",
         "rank": 10
     },
     {
@@ -9860,7 +10400,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Bisphenol A-epichlorohydrin-4,4′-diaminodiphenylmethane-triethylenetetramine copolymer",
+        "searchValue": "Bisphenol A-4,4′-diaminodiphenylmethane-epichlorohydrin-triethylenetetramine copolymer",
         "rank": 10
     },
     {
@@ -9944,7 +10484,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Terephthalic acid-fumaric acid-trimellitic anhydride-ethoxylated bisphenol A-propoxylated bisphenol A copolymer",
+        "searchValue": "Terephthalic acid-trimellitic anhydride-fumaric acid-propoxylated bisphenol A-ethoxylated bisphenol A copolymer",
         "rank": 10
     },
     {
@@ -10016,7 +10556,7 @@
         "smiles": "CC(C)(C1=CC=C(OCC(O)COC(=O)C=C)C=C1)C1=CC=C(OCC(O)COC(=O)C=C)C=C1",
         "isMarkush": false,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Bisphenol A diglycidyl ether diacrylate",
+        "searchValue": "Bisphenol A glycerolate diacrylate",
         "rank": 10
     },
     {
@@ -10088,7 +10628,19 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Bisphenol A diglycidyl ether-1,5-diamino-2-methylpentane copolymer",
+        "searchValue": "Bisphenol A diglycidyl ether-Dytek A copolymer",
+        "rank": 10
+    },
+    {
+        "dtxsid": "DTXSID501538792",
+        "dtxcid": null,
+        "casrn": "51856-58-7",
+        "preferredName": "Phenol, 4,4′-(1-methylethylidene)bis-, polymer with (chloromethyl)oxirane and 2,2′-methylenebis[phenol]",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Expert Validated Synonym",
+        "searchValue": "Bis(2-hydroxyphenyl)methane-bisphenol A-epichlorohydrin polymer",
         "rank": 10
     },
     {
@@ -10160,7 +10712,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Acrylic acid-ethoxylated bisphenol A-2-ethylhexyl acrylate-fumaric acid-propoxylated bisphenol A-terephthalic acid-trimellitic anhydride-styrene copolymer",
+        "searchValue": "Acrylic acid-2-ethylhexyl acrylate-fumaric acid-propoxylated Bisphenol A-ethoxylated Bisphenol A-terephthalic acid-trimellitic anhydride-styrene copolymer",
         "rank": 10
     },
     {
@@ -10236,6 +10788,18 @@
         "rank": 10
     },
     {
+        "dtxsid": "DTXSID701538805",
+        "dtxcid": null,
+        "casrn": "83770-98-3",
+        "preferredName": "2-Propenoic acid, 2-methyl-, 2-hydroxyethyl ester, polymer with butyl 2-propenoate, 2-(chloromethyl)oxirane, ethenylbenzene, 4,4′-(1-methylethylidene)bis[phenol], methyl 2-methyl-2-propenoate and 2-propenoic acid",
+        "hasStructureImage": 0,
+        "smiles": null,
+        "isMarkush": null,
+        "searchName": "Expert Validated Synonym",
+        "searchValue": "Acrylic acid-bisphenol A-butyl acrylate-epichlorohydrin-2-hydroxyethyl methacrylate-methyl methacrylate-styrene copolymer",
+        "rank": 10
+    },
+    {
         "dtxsid": "DTXSID801097901",
         "dtxcid": "DTXCID301748838",
         "casrn": "61128-24-3",
@@ -10244,7 +10808,7 @@
         "smiles": "CC(C)(C1=CC=C(O-*)C=C1)C1=CC=C(OC2=CC3=C(C=C2)C(=O)N(C3=O)C2=CC(=CC=C2)N2C(=O)C3=C(C=C(-*)C=C3)C2=O)C=C1 |$;;;;;;;;star_e;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;star_e;;;;;;$,c:9,19,21,32,34,45,51,t:3,5,12,14,17,30,40,42,lp:7:2,15:2,23:2,24:1,26:2,33:1,35:2,44:2,Sg:n:27,32,28,31,29,30,0,1,2,45,14,13,12,11,46,15,16,17,21,18,20,19,9,6,5,4,3,10,7,25,24,22,26,23,33,37,43,36,34,44,35,38,39,42,41::ht|",
         "isMarkush": true,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Bisphenol A dianhydride-m-phenylenediamine copolymer sru",
+        "searchValue": "1,3-Bis[N-(4-chlorophthalimido)]benzene-bisphenol A disodium salt copolymer sru",
         "rank": 10
     },
     {
@@ -10268,7 +10832,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "2-Amino-2-hydroxymethyl-1,3-propanediol-bisphenol A-epichlorohydrin copolymer",
+        "searchValue": "Bisphenol A-epichlorohydrin-tris(hydroxymethyl)methylamine polymer",
         "rank": 10
     },
     {
@@ -10280,7 +10844,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Hydrogenated bisphenol A-hexahydrophthalic anhydride copolymer",
+        "searchValue": "Hexahydrophthalic anhydride-hydrogenated bisphenol A copolymer",
         "rank": 10
     },
     {
@@ -10316,7 +10880,7 @@
         "smiles": "CC(C)(C1=CC(CC=C)=C(OCC2CO2)C=C1)C1=CC(CC=C)=C(OCC2CO2)C=C1",
         "isMarkush": false,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "3,3′-Diallylbisphenol A Diglycidyl ether",
+        "searchValue": "o,o′-Diallyl bisphenol A diglycidyl ether",
         "rank": 10
     },
     {
@@ -10352,7 +10916,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Bisphenol A-glycerin-epichlorohydrin copolymer",
+        "searchValue": "Bisphenol A-glycerol-epichlorohydrin copolymer",
         "rank": 10
     },
     {
@@ -10388,7 +10952,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Expert Validated Synonym",
-        "searchValue": "Epiclon 153F-tetrabromobisphenol A copolymer",
+        "searchValue": "Tetrabromobisphenol A diglycidyl ether-tetrabromobisphenol A copolymer",
         "rank": 10
     },
     {
@@ -10400,7 +10964,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Synonym from Valid Source",
-        "searchValue": "Diaminodiphenylmethane-N,N′-bismaleimido-4,4′-diphenylmethane-bisphenol A-epichlorohydrin copolymer",
+        "searchValue": "Bisphenol A-epichlorohydrin-4,4′-methylenedianiline-N,N′-(methylenedi-p-phenylene)dimaleimide polymer",
         "rank": 11
     },
     {
@@ -10412,7 +10976,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Synonym from Valid Source",
-        "searchValue": "Bisphenol A-epichlorohydrin-hexahydrophthalic anhydride-Terathane 650 copolymer",
+        "searchValue": "Bisphenol A-epichlorohydrin-hexahydrophthalic anhydride-poly(tetramethylene glycol) copolymer",
         "rank": 11
     },
     {
@@ -10484,7 +11048,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Synonym from Valid Source",
-        "searchValue": "Bisphenol A bis(2-hydroxyethyl) ether-propoxylated bisphenol A-terephthalic acid-adipic acid-trimellitic anhydride copolymer",
+        "searchValue": "4,4′-Bis(hydroxyethyl)bisphenol A-propoxylated bisphenol A-terephthalic acid-adipic acid-trimellitic anhydride copolymer",
         "rank": 11
     },
     {
@@ -10712,7 +11276,7 @@
         "smiles": "CC(C1=CC=CC=C1)(C1=CC=C(O)C=C1)C1=CC=C(O)C=C1",
         "isMarkush": false,
         "searchName": "Synonym",
-        "searchValue": "Bisphenol AP",
+        "searchValue": "Bisphenol ACP",
         "rank": 15
     },
     {
@@ -10796,7 +11360,7 @@
         "smiles": "CC(C)(C1=CC=C(O)C=C1)C1=CC(Cl)=C(O)C=C1",
         "isMarkush": false,
         "searchName": "Synonym",
-        "searchValue": "2-Chloro bisphenol A",
+        "searchValue": "3-Chlorobisphenol A",
         "rank": 15
     },
     {
@@ -10844,7 +11408,7 @@
         "smiles": null,
         "isMarkush": null,
         "searchName": "Synonym",
-        "searchValue": "Dipentaerythritol hexaacrylate-bisphenol A diglycidyl ether diacrylate copolymer",
+        "searchValue": "Bisphenol A glycerolate diacrylate-dipentaerythritol hexaacrylate copolymer",
         "rank": 15
     },
     {
@@ -10856,7 +11420,7 @@
         "smiles": "CC(C)(C1=CC=C(OP(=O)(OC2=CC=CC=C2)OC2=CC=CC=C2)C=C1)C1=CC=C(OP(=O)(OC2=CC=CC=C2)OC2=CC=CC=C2)C=C1",
         "isMarkush": false,
         "searchName": "Synonym",
-        "searchValue": "Tetraphenyl bisphenol A bisphosphate",
+        "searchValue": "Bisphenol A tetraphenyl diphosphate",
         "rank": 15
     },
     {
