@@ -6,6 +6,7 @@ Retrieve bioactivity summary for AEID
 
 ``` r
 get_bioactivity_summary(
+  DTXSID = NULL,
   AEID = NULL,
   API_key = NULL,
   Server = bioactivity_api_server,
@@ -14,6 +15,10 @@ get_bioactivity_summary(
 ```
 
 ## Arguments
+
+- DTXSID:
+
+  The chemical identifier DTXSID
 
 - AEID:
 

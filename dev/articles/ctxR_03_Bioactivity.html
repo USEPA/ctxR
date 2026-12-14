@@ -338,7 +338,10 @@ assayComponentEndpointName
 assayComponentEndpointDesc
 </th>
 <th style="text-align:left;">
-assayList
+assayList_name
+</th>
+<th style="text-align:left;">
+assayList_description
 </th>
 <th style="text-align:left;">
 assayFunctionType
@@ -472,14 +475,66 @@ assaySourceLongName
 <th style="text-align:left;">
 assaySourceDesc
 </th>
-<th style="text-align:left;">
-gene
+<th style="text-align:right;">
+gene_geneId
 </th>
 <th style="text-align:left;">
-citations
+gene_geneName
+</th>
+<th style="text-align:left;">
+gene_description
+</th>
+<th style="text-align:left;">
+gene_geneSymbol
+</th>
+<th style="text-align:right;">
+gene_organismId
+</th>
+<th style="text-align:left;">
+gene_trackStatus
+</th>
+<th style="text-align:right;">
+gene_entrezGeneId
+</th>
+<th style="text-align:left;">
+gene_officialSymbol
+</th>
+<th style="text-align:left;">
+gene_officialFullName
+</th>
+<th style="text-align:left;">
+gene_uniprotAccessionNumber
+</th>
+<th style="text-align:left;">
+citations_doi
+</th>
+<th style="text-align:left;">
+citations_url
+</th>
+<th style="text-align:right;">
+citations_pmid
+</th>
+<th style="text-align:left;">
+citations_title
+</th>
+<th style="text-align:left;">
+citations_author
+</th>
+<th style="text-align:left;">
+citations_citation
+</th>
+<th style="text-align:left;">
+citations_otherId
+</th>
+<th style="text-align:right;">
+citations_citationId
+</th>
+<th style="text-align:left;">
+citations_otherSource
 </th>
 </tr></thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td style="text-align:right;">
 891
 </td>
@@ -504,7 +559,10 @@ this assay endpoint is annotated to the steroid hormone intended target
 family, where the subfamily is glucocorticoids.
 </td>
 <td style="text-align:left;">
-Steroidogenesis Bioactivity , Assays related to steroidogenesis
+Steroidogenesis Bioactivity
+</td>
+<td style="text-align:left;">
+Assays related to steroidogenesis
 </td>
 <td style="text-align:left;">
 detection of steroid hormone
@@ -644,43 +702,1229 @@ Ceetox, a part of Cyprotex, is a Contract Research Organization (CRO)
 that in coordination with OpAns, an analytical laboratory, provide
 ADME-tox services.
 </td>
-<td style="text-align:left;">
-145 , 202 , nuclear receptor subfamily 3, group C, member 1
-(glucocorticoid receptor), nuclear receptor subfamily 3, group C, member
-2 , NA , NA , NR3C1 , NR3C2 , 1 , 1 , live , live , 2908 , 4306 , NR3C1
-, NR3C2 , nuclear receptor subfamily 3, group C, member 1
-(glucocorticoid receptor), nuclear receptor subfamily 3, group C, member
-2 , P04150 , P08235
+<td style="text-align:right;">
+145
 </td>
 <td style="text-align:left;">
-10.1093/toxsci/kfw002 , 10.1093/toxsci/kfx274 ,
-10.1016/j.yrtph.2019.104510 , <a href="https://pubmed.ncbi.nlm.nih.gov/26781511/" class="external-link uri">https://pubmed.ncbi.nlm.nih.gov/26781511/</a> , <a href="https://pubmed.ncbi.nlm.nih.gov/29216406/" class="external-link uri">https://pubmed.ncbi.nlm.nih.gov/29216406/</a> , <a href="https://pubmed.ncbi.nlm.nih.gov/31676319/" class="external-link uri">https://pubmed.ncbi.nlm.nih.gov/31676319/</a> , 26781511 ,
-29216406 , 31676319 , High-Throughput Screening of Chemical Effects on
-Steroidogenesis Using H295R Human Adrenocortical Carcinoma Cells ,
-High-Throughput H295R Steroidogenesis Assay: Utility as an Alternative
-and a Statistical Approach to Characterize Effects on Steroidogenesis. ,
-Development of a prioritization method for chemical-mediated effects on
-steroidogenesis using an integrated statistical analysis of
-high-throughput H295R data , Karmaus AL, Toole CM, Filer DL, Lewis KC,
-Martin MT , Haggard DE, Karmaus AL, Martin MT, Judson RS, Setzer RW,
-Paul Friedman K , Haggard DE, Setzer RW, Judson RS, Paul Friedman K ,
+nuclear receptor subfamily 3, group C, member 1 (glucocorticoid
+receptor)
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NR3C1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:left;">
+live
+</td>
+<td style="text-align:right;">
+2908
+</td>
+<td style="text-align:left;">
+NR3C1
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 1 (glucocorticoid
+receptor)
+</td>
+<td style="text-align:left;">
+P04150
+</td>
+<td style="text-align:left;">
+10.1093/toxsci/kfw002
+</td>
+<td style="text-align:left;">
+<a href="https://pubmed.ncbi.nlm.nih.gov/26781511/" class="external-link uri">https://pubmed.ncbi.nlm.nih.gov/26781511/</a>
+</td>
+<td style="text-align:right;">
+26781511
+</td>
+<td style="text-align:left;">
+High-Throughput Screening of Chemical Effects on Steroidogenesis Using
+H295R Human Adrenocortical Carcinoma Cells
+</td>
+<td style="text-align:left;">
+Karmaus AL, Toole CM, Filer DL, Lewis KC, Martin MT
+</td>
+<td style="text-align:left;">
 Karmaus AL, Toole CM, Filer DL, Lewis KC, Martin MT. High-Throughput
 Screening of Chemical Effects on Steroidogenesis Using H295R Human
 Adrenocortical Carcinoma Cells. Toxicol Sci. 2016 Apr;150(2):323-32.
 doi: 10.1093/toxsci/kfw002. Epub 2016 Jan 18. PMID: 26781511; PMCID:
-PMC4809454. , Haggard DE, Karmaus AL, Martin MT, Judson RS, Setzer RW,
-Paul Friedman K. High-Throughput H295R Steroidogenesis Assay: Utility as
-an Alternative and a Statistical Approach to Characterize Effects on
+PMC4809454.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+245
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+891
+</td>
+<td style="text-align:left;">
+CEETOX_H295R
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT
+</td>
+<td style="text-align:left;">
+Data from the assay component CEETOX_H295R_11DCORT was analyzed into 1
+assay endpoint. This assay endpoint, CEETOX_H295R_11DCORT, was analyzed
+with bidirectional fitting relative to DMSO as the negative control and
+baseline of activity. Using a type of inducible reporter, gain or
+loss-of-signal activity using HPLC-MS-MS was used to understand
+synthesis of 11-Deoxycortisol in H295R cell line at 48hr of chemical
+exposure. To generalize the intended target to other relatable targets,
+this assay endpoint is annotated to the steroid hormone intended target
+family, where the subfamily is glucocorticoids.
+</td>
+<td style="text-align:left;">
+Steroidogenesis Bioactivity
+</td>
+<td style="text-align:left;">
+Assays related to steroidogenesis
+</td>
+<td style="text-align:left;">
+detection of steroid hormone
+</td>
+<td style="text-align:left;">
+log2_fold_induction
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:left;">
+Prochloraz;Forskolin
+</td>
+<td style="text-align:left;">
+bidirectional
+</td>
+<td style="text-align:left;">
+molecular messenger
+</td>
+<td style="text-align:left;">
+11-Deoxycortisol
+</td>
+<td style="text-align:left;">
+steroid hormone
+</td>
+<td style="text-align:left;">
+glucocorticoids
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+586
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT is one of 23 assay component(s) measured or
+calculated from the CEETOX_H295R assay. It is designed to make
+measurements of hormone induction, a form of inducible reporter, as
+detected with absorbance signals by HPLC-MS-MS technology.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+single
+</td>
+<td style="text-align:left;">
+inducible reporter
+</td>
+<td style="text-align:left;">
+hormone induction
+</td>
+<td style="text-align:left;">
+regulation of steroid hormone biosynthetic process
+</td>
+<td style="text-align:left;">
+Spectrophotometry
+</td>
+<td style="text-align:left;">
+Absorbance
+</td>
+<td style="text-align:left;">
+HPLC-MS-MS
+</td>
+<td style="text-align:left;">
+inducer
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+molecular messenger
+</td>
+<td style="text-align:left;">
+11-Deoxycortisol
+</td>
+<td style="text-align:right;">
+370
+</td>
+<td style="text-align:left;">
+CEETOX_H295R is a cell-based, multiplexed-readout assay that uses H295R,
+a human adrenal gland cell line, with measurements taken at 48 hours
+after chemical dosing in a 96-well plate.
+</td>
+<td style="text-align:right;">
+48
+</td>
+<td style="text-align:right;">
+9606
+</td>
+<td style="text-align:left;">
+human
+</td>
+<td style="text-align:left;">
+adrenal gland
+</td>
+<td style="text-align:left;">
+cell line
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+H295R
+</td>
+<td style="text-align:left;">
+adherent
+</td>
+<td style="text-align:left;">
+microplate: 96-well plate
+</td>
+<td style="text-align:left;">
+cell-based
+</td>
+<td style="text-align:left;">
+cell-based format
+</td>
+<td style="text-align:left;">
+multiplexed
+</td>
+<td style="text-align:left;">
+DMSO
+</td>
+<td style="text-align:right;">
+0.1
+</td>
+<td style="text-align:right;">
+8
+</td>
+<td style="text-align:left;">
+CEETOX
+</td>
+<td style="text-align:left;">
+Ceetox/OpAns
+</td>
+<td style="text-align:left;">
+Ceetox, a part of Cyprotex, is a Contract Research Organization (CRO)
+that in coordination with OpAns, an analytical laboratory, provide
+ADME-tox services.
+</td>
+<td style="text-align:right;">
+145
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 1 (glucocorticoid
+receptor)
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NR3C1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:left;">
+live
+</td>
+<td style="text-align:right;">
+2908
+</td>
+<td style="text-align:left;">
+NR3C1
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 1 (glucocorticoid
+receptor)
+</td>
+<td style="text-align:left;">
+P04150
+</td>
+<td style="text-align:left;">
+10.1093/toxsci/kfx274
+</td>
+<td style="text-align:left;">
+<a href="https://pubmed.ncbi.nlm.nih.gov/29216406/" class="external-link uri">https://pubmed.ncbi.nlm.nih.gov/29216406/</a>
+</td>
+<td style="text-align:right;">
+29216406
+</td>
+<td style="text-align:left;">
+High-Throughput H295R Steroidogenesis Assay: Utility as an Alternative
+and a Statistical Approach to Characterize Effects on Steroidogenesis.
+</td>
+<td style="text-align:left;">
+Haggard DE, Karmaus AL, Martin MT, Judson RS, Setzer RW, Paul Friedman K
+</td>
+<td style="text-align:left;">
+Haggard DE, Karmaus AL, Martin MT, Judson RS, Setzer RW, Paul Friedman
+K. High-Throughput H295R Steroidogenesis Assay: Utility as an
+Alternative and a Statistical Approach to Characterize Effects on
 Steroidogenesis. Toxicol Sci. 2018 Apr 1;162(2):509-534. doi:
 10.1093/toxsci/kfx274. Erratum in: Toxicol Sci. 2018 Aug 1;164(2):646.
-PMID: 29216406., Haggard DE, Setzer RW, Judson RS, Paul Friedman K.
+PMID: 29216406.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+260
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+891
+</td>
+<td style="text-align:left;">
+CEETOX_H295R
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT
+</td>
+<td style="text-align:left;">
+Data from the assay component CEETOX_H295R_11DCORT was analyzed into 1
+assay endpoint. This assay endpoint, CEETOX_H295R_11DCORT, was analyzed
+with bidirectional fitting relative to DMSO as the negative control and
+baseline of activity. Using a type of inducible reporter, gain or
+loss-of-signal activity using HPLC-MS-MS was used to understand
+synthesis of 11-Deoxycortisol in H295R cell line at 48hr of chemical
+exposure. To generalize the intended target to other relatable targets,
+this assay endpoint is annotated to the steroid hormone intended target
+family, where the subfamily is glucocorticoids.
+</td>
+<td style="text-align:left;">
+Steroidogenesis Bioactivity
+</td>
+<td style="text-align:left;">
+Assays related to steroidogenesis
+</td>
+<td style="text-align:left;">
+detection of steroid hormone
+</td>
+<td style="text-align:left;">
+log2_fold_induction
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:left;">
+Prochloraz;Forskolin
+</td>
+<td style="text-align:left;">
+bidirectional
+</td>
+<td style="text-align:left;">
+molecular messenger
+</td>
+<td style="text-align:left;">
+11-Deoxycortisol
+</td>
+<td style="text-align:left;">
+steroid hormone
+</td>
+<td style="text-align:left;">
+glucocorticoids
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+586
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT is one of 23 assay component(s) measured or
+calculated from the CEETOX_H295R assay. It is designed to make
+measurements of hormone induction, a form of inducible reporter, as
+detected with absorbance signals by HPLC-MS-MS technology.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+single
+</td>
+<td style="text-align:left;">
+inducible reporter
+</td>
+<td style="text-align:left;">
+hormone induction
+</td>
+<td style="text-align:left;">
+regulation of steroid hormone biosynthetic process
+</td>
+<td style="text-align:left;">
+Spectrophotometry
+</td>
+<td style="text-align:left;">
+Absorbance
+</td>
+<td style="text-align:left;">
+HPLC-MS-MS
+</td>
+<td style="text-align:left;">
+inducer
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+molecular messenger
+</td>
+<td style="text-align:left;">
+11-Deoxycortisol
+</td>
+<td style="text-align:right;">
+370
+</td>
+<td style="text-align:left;">
+CEETOX_H295R is a cell-based, multiplexed-readout assay that uses H295R,
+a human adrenal gland cell line, with measurements taken at 48 hours
+after chemical dosing in a 96-well plate.
+</td>
+<td style="text-align:right;">
+48
+</td>
+<td style="text-align:right;">
+9606
+</td>
+<td style="text-align:left;">
+human
+</td>
+<td style="text-align:left;">
+adrenal gland
+</td>
+<td style="text-align:left;">
+cell line
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+H295R
+</td>
+<td style="text-align:left;">
+adherent
+</td>
+<td style="text-align:left;">
+microplate: 96-well plate
+</td>
+<td style="text-align:left;">
+cell-based
+</td>
+<td style="text-align:left;">
+cell-based format
+</td>
+<td style="text-align:left;">
+multiplexed
+</td>
+<td style="text-align:left;">
+DMSO
+</td>
+<td style="text-align:right;">
+0.1
+</td>
+<td style="text-align:right;">
+8
+</td>
+<td style="text-align:left;">
+CEETOX
+</td>
+<td style="text-align:left;">
+Ceetox/OpAns
+</td>
+<td style="text-align:left;">
+Ceetox, a part of Cyprotex, is a Contract Research Organization (CRO)
+that in coordination with OpAns, an analytical laboratory, provide
+ADME-tox services.
+</td>
+<td style="text-align:right;">
+145
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 1 (glucocorticoid
+receptor)
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NR3C1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:left;">
+live
+</td>
+<td style="text-align:right;">
+2908
+</td>
+<td style="text-align:left;">
+NR3C1
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 1 (glucocorticoid
+receptor)
+</td>
+<td style="text-align:left;">
+P04150
+</td>
+<td style="text-align:left;">
+10.1016/j.yrtph.2019.104510
+</td>
+<td style="text-align:left;">
+<a href="https://pubmed.ncbi.nlm.nih.gov/31676319/" class="external-link uri">https://pubmed.ncbi.nlm.nih.gov/31676319/</a>
+</td>
+<td style="text-align:right;">
+31676319
+</td>
+<td style="text-align:left;">
 Development of a prioritization method for chemical-mediated effects on
 steroidogenesis using an integrated statistical analysis of
-high-throughput H295R data. Regul Toxicol Pharmacol. 2019
-Dec;109:104510. doi: 10.1016/j.yrtph.2019.104510. Epub 2019 Oct 29.
-PMID: 31676319. , 0 , 0 , 0 , 245 , 260 , 264 , , ,
+high-throughput H295R data
 </td>
-</tr></tbody>
+<td style="text-align:left;">
+Haggard DE, Setzer RW, Judson RS, Paul Friedman K
+</td>
+<td style="text-align:left;">
+Haggard DE, Setzer RW, Judson RS, Paul Friedman K. Development of a
+prioritization method for chemical-mediated effects on steroidogenesis
+using an integrated statistical analysis of high-throughput H295R data.
+Regul Toxicol Pharmacol. 2019 Dec;109:104510. doi:
+10.1016/j.yrtph.2019.104510. Epub 2019 Oct 29. PMID: 31676319.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+264
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+891
+</td>
+<td style="text-align:left;">
+CEETOX_H295R
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT
+</td>
+<td style="text-align:left;">
+Data from the assay component CEETOX_H295R_11DCORT was analyzed into 1
+assay endpoint. This assay endpoint, CEETOX_H295R_11DCORT, was analyzed
+with bidirectional fitting relative to DMSO as the negative control and
+baseline of activity. Using a type of inducible reporter, gain or
+loss-of-signal activity using HPLC-MS-MS was used to understand
+synthesis of 11-Deoxycortisol in H295R cell line at 48hr of chemical
+exposure. To generalize the intended target to other relatable targets,
+this assay endpoint is annotated to the steroid hormone intended target
+family, where the subfamily is glucocorticoids.
+</td>
+<td style="text-align:left;">
+Steroidogenesis Bioactivity
+</td>
+<td style="text-align:left;">
+Assays related to steroidogenesis
+</td>
+<td style="text-align:left;">
+detection of steroid hormone
+</td>
+<td style="text-align:left;">
+log2_fold_induction
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:left;">
+Prochloraz;Forskolin
+</td>
+<td style="text-align:left;">
+bidirectional
+</td>
+<td style="text-align:left;">
+molecular messenger
+</td>
+<td style="text-align:left;">
+11-Deoxycortisol
+</td>
+<td style="text-align:left;">
+steroid hormone
+</td>
+<td style="text-align:left;">
+glucocorticoids
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+586
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT is one of 23 assay component(s) measured or
+calculated from the CEETOX_H295R assay. It is designed to make
+measurements of hormone induction, a form of inducible reporter, as
+detected with absorbance signals by HPLC-MS-MS technology.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+single
+</td>
+<td style="text-align:left;">
+inducible reporter
+</td>
+<td style="text-align:left;">
+hormone induction
+</td>
+<td style="text-align:left;">
+regulation of steroid hormone biosynthetic process
+</td>
+<td style="text-align:left;">
+Spectrophotometry
+</td>
+<td style="text-align:left;">
+Absorbance
+</td>
+<td style="text-align:left;">
+HPLC-MS-MS
+</td>
+<td style="text-align:left;">
+inducer
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+molecular messenger
+</td>
+<td style="text-align:left;">
+11-Deoxycortisol
+</td>
+<td style="text-align:right;">
+370
+</td>
+<td style="text-align:left;">
+CEETOX_H295R is a cell-based, multiplexed-readout assay that uses H295R,
+a human adrenal gland cell line, with measurements taken at 48 hours
+after chemical dosing in a 96-well plate.
+</td>
+<td style="text-align:right;">
+48
+</td>
+<td style="text-align:right;">
+9606
+</td>
+<td style="text-align:left;">
+human
+</td>
+<td style="text-align:left;">
+adrenal gland
+</td>
+<td style="text-align:left;">
+cell line
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+H295R
+</td>
+<td style="text-align:left;">
+adherent
+</td>
+<td style="text-align:left;">
+microplate: 96-well plate
+</td>
+<td style="text-align:left;">
+cell-based
+</td>
+<td style="text-align:left;">
+cell-based format
+</td>
+<td style="text-align:left;">
+multiplexed
+</td>
+<td style="text-align:left;">
+DMSO
+</td>
+<td style="text-align:right;">
+0.1
+</td>
+<td style="text-align:right;">
+8
+</td>
+<td style="text-align:left;">
+CEETOX
+</td>
+<td style="text-align:left;">
+Ceetox/OpAns
+</td>
+<td style="text-align:left;">
+Ceetox, a part of Cyprotex, is a Contract Research Organization (CRO)
+that in coordination with OpAns, an analytical laboratory, provide
+ADME-tox services.
+</td>
+<td style="text-align:right;">
+202
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 2
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NR3C2
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:left;">
+live
+</td>
+<td style="text-align:right;">
+4306
+</td>
+<td style="text-align:left;">
+NR3C2
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 2
+</td>
+<td style="text-align:left;">
+P08235
+</td>
+<td style="text-align:left;">
+10.1093/toxsci/kfw002
+</td>
+<td style="text-align:left;">
+<a href="https://pubmed.ncbi.nlm.nih.gov/26781511/" class="external-link uri">https://pubmed.ncbi.nlm.nih.gov/26781511/</a>
+</td>
+<td style="text-align:right;">
+26781511
+</td>
+<td style="text-align:left;">
+High-Throughput Screening of Chemical Effects on Steroidogenesis Using
+H295R Human Adrenocortical Carcinoma Cells
+</td>
+<td style="text-align:left;">
+Karmaus AL, Toole CM, Filer DL, Lewis KC, Martin MT
+</td>
+<td style="text-align:left;">
+Karmaus AL, Toole CM, Filer DL, Lewis KC, Martin MT. High-Throughput
+Screening of Chemical Effects on Steroidogenesis Using H295R Human
+Adrenocortical Carcinoma Cells. Toxicol Sci. 2016 Apr;150(2):323-32.
+doi: 10.1093/toxsci/kfw002. Epub 2016 Jan 18. PMID: 26781511; PMCID:
+PMC4809454.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+245
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+891
+</td>
+<td style="text-align:left;">
+CEETOX_H295R
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT
+</td>
+<td style="text-align:left;">
+Data from the assay component CEETOX_H295R_11DCORT was analyzed into 1
+assay endpoint. This assay endpoint, CEETOX_H295R_11DCORT, was analyzed
+with bidirectional fitting relative to DMSO as the negative control and
+baseline of activity. Using a type of inducible reporter, gain or
+loss-of-signal activity using HPLC-MS-MS was used to understand
+synthesis of 11-Deoxycortisol in H295R cell line at 48hr of chemical
+exposure. To generalize the intended target to other relatable targets,
+this assay endpoint is annotated to the steroid hormone intended target
+family, where the subfamily is glucocorticoids.
+</td>
+<td style="text-align:left;">
+Steroidogenesis Bioactivity
+</td>
+<td style="text-align:left;">
+Assays related to steroidogenesis
+</td>
+<td style="text-align:left;">
+detection of steroid hormone
+</td>
+<td style="text-align:left;">
+log2_fold_induction
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:left;">
+Prochloraz;Forskolin
+</td>
+<td style="text-align:left;">
+bidirectional
+</td>
+<td style="text-align:left;">
+molecular messenger
+</td>
+<td style="text-align:left;">
+11-Deoxycortisol
+</td>
+<td style="text-align:left;">
+steroid hormone
+</td>
+<td style="text-align:left;">
+glucocorticoids
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+586
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT is one of 23 assay component(s) measured or
+calculated from the CEETOX_H295R assay. It is designed to make
+measurements of hormone induction, a form of inducible reporter, as
+detected with absorbance signals by HPLC-MS-MS technology.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+single
+</td>
+<td style="text-align:left;">
+inducible reporter
+</td>
+<td style="text-align:left;">
+hormone induction
+</td>
+<td style="text-align:left;">
+regulation of steroid hormone biosynthetic process
+</td>
+<td style="text-align:left;">
+Spectrophotometry
+</td>
+<td style="text-align:left;">
+Absorbance
+</td>
+<td style="text-align:left;">
+HPLC-MS-MS
+</td>
+<td style="text-align:left;">
+inducer
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+molecular messenger
+</td>
+<td style="text-align:left;">
+11-Deoxycortisol
+</td>
+<td style="text-align:right;">
+370
+</td>
+<td style="text-align:left;">
+CEETOX_H295R is a cell-based, multiplexed-readout assay that uses H295R,
+a human adrenal gland cell line, with measurements taken at 48 hours
+after chemical dosing in a 96-well plate.
+</td>
+<td style="text-align:right;">
+48
+</td>
+<td style="text-align:right;">
+9606
+</td>
+<td style="text-align:left;">
+human
+</td>
+<td style="text-align:left;">
+adrenal gland
+</td>
+<td style="text-align:left;">
+cell line
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+H295R
+</td>
+<td style="text-align:left;">
+adherent
+</td>
+<td style="text-align:left;">
+microplate: 96-well plate
+</td>
+<td style="text-align:left;">
+cell-based
+</td>
+<td style="text-align:left;">
+cell-based format
+</td>
+<td style="text-align:left;">
+multiplexed
+</td>
+<td style="text-align:left;">
+DMSO
+</td>
+<td style="text-align:right;">
+0.1
+</td>
+<td style="text-align:right;">
+8
+</td>
+<td style="text-align:left;">
+CEETOX
+</td>
+<td style="text-align:left;">
+Ceetox/OpAns
+</td>
+<td style="text-align:left;">
+Ceetox, a part of Cyprotex, is a Contract Research Organization (CRO)
+that in coordination with OpAns, an analytical laboratory, provide
+ADME-tox services.
+</td>
+<td style="text-align:right;">
+202
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 2
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NR3C2
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:left;">
+live
+</td>
+<td style="text-align:right;">
+4306
+</td>
+<td style="text-align:left;">
+NR3C2
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 2
+</td>
+<td style="text-align:left;">
+P08235
+</td>
+<td style="text-align:left;">
+10.1093/toxsci/kfx274
+</td>
+<td style="text-align:left;">
+<a href="https://pubmed.ncbi.nlm.nih.gov/29216406/" class="external-link uri">https://pubmed.ncbi.nlm.nih.gov/29216406/</a>
+</td>
+<td style="text-align:right;">
+29216406
+</td>
+<td style="text-align:left;">
+High-Throughput H295R Steroidogenesis Assay: Utility as an Alternative
+and a Statistical Approach to Characterize Effects on Steroidogenesis.
+</td>
+<td style="text-align:left;">
+Haggard DE, Karmaus AL, Martin MT, Judson RS, Setzer RW, Paul Friedman K
+</td>
+<td style="text-align:left;">
+Haggard DE, Karmaus AL, Martin MT, Judson RS, Setzer RW, Paul Friedman
+K. High-Throughput H295R Steroidogenesis Assay: Utility as an
+Alternative and a Statistical Approach to Characterize Effects on
+Steroidogenesis. Toxicol Sci. 2018 Apr 1;162(2):509-534. doi:
+10.1093/toxsci/kfx274. Erratum in: Toxicol Sci. 2018 Aug 1;164(2):646.
+PMID: 29216406.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+260
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+891
+</td>
+<td style="text-align:left;">
+CEETOX_H295R
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT
+</td>
+<td style="text-align:left;">
+Data from the assay component CEETOX_H295R_11DCORT was analyzed into 1
+assay endpoint. This assay endpoint, CEETOX_H295R_11DCORT, was analyzed
+with bidirectional fitting relative to DMSO as the negative control and
+baseline of activity. Using a type of inducible reporter, gain or
+loss-of-signal activity using HPLC-MS-MS was used to understand
+synthesis of 11-Deoxycortisol in H295R cell line at 48hr of chemical
+exposure. To generalize the intended target to other relatable targets,
+this assay endpoint is annotated to the steroid hormone intended target
+family, where the subfamily is glucocorticoids.
+</td>
+<td style="text-align:left;">
+Steroidogenesis Bioactivity
+</td>
+<td style="text-align:left;">
+Assays related to steroidogenesis
+</td>
+<td style="text-align:left;">
+detection of steroid hormone
+</td>
+<td style="text-align:left;">
+log2_fold_induction
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:left;">
+Prochloraz;Forskolin
+</td>
+<td style="text-align:left;">
+bidirectional
+</td>
+<td style="text-align:left;">
+molecular messenger
+</td>
+<td style="text-align:left;">
+11-Deoxycortisol
+</td>
+<td style="text-align:left;">
+steroid hormone
+</td>
+<td style="text-align:left;">
+glucocorticoids
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+586
+</td>
+<td style="text-align:left;">
+CEETOX_H295R_11DCORT is one of 23 assay component(s) measured or
+calculated from the CEETOX_H295R assay. It is designed to make
+measurements of hormone induction, a form of inducible reporter, as
+detected with absorbance signals by HPLC-MS-MS technology.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+single
+</td>
+<td style="text-align:left;">
+inducible reporter
+</td>
+<td style="text-align:left;">
+hormone induction
+</td>
+<td style="text-align:left;">
+regulation of steroid hormone biosynthetic process
+</td>
+<td style="text-align:left;">
+Spectrophotometry
+</td>
+<td style="text-align:left;">
+Absorbance
+</td>
+<td style="text-align:left;">
+HPLC-MS-MS
+</td>
+<td style="text-align:left;">
+inducer
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+molecular messenger
+</td>
+<td style="text-align:left;">
+11-Deoxycortisol
+</td>
+<td style="text-align:right;">
+370
+</td>
+<td style="text-align:left;">
+CEETOX_H295R is a cell-based, multiplexed-readout assay that uses H295R,
+a human adrenal gland cell line, with measurements taken at 48 hours
+after chemical dosing in a 96-well plate.
+</td>
+<td style="text-align:right;">
+48
+</td>
+<td style="text-align:right;">
+9606
+</td>
+<td style="text-align:left;">
+human
+</td>
+<td style="text-align:left;">
+adrenal gland
+</td>
+<td style="text-align:left;">
+cell line
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+H295R
+</td>
+<td style="text-align:left;">
+adherent
+</td>
+<td style="text-align:left;">
+microplate: 96-well plate
+</td>
+<td style="text-align:left;">
+cell-based
+</td>
+<td style="text-align:left;">
+cell-based format
+</td>
+<td style="text-align:left;">
+multiplexed
+</td>
+<td style="text-align:left;">
+DMSO
+</td>
+<td style="text-align:right;">
+0.1
+</td>
+<td style="text-align:right;">
+8
+</td>
+<td style="text-align:left;">
+CEETOX
+</td>
+<td style="text-align:left;">
+Ceetox/OpAns
+</td>
+<td style="text-align:left;">
+Ceetox, a part of Cyprotex, is a Contract Research Organization (CRO)
+that in coordination with OpAns, an analytical laboratory, provide
+ADME-tox services.
+</td>
+<td style="text-align:right;">
+202
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 2
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NR3C2
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:left;">
+live
+</td>
+<td style="text-align:right;">
+4306
+</td>
+<td style="text-align:left;">
+NR3C2
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 2
+</td>
+<td style="text-align:left;">
+P08235
+</td>
+<td style="text-align:left;">
+10.1016/j.yrtph.2019.104510
+</td>
+<td style="text-align:left;">
+<a href="https://pubmed.ncbi.nlm.nih.gov/31676319/" class="external-link uri">https://pubmed.ncbi.nlm.nih.gov/31676319/</a>
+</td>
+<td style="text-align:right;">
+31676319
+</td>
+<td style="text-align:left;">
+Development of a prioritization method for chemical-mediated effects on
+steroidogenesis using an integrated statistical analysis of
+high-throughput H295R data
+</td>
+<td style="text-align:left;">
+Haggard DE, Setzer RW, Judson RS, Paul Friedman K
+</td>
+<td style="text-align:left;">
+Haggard DE, Setzer RW, Judson RS, Paul Friedman K. Development of a
+prioritization method for chemical-mediated effects on steroidogenesis
+using an integrated statistical analysis of high-throughput H295R data.
+Regul Toxicol Pharmacol. 2019 Dec;109:104510. doi:
+10.1016/j.yrtph.2019.104510. Epub 2019 Oct 29. PMID: 31676319.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+264
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+</tbody>
 </table>
 </div>
 <p><code><a href="../reference/get_annotation_by_aeid_batch.html">get_annotation_by_aeid_batch()</a></code> retrieves annotation for
@@ -688,7 +1932,9 @@ a list (or vector) of assay endpoint ids (aeids).</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">assays</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_annotation_by_aeid_batch.html">get_annotation_by_aeid_batch</a></span><span class="op">(</span>AEID <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">759</span>,<span class="fl">700</span>,<span class="fl">891</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="co"># return is in list form by aeid, convert to table for output</span></span>
-<span><span class="va">assays</span> <span class="op">&lt;-</span> <span class="fu">data.table</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/data.table/man/rbindlist.html" class="external-link">rbindlist</a></span><span class="op">(</span><span class="va">assays</span><span class="op">)</span></span></code></pre></div>
+<span><span class="va">assays</span> <span class="op">&lt;-</span> <span class="fu">data.table</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/data.table/man/rbindlist.html" class="external-link">rbindlist</a></span><span class="op">(</span><span class="va">assays</span>, fill<span class="op">=</span><span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
+<pre><code><span><span class="co">#&gt; Warning in set(x, j = name, value = value): Tried to assign NULL to column</span></span>
+<span><span class="co">#&gt; 'citations', but this column does not exist to remove</span></span></code></pre>
 <div style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:400px; overflow-x: scroll; width:100%; ">
 <table class="table table table-striped" style="margin-left: auto; margin-right: auto;">
 <thead><tr>
@@ -844,6 +2090,69 @@ assaySourceDesc
 </th>
 <th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
 gene
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+citations_doi
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+citations_url
+</th>
+<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
+citations_pmid
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+citations_title
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+citations_author
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+citations_citation
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+citations_otherId
+</th>
+<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
+citations_citationId
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+citations_otherSource
+</th>
+<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
+gene_geneId
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+gene_geneName
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+gene_description
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+gene_geneSymbol
+</th>
+<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
+gene_organismId
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+gene_trackStatus
+</th>
+<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
+gene_entrezGeneId
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+gene_officialSymbol
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+gene_officialFullName
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+gene_uniprotAccessionNumber
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+assayList_name
+</th>
+<th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
+assayList_description
 </th>
 </tr></thead>
 <tbody>
@@ -1018,6 +2327,319 @@ Tox21 is an interagency agreement between the NIH, NTP, FDA and EPA. NIH
 Chemical Genomics Center (NCGC) is the primary screening facility
 running ultra high-throughput screening assays across a large
 interagency-developed chemical library.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+10.1289/ehp.1002952
+</td>
+<td style="text-align:left;">
+<a href="http://www.ncbi.nlm.nih.gov/pubmed/21543282" class="external-link uri">http://www.ncbi.nlm.nih.gov/pubmed/21543282</a>
+</td>
+<td style="text-align:right;">
+21543282
+</td>
+<td style="text-align:left;">
+Chemical genomics profiling of environmental chemical modulation of
+human nuclear receptors
+</td>
+<td style="text-align:left;">
+Huang R, Xia M, Cho MH, Sakamuru S, Shinn P, Houck KA, Dix DJ, Judson
+RS, Witt KL, Kavlock RJ, Tice RR, Austin CP
+</td>
+<td style="text-align:left;">
+Huang R, Xia M, Cho MH, Sakamuru S, Shinn P, Houck KA, Dix DJ, Judson
+RS, Witt KL, Kavlock RJ, Tice RR, Austin CP. Chemical genomics profiling
+of environmental chemical modulation of human nuclear receptors. Environ
+Health Perspect. 2011 Aug;119(8):1142-8. doi: 10.1289/ehp.1002952. Epub
+2011 May 4. PubMed PMID: 21543282; PubMed Central PMCID: PMC3237348.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+221
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+759
+</td>
+<td style="text-align:left;">
+TOX21_AR_BLA_Agonist
+</td>
+<td style="text-align:left;">
+TOX21_AR_BLA_Agonist_ch1
+</td>
+<td style="text-align:left;">
+TOX21_AR_BLA_Agonist_ch1
+</td>
+<td style="text-align:left;">
+Data from the assay component TOX21_AR_BLA_Agonist_ch1 was analyzed into
+1 assay endpoint. This assay endpoint, TOX21_AR_BLA_Agonist_ch1, was
+analyzed in the positive analysis fitting direction relative to DMSO as
+the negative control and baseline of activity. Using a type of inducible
+reporter, loss-of-signal activity can be used to understand changes in
+the reporter gene as they relate to the gene AR. Furthermore, this assay
+endpoint can be referred to as a secondary readout, because this assay
+has produced multiple assay endpoints where this one serves as artifact
+detection function.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+substrate
+</td>
+<td style="text-align:left;">
+percent_activity
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:left;">
+R1881
+</td>
+<td style="text-align:left;">
+loss
+</td>
+<td style="text-align:left;">
+pathway
+</td>
+<td style="text-align:left;">
+pathway-specified
+</td>
+<td style="text-align:left;">
+channel 1
+</td>
+<td style="text-align:left;">
+baseline control
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+496
+</td>
+<td style="text-align:left;">
+TOX21_AR_BLA_Agonist_ch1 is an assay readout measuring reporter gene via
+receptor activity and designed using inducible reporter (beta lactamase
+induction) detected with GAL4 b-lactamase reporter gene. The signal is
+derived from the uncleaved reporter gene substrate and is used to
+calculate the ratio of cleaved (ch2) to uncleaved (ch1) substrate used
+as the measure of target activity.
+</td>
+<td style="text-align:left;">
+TOX21_AR_BLA_Agonist_ch1 was designed to measure uncleaved reporter gene
+substrate to target nuclear receptor activity at the protein (receptor)
+level, specifically mapping to AR gene(s) using a positive control of
+R1881
+</td>
+<td style="text-align:left;">
+single
+</td>
+<td style="text-align:left;">
+background reporter
+</td>
+<td style="text-align:left;">
+artifact detection
+</td>
+<td style="text-align:left;">
+regulation of transcription factor activity
+</td>
+<td style="text-align:left;">
+Fluorescence
+</td>
+<td style="text-align:left;">
+Fluorescence intensity
+</td>
+<td style="text-align:left;">
+GAL4 b-lactamase reporter gene
+</td>
+<td style="text-align:left;">
+substrate
+</td>
+<td style="text-align:left;">
+CCF4-AM
+</td>
+<td style="text-align:left;">
+protein
+</td>
+<td style="text-align:left;">
+receptor
+</td>
+<td style="text-align:right;">
+310
+</td>
+<td style="text-align:left;">
+TOX21_AR_BLA_Agonist is a cell-based, single-readout assay that uses
+HEK293T, a human kidney cell line, with measurements taken at 24 hours
+after chemical dosing in a 1536-well plate. See tox21-ar-bla-agonist-p1.
+</td>
+<td style="text-align:right;">
+24
+</td>
+<td style="text-align:right;">
+9606
+</td>
+<td style="text-align:left;">
+human
+</td>
+<td style="text-align:left;">
+kidney
+</td>
+<td style="text-align:left;">
+cell line
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+HEK293T
+</td>
+<td style="text-align:left;">
+adherent
+</td>
+<td style="text-align:left;">
+microplate: 1536-well plate
+</td>
+<td style="text-align:left;">
+cell-based
+</td>
+<td style="text-align:left;">
+cell-based format
+</td>
+<td style="text-align:left;">
+single
+</td>
+<td style="text-align:left;">
+DMSO
+</td>
+<td style="text-align:right;">
+0.5
+</td>
+<td style="text-align:right;">
+7
+</td>
+<td style="text-align:left;">
+TOX21
+</td>
+<td style="text-align:left;">
+Tox21/NCGC
+</td>
+<td style="text-align:left;">
+Tox21 is an interagency agreement between the NIH, NTP, FDA and EPA. NIH
+Chemical Genomics Center (NCGC) is the primary screening facility
+running ultra high-throughput screening assays across a large
+interagency-developed chemical library.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+10.1021/acs.chemrestox.6b00347
+</td>
+<td style="text-align:left;">
+<a href="https://pubmed.ncbi.nlm.nih.gov/27933809/" class="external-link uri">https://pubmed.ncbi.nlm.nih.gov/27933809/</a>
+</td>
+<td style="text-align:right;">
+27933809
+</td>
+<td style="text-align:left;">
+Development and Validation of a Computational Model for Androgen
+Receptor Activity
+</td>
+<td style="text-align:left;">
+Kleinstreuer NC, Ceger P, Watt ED, Martin M, Houck K, Browne P, Thomas
+RS, Casey WM, Dix DJ, Allen D, Sakamuru S, Xia M, Huang R, Judson R
+</td>
+<td style="text-align:left;">
+Kleinstreuer NC, Ceger P, Watt ED, Martin M, Houck K, Browne P, Thomas
+RS, Casey WM, Dix DJ, Allen D, Sakamuru S, Xia M, Huang R, Judson R.
+Development and Validation of a Computational Model for Androgen
+Receptor Activity. Chem Res Toxicol. 2017 Apr 17;30(4):946-964. doi:
+10.1021/acs.chemrestox.6b00347. Epub 2016 Dec 9. PMID: 27933809; PMCID:
+PMC5396026.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+266
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
 NA
@@ -1198,9 +2820,565 @@ company, provides a large diverse suite of cell-free binding and
 biochemical assays.
 </td>
 <td style="text-align:left;">
-421 , gamma-aminobutyric acid (GABA) A receptor, alpha 1, NA , Gabra1 ,
-3 , live , 29705 , Gabra1 , gamma-aminobutyric acid (GABA) A receptor,
-alpha 1, P62813
+NA
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+<a href="http://www.ncbi.nlm.nih.gov/pubmed/191147" class="external-link uri">http://www.ncbi.nlm.nih.gov/pubmed/191147</a>
+</td>
+<td style="text-align:right;">
+191147
+</td>
+<td style="text-align:left;">
+Stereospecificity and structure–activity requirements of GABA receptor
+binding in rat brain
+</td>
+<td style="text-align:left;">
+Enna SJ, Collins JF, Snyder SH
+</td>
+<td style="text-align:left;">
+Enna SJ, Collins JF, Snyder SH. Stereospecificity and structure–activity
+requirements of GABA receptor binding in rat brain. Brain Res. 1977 Mar
+18;124(1):185-90. PubMed PMID: 191147.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+5
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+421
+</td>
+<td style="text-align:left;">
+gamma-aminobutyric acid (GABA) A receptor, alpha 1
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+Gabra1
+</td>
+<td style="text-align:right;">
+3
+</td>
+<td style="text-align:left;">
+live
+</td>
+<td style="text-align:right;">
+29705
+</td>
+<td style="text-align:left;">
+Gabra1
+</td>
+<td style="text-align:left;">
+gamma-aminobutyric acid (GABA) A receptor, alpha 1
+</td>
+<td style="text-align:left;">
+P62813
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+700
+</td>
+<td style="text-align:left;">
+NVS_LGIC_rGABAR_NonSelective
+</td>
+<td style="text-align:left;">
+NVS_LGIC_rGABAR_NonSelective
+</td>
+<td style="text-align:left;">
+NVS_LGIC_rGABAR_NonSelective
+</td>
+<td style="text-align:left;">
+Data from the assay component NVS_LGIC_rGABAR_NonSelective was analyzed
+into 1 assay endpoint. This assay endpoint,
+NVS_LGIC_rGABAR_NonSelective, was analyzed in the positive analysis
+fitting direction relative to DMSO as the negative control and baseline
+of activity. Using a type of binding reporter, loss-of-signal activity
+can be used to understand changes in the binding as they relate to the
+gene Gabra1. Furthermore, this assay endpoint can be referred to as a
+primary readout, because the performed assay has only produced 1 assay
+endpoint. To generalize the intended target to other relatable targets,
+this assay endpoint is annotated to the ion channel intended target
+family, where the subfamily is ligand-gated ion channel.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+binding
+</td>
+<td style="text-align:left;">
+percent_activity
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:left;">
+GABA
+</td>
+<td style="text-align:left;">
+loss
+</td>
+<td style="text-align:left;">
+protein
+</td>
+<td style="text-align:left;">
+receptor
+</td>
+<td style="text-align:left;">
+ion channel
+</td>
+<td style="text-align:left;">
+ligand-gated ion channel
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+437
+</td>
+<td style="text-align:left;">
+NVS_LGIC_rGABAR_NonSelective is one of one assay component(s) measured
+or calculated from the NVS_LGIC_rGABAR_NonSelective assay. It is
+designed to make measurements of radioligand binding, a form of binding
+reporter, as detected with scintillation counting signals by
+Filter-based radiodetection technology.
+</td>
+<td style="text-align:left;">
+Changes to scintillation counting signals produced from the
+receptor-ligand binding of the key ligand [[3H]-GABA] are indicative of
+a change in receptor function and kinetics for the Norway rat
+gamma-aminobutyric acid (GABA) A receptor, alpha 1 [GeneSymbol:Gabra1
+&amp;#124; GeneID:29705 &amp;#124; Uniprot_SwissProt_Accession:P62813].
+</td>
+<td style="text-align:left;">
+single
+</td>
+<td style="text-align:left;">
+binding reporter
+</td>
+<td style="text-align:left;">
+radioligand binding
+</td>
+<td style="text-align:left;">
+receptor binding
+</td>
+<td style="text-align:left;">
+Radiometry
+</td>
+<td style="text-align:left;">
+Scintillation counting
+</td>
+<td style="text-align:left;">
+Filter-based radiodetection
+</td>
+<td style="text-align:left;">
+ligand
+</td>
+<td style="text-align:left;">
+[3H]-GABA
+</td>
+<td style="text-align:left;">
+protein
+</td>
+<td style="text-align:left;">
+receptor
+</td>
+<td style="text-align:right;">
+251
+</td>
+<td style="text-align:left;">
+NVS_LGIC_rGABAR_NonSelective is a biochemical, single-readout assay that
+uses extracted gene-proteins from Rat whole brain in a tissue-based
+cell-free assay. Measurements were taken 1 hour after chemical dosing in
+a 48-well plate.
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+10116
+</td>
+<td style="text-align:left;">
+rat
+</td>
+<td style="text-align:left;">
+brain
+</td>
+<td style="text-align:left;">
+tissue-based cell-free
+</td>
+<td style="text-align:left;">
+Rat whole brain
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+microplate: 48-well plate
+</td>
+<td style="text-align:left;">
+biochemical
+</td>
+<td style="text-align:left;">
+protein single format
+</td>
+<td style="text-align:left;">
+single
+</td>
+<td style="text-align:left;">
+DMSO
+</td>
+<td style="text-align:right;">
+0.0
+</td>
+<td style="text-align:right;">
+5
+</td>
+<td style="text-align:left;">
+NVS
+</td>
+<td style="text-align:left;">
+Novascreen
+</td>
+<td style="text-align:left;">
+NovaScreen, part of PerkinElmer, a human and environmental health
+company, provides a large diverse suite of cell-free binding and
+biochemical assays.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+10.1021/tx400021f
+</td>
+<td style="text-align:left;">
+<a href="http://www.ncbi.nlm.nih.gov/pubmed/23611293" class="external-link uri">http://www.ncbi.nlm.nih.gov/pubmed/23611293</a>
+</td>
+<td style="text-align:right;">
+23611293
+</td>
+<td style="text-align:left;">
+Profiling 976 ToxCast chemicals across 331 enzymatic and receptor
+signaling assays
+</td>
+<td style="text-align:left;">
+Sipes NS, Martin MT, Kothiya P, Reif DM, Judson RS, Richard AM, Houck
+KA, Dix DJ, Kavlock RJ, Knudsen TB
+</td>
+<td style="text-align:left;">
+Sipes NS, Martin MT, Kothiya P, Reif DM, Judson RS, Richard AM, Houck
+KA, Dix DJ, Kavlock RJ, Knudsen TB. Profiling 976 ToxCast chemicals
+across 331 enzymatic and receptor signaling assays. Chem Res Toxicol.
+2013 Jun 17;26(6):878-95. doi: 10.1021/tx400021f. Epub 2013 May 16.
+PubMed PMID: 23611293; PubMed Central PMCID: PMC3685188.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+215
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+421
+</td>
+<td style="text-align:left;">
+gamma-aminobutyric acid (GABA) A receptor, alpha 1
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+Gabra1
+</td>
+<td style="text-align:right;">
+3
+</td>
+<td style="text-align:left;">
+live
+</td>
+<td style="text-align:right;">
+29705
+</td>
+<td style="text-align:left;">
+Gabra1
+</td>
+<td style="text-align:left;">
+gamma-aminobutyric acid (GABA) A receptor, alpha 1
+</td>
+<td style="text-align:left;">
+P62813
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+700
+</td>
+<td style="text-align:left;">
+NVS_LGIC_rGABAR_NonSelective
+</td>
+<td style="text-align:left;">
+NVS_LGIC_rGABAR_NonSelective
+</td>
+<td style="text-align:left;">
+NVS_LGIC_rGABAR_NonSelective
+</td>
+<td style="text-align:left;">
+Data from the assay component NVS_LGIC_rGABAR_NonSelective was analyzed
+into 1 assay endpoint. This assay endpoint,
+NVS_LGIC_rGABAR_NonSelective, was analyzed in the positive analysis
+fitting direction relative to DMSO as the negative control and baseline
+of activity. Using a type of binding reporter, loss-of-signal activity
+can be used to understand changes in the binding as they relate to the
+gene Gabra1. Furthermore, this assay endpoint can be referred to as a
+primary readout, because the performed assay has only produced 1 assay
+endpoint. To generalize the intended target to other relatable targets,
+this assay endpoint is annotated to the ion channel intended target
+family, where the subfamily is ligand-gated ion channel.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+binding
+</td>
+<td style="text-align:left;">
+percent_activity
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:left;">
+GABA
+</td>
+<td style="text-align:left;">
+loss
+</td>
+<td style="text-align:left;">
+protein
+</td>
+<td style="text-align:left;">
+receptor
+</td>
+<td style="text-align:left;">
+ion channel
+</td>
+<td style="text-align:left;">
+ligand-gated ion channel
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+437
+</td>
+<td style="text-align:left;">
+NVS_LGIC_rGABAR_NonSelective is one of one assay component(s) measured
+or calculated from the NVS_LGIC_rGABAR_NonSelective assay. It is
+designed to make measurements of radioligand binding, a form of binding
+reporter, as detected with scintillation counting signals by
+Filter-based radiodetection technology.
+</td>
+<td style="text-align:left;">
+Changes to scintillation counting signals produced from the
+receptor-ligand binding of the key ligand [[3H]-GABA] are indicative of
+a change in receptor function and kinetics for the Norway rat
+gamma-aminobutyric acid (GABA) A receptor, alpha 1 [GeneSymbol:Gabra1
+&amp;#124; GeneID:29705 &amp;#124; Uniprot_SwissProt_Accession:P62813].
+</td>
+<td style="text-align:left;">
+single
+</td>
+<td style="text-align:left;">
+binding reporter
+</td>
+<td style="text-align:left;">
+radioligand binding
+</td>
+<td style="text-align:left;">
+receptor binding
+</td>
+<td style="text-align:left;">
+Radiometry
+</td>
+<td style="text-align:left;">
+Scintillation counting
+</td>
+<td style="text-align:left;">
+Filter-based radiodetection
+</td>
+<td style="text-align:left;">
+ligand
+</td>
+<td style="text-align:left;">
+[3H]-GABA
+</td>
+<td style="text-align:left;">
+protein
+</td>
+<td style="text-align:left;">
+receptor
+</td>
+<td style="text-align:right;">
+251
+</td>
+<td style="text-align:left;">
+NVS_LGIC_rGABAR_NonSelective is a biochemical, single-readout assay that
+uses extracted gene-proteins from Rat whole brain in a tissue-based
+cell-free assay. Measurements were taken 1 hour after chemical dosing in
+a 48-well plate.
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+10116
+</td>
+<td style="text-align:left;">
+rat
+</td>
+<td style="text-align:left;">
+brain
+</td>
+<td style="text-align:left;">
+tissue-based cell-free
+</td>
+<td style="text-align:left;">
+Rat whole brain
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+microplate: 48-well plate
+</td>
+<td style="text-align:left;">
+biochemical
+</td>
+<td style="text-align:left;">
+protein single format
+</td>
+<td style="text-align:left;">
+single
+</td>
+<td style="text-align:left;">
+DMSO
+</td>
+<td style="text-align:right;">
+0.0
+</td>
+<td style="text-align:right;">
+5
+</td>
+<td style="text-align:left;">
+NVS
+</td>
+<td style="text-align:left;">
+Novascreen
+</td>
+<td style="text-align:left;">
+NovaScreen, part of PerkinElmer, a human and environmental health
+company, provides a large diverse suite of cell-free binding and
+biochemical assays.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+10.1016/j.tox.2010.12.010
+</td>
+<td style="text-align:left;">
+<a href="http://www.ncbi.nlm.nih.gov/pubmed/21251949" class="external-link uri">http://www.ncbi.nlm.nih.gov/pubmed/21251949</a>
+</td>
+<td style="text-align:right;">
+21251949
+</td>
+<td style="text-align:left;">
+Activity profiles of 309 ToxCast™ chemicals evaluated across 292
+biochemical targets
+</td>
+<td style="text-align:left;">
+Knudsen TB, Houck KA, Sipes NS, Singh AV, Judson RS, Martin MT, Weissman
+A, Kleinstreuer NC, Mortensen HM, Reif DM, Rabinowitz JR, Setzer RW,
+Richard AM, Dix DJ, Kavlock RJ
+</td>
+<td style="text-align:left;">
+Knudsen TB, Houck KA, Sipes NS, Singh AV, Judson RS, Martin MT, Weissman
+A, Kleinstreuer NC, Mortensen HM, Reif DM, Rabinowitz JR, Setzer RW,
+Richard AM, Dix DJ, Kavlock RJ. Activity profiles of 309 ToxCast™
+chemicals evaluated across 292 biochemical targets. Toxicology. 2011 Mar
+28;282(1-2):1-15. doi: 10.1016/j.tox.2010.12.010. Epub 2011 Jan 18.
+PubMed PMID: 21251949.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+216
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+421
+</td>
+<td style="text-align:left;">
+gamma-aminobutyric acid (GABA) A receptor, alpha 1
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+Gabra1
+</td>
+<td style="text-align:right;">
+3
+</td>
+<td style="text-align:left;">
+live
+</td>
+<td style="text-align:right;">
+29705
+</td>
+<td style="text-align:left;">
+Gabra1
+</td>
+<td style="text-align:left;">
+gamma-aminobutyric acid (GABA) A receptor, alpha 1
+</td>
+<td style="text-align:left;">
+P62813
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
 </td>
 </tr>
 <tr>
@@ -1228,7 +3406,7 @@ this assay endpoint is annotated to the steroid hormone intended target
 family, where the subfamily is glucocorticoids.
 </td>
 <td style="text-align:left;">
-Steroidogenesis Bioactivity , Assays related to steroidogenesis
+NA
 </td>
 <td style="text-align:left;">
 detection of steroid hormone
@@ -1369,12 +3547,76 @@ that in coordination with OpAns, an analytical laboratory, provide
 ADME-tox services.
 </td>
 <td style="text-align:left;">
-145 , 202 , nuclear receptor subfamily 3, group C, member 1
-(glucocorticoid receptor), nuclear receptor subfamily 3, group C, member
-2 , NA , NA , NR3C1 , NR3C2 , 1 , 1 , live , live , 2908 , 4306 , NR3C1
-, NR3C2 , nuclear receptor subfamily 3, group C, member 1
-(glucocorticoid receptor), nuclear receptor subfamily 3, group C, member
-2 , P04150 , P08235
+NA
+</td>
+<td style="text-align:left;">
+10.1093/toxsci/kfw002
+</td>
+<td style="text-align:left;">
+<a href="https://pubmed.ncbi.nlm.nih.gov/26781511/" class="external-link uri">https://pubmed.ncbi.nlm.nih.gov/26781511/</a>
+</td>
+<td style="text-align:right;">
+26781511
+</td>
+<td style="text-align:left;">
+High-Throughput Screening of Chemical Effects on Steroidogenesis Using
+H295R Human Adrenocortical Carcinoma Cells
+</td>
+<td style="text-align:left;">
+Karmaus AL, Toole CM, Filer DL, Lewis KC, Martin MT
+</td>
+<td style="text-align:left;">
+Karmaus AL, Toole CM, Filer DL, Lewis KC, Martin MT. High-Throughput
+Screening of Chemical Effects on Steroidogenesis Using H295R Human
+Adrenocortical Carcinoma Cells. Toxicol Sci. 2016 Apr;150(2):323-32.
+doi: 10.1093/toxsci/kfw002. Epub 2016 Jan 18. PMID: 26781511; PMCID:
+PMC4809454.
+</td>
+<td style="text-align:left;">
+0
+</td>
+<td style="text-align:right;">
+245
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+145
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 1 (glucocorticoid
+receptor)
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NR3C1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:left;">
+live
+</td>
+<td style="text-align:right;">
+2908
+</td>
+<td style="text-align:left;">
+NR3C1
+</td>
+<td style="text-align:left;">
+nuclear receptor subfamily 3, group C, member 1 (glucocorticoid
+receptor)
+</td>
+<td style="text-align:left;">
+P04150
+</td>
+<td style="text-align:left;">
+Steroidogenesis Bioactivity
+</td>
+<td style="text-align:left;">
+Assays related to steroidogenesis
 </td>
 </tr>
 </tbody>
@@ -1386,7 +3628,7 @@ ADME-tox services.
 </h3>
 <p><code><a href="../reference/get_all_assays.html">get_all_assays()</a></code> retrieves all annotations for all
 assays available.</p>
-<div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">all_assays</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_all_assays.html">get_all_assays</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 </div>
 </div>
@@ -1402,7 +3644,7 @@ are available to the user.</p>
 <p><code><a href="../reference/get_bioactivity_summary.html">get_bioactivity_summary()</a></code> retrieves a summary of the
 number of active hits compared to the total number tested for both
 multiple and single concentration by aeid.</p>
-<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">summary</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_bioactivity_summary.html">get_bioactivity_summary</a></span><span class="op">(</span>AEID <span class="op">=</span> <span class="st">"891"</span><span class="op">)</span></span></code></pre></div>
 <div style="border: 1px solid #ddd; padding: 5px; overflow-x: scroll; width:100%; ">
 <table class="table table table-striped" style="margin-left: auto; margin-right: auto;">
@@ -1428,7 +3670,7 @@ totalSc
 891
 </td>
 <td style="text-align:right;">
-178
+176
 </td>
 <td style="text-align:right;">
 576
@@ -1445,7 +3687,7 @@ totalSc
 <p><code><a href="../reference/get_bioactivity_summary_batch.html">get_bioactivity_summary_batch()</a></code> retrieves a summary for
 a list (or vector) of assay endpoint ids (aeids). Output is the same as
 previous get_bioactivity_summary().</p>
-<div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">summary</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_bioactivity_summary_batch.html">get_bioactivity_summary_batch</a></span><span class="op">(</span>AEID <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">759</span>,<span class="fl">700</span>,<span class="fl">891</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level3">
@@ -1458,7 +3700,7 @@ information, level 3 concentration-response values, level 4 fit
 parameters, level 5 hit parameters, and level 6 flags for individual
 chemicals tested. An example for each request parameter is provided
 below:</p>
-<div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb7"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># By spid</span></span>
 <span><span class="va">spid_data</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_bioactivity_details.html">get_bioactivity_details</a></span><span class="op">(</span>SPID <span class="op">=</span> <span class="st">'TP0000904H05'</span><span class="op">)</span></span></code></pre></div>
 <div style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:400px; overflow-x: scroll; width:100%; ">
@@ -1951,13 +4193,16 @@ poly2_success
 gnls_ac50_loss
 </th>
 <th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
-a
-</th>
-<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
-b
+p
 </th>
 <th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
 er
+</th>
+<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
+ga
+</th>
+<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
+tp
 </th>
 <th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
 ac5
@@ -2005,18 +4250,6 @@ hitcall
 top_over_cutoff
 </th>
 <th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
-p
-</th>
-<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
-ga
-</th>
-<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
-tp
-</th>
-<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
-acc
-</th>
-<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
 q
 </th>
 <th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
@@ -2024,6 +4257,15 @@ la
 </th>
 <th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
 ac50_loss
+</th>
+<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
+acc
+</th>
+<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
+a
+</th>
+<th style="text-align:right;position: sticky; top:0; background-color: #FFFFFF;">
+b
 </th>
 <th style="text-align:left;position: sticky; top:0; background-color: #FFFFFF;">
 flag
@@ -2033,577 +4275,6 @@ mc6MthdId
 </th>
 </tr></thead>
 <tbody>
-<tr>
-<td style="text-align:right;">
-0.0229
-</td>
-<td style="text-align:right;">
-626
-</td>
-<td style="text-align:left;">
-DTXSID2045232
-</td>
-<td style="text-align:left;">
-Tiratricol
-</td>
-<td style="text-align:left;">
-TP0000904H05
-</td>
-<td style="text-align:right;">
-12887828
-</td>
-<td style="text-align:right;">
-45232
-</td>
-<td style="text-align:left;">
-51-24-1
-</td>
-<td style="text-align:right;">
-4.884792
-</td>
-<td style="text-align:right;">
-0.8775429
-</td>
-<td style="text-align:right;">
--29.656961
-</td>
-<td style="text-align:right;">
-0.8775429
-</td>
-<td style="text-align:right;">
-0.0686
-</td>
-<td style="text-align:right;">
-0.8775429
-</td>
-<td style="text-align:right;">
-0.0686
-</td>
-<td style="text-align:right;">
-50
-</td>
-<td style="text-align:right;">
-8
-</td>
-<td style="text-align:right;">
-8
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-2
-</td>
-<td style="text-align:right;">
-16379290
-</td>
-<td style="text-align:left;">
-poly2
-</td>
-<td style="text-align:right;">
-0.0000000
-</td>
-<td style="text-align:right;">
-15
-</td>
-<td style="text-align:right;">
-29.30875
-</td>
-<td style="text-align:left;">
-NA
-</td>
-<td style="text-align:right;">
-4
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-20
-</td>
-<td style="text-align:left;">
-mM
-</td>
-<td style="text-align:left;">
-uM
-</td>
-<td style="text-align:left;">
-0.07, 0.20, 50.00, 0.60, 6.00, 2.00, 20.00, 0.02
-</td>
-<td style="text-align:left;">
-0.8775429, -11.2285600, -14.8185082, -0.6182688, -7.8181093,
--14.0007978, -29.6569605, -0.8775429
-</td>
-<td style="text-align:right;">
--6.0702045
-</td>
-<td style="text-align:right;">
-0.3000003
-</td>
-<td style="text-align:right;">
--2.711843e+03
-</td>
-<td style="text-align:right;">
-7441.885814
-</td>
-<td style="text-align:right;">
--54.58103
-</td>
-<td style="text-align:right;">
-2405.3228
-</td>
-<td style="text-align:right;">
-0.3000006
-</td>
-<td style="text-align:right;">
-0.6175352
-</td>
-<td style="text-align:right;">
-0.9307726
-</td>
-<td style="text-align:right;">
-4.6318012
-</td>
-<td style="text-align:right;">
-0.7400409
-</td>
-<td style="text-align:right;">
-1.760591
-</td>
-<td style="text-align:right;">
-2.380613
-</td>
-<td style="text-align:right;">
-2.071027
-</td>
-<td style="text-align:right;">
-1.748329
-</td>
-<td style="text-align:right;">
-1.740729
-</td>
-<td style="text-align:right;">
-2.2064235
-</td>
-<td style="text-align:right;">
--18.458510
-</td>
-<td style="text-align:right;">
-1.703215
-</td>
-<td style="text-align:right;">
-1.506502
-</td>
-<td style="text-align:right;">
--17.860667
-</td>
-<td style="text-align:right;">
-1.6138931
-</td>
-<td style="text-align:right;">
-1.7911313
-</td>
-<td style="text-align:right;">
-56.640545
-</td>
-<td style="text-align:right;">
--25.241775
-</td>
-<td style="text-align:right;">
-1.698389
-</td>
-<td style="text-align:right;">
-1.4757200
-</td>
-<td style="text-align:right;">
--18.738319
-</td>
-<td style="text-align:right;">
--0.3667076
-</td>
-<td style="text-align:right;">
-138.940662
-</td>
-<td style="text-align:right;">
--56.94594
-</td>
-<td style="text-align:right;">
-60.35395
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-7.121776
-</td>
-<td style="text-align:right;">
--19.628852
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-66.57834
-</td>
-<td style="text-align:right;">
-13.621085
-</td>
-<td style="text-align:right;">
-66.22422
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-10.633345
-</td>
-<td style="text-align:right;">
--18.281476
-</td>
-<td style="text-align:right;">
-62.69192
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-7.293255
-</td>
-<td style="text-align:right;">
--20.0486024
-</td>
-<td style="text-align:right;">
-59.61499
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-6.527632
-</td>
-<td style="text-align:right;">
--18.458510
-</td>
-<td style="text-align:right;">
-61.04651
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-6.361832
-</td>
-<td style="text-align:right;">
--17.860667
-</td>
-<td style="text-align:right;">
-64.02799
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-5.968834
-</td>
-<td style="text-align:right;">
--22.747895
-</td>
-<td style="text-align:right;">
-61.19351
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-6.520715
-</td>
-<td style="text-align:right;">
--18.738319
-</td>
-<td style="text-align:right;">
-2.072444
-</td>
-<td style="text-align:right;">
--2.4398694
-</td>
-<td style="text-align:right;">
-0.0428454
-</td>
-<td style="text-align:right;">
-1.327698
-</td>
-<td style="text-align:right;">
-3.2203755
-</td>
-<td style="text-align:right;">
-4.960641
-</td>
-<td style="text-align:right;">
-0.1510443
-</td>
-<td style="text-align:right;">
-7.091262
-</td>
-<td style="text-align:right;">
-3.521075e+04
-</td>
-<td style="text-align:right;">
-25.04199
-</td>
-<td style="text-align:right;">
-96416.588359
-</td>
-<td style="text-align:right;">
-102.1019
-</td>
-<td style="text-align:right;">
-6.369833
-</td>
-<td style="text-align:right;">
-8433.7604
-</td>
-<td style="text-align:right;">
-0.2015822
-</td>
-<td style="text-align:right;">
-2.2064235
-</td>
-<td style="text-align:right;">
-1.506502
-</td>
-<td style="text-align:right;">
-0.4072550
-</td>
-<td style="text-align:right;">
-1.4475269
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-1.4757200
-</td>
-<td style="text-align:right;">
-0.6919730
-</td>
-<td style="text-align:right;">
-64.21818
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-10.625247
-</td>
-<td style="text-align:right;">
--18.33538
-</td>
-<td style="text-align:right;">
-55.06349
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-5.370346
-</td>
-<td style="text-align:right;">
--28.796677
-</td>
-<td style="text-align:right;">
-0.3396369
-</td>
-<td style="text-align:left;">
-NA
-</td>
-<td style="text-align:right;">
-0.3523258
-</td>
-<td style="text-align:right;">
-0.3478201
-</td>
-<td style="text-align:right;">
-0.3322922
-</td>
-<td style="text-align:right;">
-5.9012002
-</td>
-<td style="text-align:right;">
-9.384476
-</td>
-<td style="text-align:right;">
-0.3212946
-</td>
-<td style="text-align:right;">
-1.9544275
-</td>
-<td style="text-align:right;">
-5.597667
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-0.3268034
-</td>
-<td style="text-align:right;">
-2.7312432
-</td>
-<td style="text-align:right;">
-8.136911
-</td>
-<td style="text-align:right;">
-0.1558547
-</td>
-<td style="text-align:right;">
-25
-</td>
-<td style="text-align:right;">
-6.686359
-</td>
-<td style="text-align:right;">
-0.3523339
-</td>
-<td style="text-align:right;">
-0.2283429
-</td>
-<td style="text-align:right;">
-0.0047863
-</td>
-<td style="text-align:right;">
-0.3771307
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-58.217649
-</td>
-<td style="text-align:right;">
-138.9406617
-</td>
-<td style="text-align:right;">
--56.94594
-</td>
-<td style="text-align:right;">
-1.3276978
-</td>
-<td style="text-align:right;">
-0.5963730
-</td>
-<td style="text-align:right;">
-4.2358216
-</td>
-<td style="text-align:right;">
-9.566112
-</td>
-<td style="text-align:right;">
--24.53175
-</td>
-<td style="text-align:right;">
--28.796677
-</td>
-<td style="text-align:right;">
-1.2057864
-</td>
-<td style="text-align:right;">
-2.4674210
-</td>
-<td style="text-align:right;">
-6.6863590
-</td>
-<td style="text-align:right;">
-4.0068857
-</td>
-<td style="text-align:right;">
-4.6478221
-</td>
-<td style="text-align:right;">
-5.370346
-</td>
-<td style="text-align:right;">
-3.0721482
-</td>
-<td style="text-align:right;">
-0.0031493
-</td>
-<td style="text-align:right;">
-0.0000000
-</td>
-<td style="text-align:right;">
-0.9825282
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:left;">
-Inactive with multiple concs above baseline (3*bmad), Borderline ,
-Average number of replicates per conc &lt; 2
-</td>
-<td style="text-align:left;">
-8, 11, 13
-</td>
-</tr>
 <tr>
 <td style="text-align:right;">
 0.0229
@@ -2715,16 +4386,16 @@ uM
 0.9725997
 </td>
 <td style="text-align:right;">
--1.730091e+03
+-1730.0908
 </td>
 <td style="text-align:right;">
-4115.726731
+4115.727
 </td>
 <td style="text-align:right;">
--1104.86345
+-1104.863447
 </td>
 <td style="text-align:right;">
-2708.6071
+2708.60709
 </td>
 <td style="text-align:right;">
 0.9932585
@@ -2754,7 +4425,7 @@ uM
 1.917690
 </td>
 <td style="text-align:right;">
-1.958542
+1.9585418
 </td>
 <td style="text-align:right;">
 11.1577160
@@ -2763,10 +4434,10 @@ uM
 -23.045066
 </td>
 <td style="text-align:right;">
-1.592482
+1.5924823
 </td>
 <td style="text-align:right;">
-12.187121
+12.1871206
 </td>
 <td style="text-align:right;">
 -24.956476
@@ -2781,10 +4452,10 @@ uM
 305.576232
 </td>
 <td style="text-align:right;">
--30.535733
+-30.53573
 </td>
 <td style="text-align:right;">
-1.607360
+1.6073603
 </td>
 <td style="text-align:right;">
 9.7389505
@@ -2796,7 +4467,7 @@ uM
 -0.4226739
 </td>
 <td style="text-align:right;">
-132.500458
+132.50046
 </td>
 <td style="text-align:right;">
 -61.65966
@@ -2844,7 +4515,7 @@ uM
 9.535148
 </td>
 <td style="text-align:right;">
--21.1516948
+-21.151695
 </td>
 <td style="text-align:right;">
 63.33981
@@ -2880,7 +4551,7 @@ uM
 4.821409
 </td>
 <td style="text-align:right;">
--26.344748
+-26.34475
 </td>
 <td style="text-align:right;">
 58.59863
@@ -2907,7 +4578,7 @@ uM
 1.788548
 </td>
 <td style="text-align:right;">
-1.4843068
+1.484307
 </td>
 <td style="text-align:right;">
 24.516548
@@ -2919,13 +4590,13 @@ uM
 6.081318
 </td>
 <td style="text-align:right;">
-2.881469e+04
+28814.695
 </td>
 <td style="text-align:right;">
 25.07593
 </td>
 <td style="text-align:right;">
-68062.477355
+68062.48
 </td>
 <td style="text-align:right;">
 20601.8937
@@ -2934,7 +4605,7 @@ uM
 25.001427
 </td>
 <td style="text-align:right;">
-43186.3469
+43186.35
 </td>
 <td style="text-align:right;">
 1.0431135
@@ -2943,7 +4614,7 @@ uM
 11.1577160
 </td>
 <td style="text-align:right;">
-12.187121
+12.1871206
 </td>
 <td style="text-align:right;">
 10.8455807
@@ -2973,7 +4644,7 @@ NA
 9.536090
 </td>
 <td style="text-align:right;">
--21.13370
+-21.133696
 </td>
 <td style="text-align:right;">
 61.42218
@@ -2985,7 +4656,7 @@ NA
 7.922117
 </td>
 <td style="text-align:right;">
--26.167042
+-26.16704
 </td>
 <td style="text-align:right;">
 0.3570095
@@ -3090,16 +4761,19 @@ NA
 1
 </td>
 <td style="text-align:right;">
-463.044973
+463.04497
 </td>
 <td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
+7.9999997
 </td>
 <td style="text-align:right;">
 1.5924823
+</td>
+<td style="text-align:right;">
+12.1871206
+</td>
+<td style="text-align:right;">
+-24.956476
 </td>
 <td style="text-align:right;">
 8.8014757
@@ -3147,13 +4821,10 @@ NA
 0.9825563
 </td>
 <td style="text-align:right;">
-7.9999997
+NA
 </td>
 <td style="text-align:right;">
-12.1871206
-</td>
-<td style="text-align:right;">
--24.956476
+NA
 </td>
 <td style="text-align:right;">
 NA
@@ -3173,6 +4844,577 @@ Average number of replicates per conc &lt; 2
 </td>
 <td style="text-align:left;">
 8, 11, 13
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+0.0229
+</td>
+<td style="text-align:right;">
+704
+</td>
+<td style="text-align:left;">
+DTXSID2045232
+</td>
+<td style="text-align:left;">
+Tiratricol
+</td>
+<td style="text-align:left;">
+TP0000904H05
+</td>
+<td style="text-align:right;">
+12896179
+</td>
+<td style="text-align:right;">
+45232
+</td>
+<td style="text-align:left;">
+51-24-1
+</td>
+<td style="text-align:right;">
+3.763468
+</td>
+<td style="text-align:right;">
+10.4972251
+</td>
+<td style="text-align:right;">
+-5.412235
+</td>
+<td style="text-align:right;">
+10.4972251
+</td>
+<td style="text-align:right;">
+5.5600
+</td>
+<td style="text-align:right;">
+10.4972251
+</td>
+<td style="text-align:right;">
+5.5600
+</td>
+<td style="text-align:right;">
+50
+</td>
+<td style="text-align:right;">
+8
+</td>
+<td style="text-align:right;">
+8
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+16387641
+</td>
+<td style="text-align:left;">
+gnls
+</td>
+<td style="text-align:right;">
+0.0000000
+</td>
+<td style="text-align:right;">
+13
+</td>
+<td style="text-align:right;">
+22.58081
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+4
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+20
+</td>
+<td style="text-align:left;">
+mM
+</td>
+<td style="text-align:left;">
+uM
+</td>
+<td style="text-align:left;">
+20.00, 0.20, 0.07, 0.60, 6.00, 0.02, 50.00, 2.00
+</td>
+<td style="text-align:left;">
+8.2713017, -5.4122348, -0.5697089, 1.1526459, 10.4972251, 0.5697089,
+5.4107316, 9.9353328
+</td>
+<td style="text-align:right;">
+2.8561317
+</td>
+<td style="text-align:right;">
+0.3000003
+</td>
+<td style="text-align:right;">
+642.1443
+</td>
+<td style="text-align:right;">
+4228.880
+</td>
+<td style="text-align:right;">
+52.081862
+</td>
+<td style="text-align:right;">
+20331.34881
+</td>
+<td style="text-align:right;">
+0.3000036
+</td>
+<td style="text-align:right;">
+7.9992792
+</td>
+<td style="text-align:right;">
+3.6533576
+</td>
+<td style="text-align:right;">
+0.8696572
+</td>
+<td style="text-align:right;">
+7.9999994
+</td>
+<td style="text-align:right;">
+1.328741
+</td>
+<td style="text-align:right;">
+1.749321
+</td>
+<td style="text-align:right;">
+1.558907
+</td>
+<td style="text-align:right;">
+1.385367
+</td>
+<td style="text-align:right;">
+0.9095342
+</td>
+<td style="text-align:right;">
+0.8900502
+</td>
+<td style="text-align:right;">
+8.504842
+</td>
+<td style="text-align:right;">
+0.5208998
+</td>
+<td style="text-align:right;">
+0.7542734
+</td>
+<td style="text-align:right;">
+8.881312
+</td>
+<td style="text-align:right;">
+-0.8554326
+</td>
+<td style="text-align:right;">
+1.1462483
+</td>
+<td style="text-align:right;">
+36.247554
+</td>
+<td style="text-align:right;">
+12.55058
+</td>
+<td style="text-align:right;">
+0.5216943
+</td>
+<td style="text-align:right;">
+0.7818984
+</td>
+<td style="text-align:right;">
+8.882987
+</td>
+<td style="text-align:right;">
+0.1525444
+</td>
+<td style="text-align:right;">
+-50.22290
+</td>
+<td style="text-align:right;">
+-56.70574
+</td>
+<td style="text-align:right;">
+53.03602
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+4.318607
+</td>
+<td style="text-align:right;">
+9.235697
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+55.65799
+</td>
+<td style="text-align:right;">
+6.498683
+</td>
+<td style="text-align:right;">
+57.05318
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+5.652232
+</td>
+<td style="text-align:right;">
+7.637430
+</td>
+<td style="text-align:right;">
+55.19971
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+4.354875
+</td>
+<td style="text-align:right;">
+9.337242
+</td>
+<td style="text-align:right;">
+46.89906
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+3.082655
+</td>
+<td style="text-align:right;">
+8.504842
+</td>
+<td style="text-align:right;">
+43.97684
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+2.400069
+</td>
+<td style="text-align:right;">
+8.881312
+</td>
+<td style="text-align:right;">
+36.41215
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1.942908
+</td>
+<td style="text-align:right;">
+10.93896
+</td>
+<td style="text-align:right;">
+43.98456
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+2.400696
+</td>
+<td style="text-align:right;">
+8.882987
+</td>
+<td style="text-align:right;">
+1.558316
+</td>
+<td style="text-align:right;">
+0.8856758
+</td>
+<td style="text-align:right;">
+-0.0156188
+</td>
+<td style="text-align:right;">
+1.201443
+</td>
+<td style="text-align:right;">
+1.849398
+</td>
+<td style="text-align:right;">
+4.960638
+</td>
+<td style="text-align:right;">
+0.1735706
+</td>
+<td style="text-align:right;">
+6.885946
+</td>
+<td style="text-align:right;">
+7359.792
+</td>
+<td style="text-align:right;">
+25.07390
+</td>
+<td style="text-align:right;">
+47948.21
+</td>
+<td style="text-align:right;">
+134.6849
+</td>
+<td style="text-align:right;">
+5.675011
+</td>
+<td style="text-align:right;">
+127229.24
+</td>
+<td style="text-align:right;">
+0.2018678
+</td>
+<td style="text-align:right;">
+0.8900502
+</td>
+<td style="text-align:right;">
+0.7542734
+</td>
+<td style="text-align:right;">
+81.0141560
+</td>
+<td style="text-align:right;">
+1.0928433
+</td>
+<td style="text-align:right;">
+0.5950828
+</td>
+<td style="text-align:right;">
+3.194712e-01
+</td>
+<td style="text-align:right;">
+0.7818984
+</td>
+<td style="text-align:right;">
+14.4781200
+</td>
+<td style="text-align:right;">
+55.04534
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+5.649928
+</td>
+<td style="text-align:right;">
+7.627218
+</td>
+<td style="text-align:right;">
+51.97189
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+4.234931
+</td>
+<td style="text-align:right;">
+10.43486
+</td>
+<td style="text-align:right;">
+0.3168517
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+0.3261873
+</td>
+<td style="text-align:right;">
+0.3237170
+</td>
+<td style="text-align:right;">
+0.3237301
+</td>
+<td style="text-align:right;">
+0.4957043
+</td>
+<td style="text-align:right;">
+1.572377
+</td>
+<td style="text-align:right;">
+0.3666036
+</td>
+<td style="text-align:right;">
+1.5424056
+</td>
+<td style="text-align:right;">
+1.044518
+</td>
+<td style="text-align:right;">
+0.4718893
+</td>
+<td style="text-align:right;">
+0.1458163
+</td>
+<td style="text-align:right;">
+1.607751e+01
+</td>
+<td style="text-align:right;">
+2.220402
+</td>
+<td style="text-align:right;">
+0.3666747
+</td>
+<td style="text-align:right;">
+0.3541030
+</td>
+<td style="text-align:right;">
+1.046842
+</td>
+<td style="text-align:right;">
+0.0905999
+</td>
+<td style="text-align:right;">
+25
+</td>
+<td style="text-align:right;">
+6.677139
+</td>
+<td style="text-align:right;">
+0.3261555
+</td>
+<td style="text-align:right;">
+0.3171837
+</td>
+<td style="text-align:right;">
+0.0065652
+</td>
+<td style="text-align:right;">
+0.3528699
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+48.78006
+</td>
+<td style="text-align:right;">
+3.6533576
+</td>
+<td style="text-align:right;">
+-0.8554326
+</td>
+<td style="text-align:right;">
+1.1462483
+</td>
+<td style="text-align:right;">
+12.550585
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+9.289142
+</td>
+<td style="text-align:right;">
+-12.20608
+</td>
+<td style="text-align:right;">
+10.938959
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+1.0928433
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+1.942908
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+0.0000662
+</td>
+<td style="text-align:right;">
+0.0000000
+</td>
+<td style="text-align:right;">
+0.4844361
+</td>
+<td style="text-align:right;">
+0.8696572
+</td>
+<td style="text-align:right;">
+36.24755
+</td>
+<td style="text-align:right;">
+48.78006
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+Average number of replicates per conc &lt; 2 , No median responses above
+baseline (3*bmad)
+</td>
+<td style="text-align:left;">
+13, 20
 </td>
 </tr>
 <tr>
@@ -3288,16 +5530,16 @@ uM
 0.3000004
 </td>
 <td style="text-align:right;">
--1.775376e+04
+-17753.7579
 </td>
 <td style="text-align:right;">
-8376.427233
+8376.427
 </td>
 <td style="text-align:right;">
--812.05996
+-812.059964
 </td>
 <td style="text-align:right;">
-49391.5516
+49391.55162
 </td>
 <td style="text-align:right;">
 0.3029441
@@ -3327,7 +5569,7 @@ uM
 2.900564
 </td>
 <td style="text-align:right;">
-2.577567
+2.5775674
 </td>
 <td style="text-align:right;">
 0.8553126
@@ -3336,10 +5578,10 @@ uM
 -83.570441
 </td>
 <td style="text-align:right;">
-2.563366
+2.5633659
 </td>
 <td style="text-align:right;">
-1.136672
+1.1366717
 </td>
 <td style="text-align:right;">
 -86.462430
@@ -3354,10 +5596,10 @@ uM
 4219.668077
 </td>
 <td style="text-align:right;">
--89.183182
+-89.18318
 </td>
 <td style="text-align:right;">
-2.559496
+2.5594962
 </td>
 <td style="text-align:right;">
 0.9379508
@@ -3369,7 +5611,7 @@ uM
 -2.1305135
 </td>
 <td style="text-align:right;">
-520.837474
+520.83747
 </td>
 <td style="text-align:right;">
 -63.81363
@@ -3417,7 +5659,7 @@ uM
 20.350198
 </td>
 <td style="text-align:right;">
--107.0361115
+-107.036112
 </td>
 <td style="text-align:right;">
 139.80105
@@ -3453,7 +5695,7 @@ uM
 14.261829
 </td>
 <td style="text-align:right;">
--89.091528
+-89.09153
 </td>
 <td style="text-align:right;">
 140.75334
@@ -3480,7 +5722,7 @@ uM
 3.084584
 </td>
 <td style="text-align:right;">
-6.4815138
+6.481514
 </td>
 <td style="text-align:right;">
 4.960644
@@ -3492,13 +5734,13 @@ uM
 36.167728
 </td>
 <td style="text-align:right;">
-1.411999e+05
+141199.893
 </td>
 <td style="text-align:right;">
 25.03731
 </td>
 <td style="text-align:right;">
-66502.744213
+66502.74
 </td>
 <td style="text-align:right;">
 934.8211
@@ -3507,7 +5749,7 @@ uM
 5.610005
 </td>
 <td style="text-align:right;">
-147868.4422
+147868.44
 </td>
 <td style="text-align:right;">
 0.0685320
@@ -3516,7 +5758,7 @@ uM
 0.8553126
 </td>
 <td style="text-align:right;">
-1.136672
+1.1366717
 </td>
 <td style="text-align:right;">
 0.2449815
@@ -3528,7 +5770,7 @@ uM
 0.3863434
 </td>
 <td style="text-align:right;">
-143203.1221
+1.432031e+05
 </td>
 <td style="text-align:right;">
 0.9379508
@@ -3546,7 +5788,7 @@ uM
 40.343133
 </td>
 <td style="text-align:right;">
--106.52568
+-106.525677
 </td>
 <td style="text-align:right;">
 158.37473
@@ -3558,7 +5800,7 @@ uM
 28.515527
 </td>
 <td style="text-align:right;">
--100.632522
+-100.63252
 </td>
 <td style="text-align:right;">
 0.2232436
@@ -3600,7 +5842,7 @@ NA
 4.759484e+08
 </td>
 <td style="text-align:right;">
-10.20386
+10.203861
 </td>
 <td style="text-align:right;">
 0.2157103
@@ -3663,16 +5905,19 @@ NA
 1
 </td>
 <td style="text-align:right;">
-4220.938131
-</td>
-<td style="text-align:right;">
-NA
+4220.93813
 </td>
 <td style="text-align:right;">
 NA
 </td>
 <td style="text-align:right;">
 2.5775674
+</td>
+<td style="text-align:right;">
+0.8553126
+</td>
+<td style="text-align:right;">
+-83.570441
 </td>
 <td style="text-align:right;">
 0.0632936
@@ -3723,16 +5968,13 @@ NA
 NA
 </td>
 <td style="text-align:right;">
-0.8553126
-</td>
-<td style="text-align:right;">
--83.570441
-</td>
-<td style="text-align:right;">
-0.4306268
+NA
 </td>
 <td style="text-align:right;">
 NA
+</td>
+<td style="text-align:right;">
+0.4306268
 </td>
 <td style="text-align:right;">
 NA
@@ -3745,6 +5987,1148 @@ Bmd &gt; ac50, indication of high baseline variability
 </td>
 <td style="text-align:left;">
 9
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+0.0229
+</td>
+<td style="text-align:right;">
+679
+</td>
+<td style="text-align:left;">
+DTXSID2045232
+</td>
+<td style="text-align:left;">
+Tiratricol
+</td>
+<td style="text-align:left;">
+TP0000904H05
+</td>
+<td style="text-align:right;">
+12893137
+</td>
+<td style="text-align:right;">
+45232
+</td>
+<td style="text-align:left;">
+51-24-1
+</td>
+<td style="text-align:right;">
+5.621579
+</td>
+<td style="text-align:right;">
+6.6124867
+</td>
+<td style="text-align:right;">
+-14.081238
+</td>
+<td style="text-align:right;">
+6.6124867
+</td>
+<td style="text-align:right;">
+5.5600
+</td>
+<td style="text-align:right;">
+6.6124867
+</td>
+<td style="text-align:right;">
+5.5600
+</td>
+<td style="text-align:right;">
+50
+</td>
+<td style="text-align:right;">
+8
+</td>
+<td style="text-align:right;">
+8
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+16384599
+</td>
+<td style="text-align:left;">
+exp4
+</td>
+<td style="text-align:right;">
+0.0000000
+</td>
+<td style="text-align:right;">
+13
+</td>
+<td style="text-align:right;">
+33.72948
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+4
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+20
+</td>
+<td style="text-align:left;">
+mM
+</td>
+<td style="text-align:left;">
+uM
+</td>
+<td style="text-align:left;">
+0.20, 0.60, 20.00, 0.07, 2.00, 0.02, 6.00, 50.00
+</td>
+<td style="text-align:left;">
+-13.089524, -10.679150, -4.467468, 2.278092, -14.081238, -2.278092,
+6.612487, -6.318616
+</td>
+<td style="text-align:right;">
+-2.2976610
+</td>
+<td style="text-align:right;">
+0.3000003
+</td>
+<td style="text-align:right;">
+-175.5764
+</td>
+<td style="text-align:right;">
+1321.774
+</td>
+<td style="text-align:right;">
+-4.679801
+</td>
+<td style="text-align:right;">
+66.32805
+</td>
+<td style="text-align:right;">
+0.3000009
+</td>
+<td style="text-align:right;">
+7.9999996
+</td>
+<td style="text-align:right;">
+7.9997851
+</td>
+<td style="text-align:right;">
+0.4371321
+</td>
+<td style="text-align:right;">
+7.9999999
+</td>
+<td style="text-align:right;">
+1.904177
+</td>
+<td style="text-align:right;">
+2.050384
+</td>
+<td style="text-align:right;">
+1.953057
+</td>
+<td style="text-align:right;">
+1.909743
+</td>
+<td style="text-align:right;">
+1.6699055
+</td>
+<td style="text-align:right;">
+0.0746473
+</td>
+<td style="text-align:right;">
+-7.740727
+</td>
+<td style="text-align:right;">
+1.5130994
+</td>
+<td style="text-align:right;">
+0.1488977
+</td>
+<td style="text-align:right;">
+-8.610866
+</td>
+<td style="text-align:right;">
+1.1221999
+</td>
+<td style="text-align:right;">
+0.1352849
+</td>
+<td style="text-align:right;">
+4.278083
+</td>
+<td style="text-align:right;">
+-16.77512
+</td>
+<td style="text-align:right;">
+1.5199467
+</td>
+<td style="text-align:right;">
+0.1152408
+</td>
+<td style="text-align:right;">
+-8.593144
+</td>
+<td style="text-align:right;">
+-0.1353474
+</td>
+<td style="text-align:right;">
+25.54364
+</td>
+<td style="text-align:right;">
+-104.56674
+</td>
+<td style="text-align:right;">
+62.18785
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+7.617578
+</td>
+<td style="text-align:right;">
+-7.429805
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+60.31638
+</td>
+<td style="text-align:right;">
+8.643268
+</td>
+<td style="text-align:right;">
+63.24083
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+8.246229
+</td>
+<td style="text-align:right;">
+-6.768915
+</td>
+<td style="text-align:right;">
+64.49964
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+7.797825
+</td>
+<td style="text-align:right;">
+-7.048122
+</td>
+<td style="text-align:right;">
+59.01437
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+6.572830
+</td>
+<td style="text-align:right;">
+-7.740727
+</td>
+<td style="text-align:right;">
+59.34813
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+6.313433
+</td>
+<td style="text-align:right;">
+-8.610866
+</td>
+<td style="text-align:right;">
+59.26548
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+5.551547
+</td>
+<td style="text-align:right;">
+-12.93644
+</td>
+<td style="text-align:right;">
+59.41575
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+6.322971
+</td>
+<td style="text-align:right;">
+-8.593144
+</td>
+<td style="text-align:right;">
+1.954835
+</td>
+<td style="text-align:right;">
+-0.2442807
+</td>
+<td style="text-align:right;">
+0.0023361
+</td>
+<td style="text-align:right;">
+1.952320
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+4.960638
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+9.193702
+</td>
+<td style="text-align:right;">
+4242.938
+</td>
+<td style="text-align:right;">
+25.23641
+</td>
+<td style="text-align:right;">
+31348.05
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+9.678558
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+0.0746473
+</td>
+<td style="text-align:right;">
+0.1488977
+</td>
+<td style="text-align:right;">
+24.1886961
+</td>
+<td style="text-align:right;">
+0.1332835
+</td>
+<td style="text-align:right;">
+9.1291769
+</td>
+<td style="text-align:right;">
+4.539959e-01
+</td>
+<td style="text-align:right;">
+0.1152408
+</td>
+<td style="text-align:right;">
+9.7152021
+</td>
+<td style="text-align:right;">
+61.23906
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+8.245382
+</td>
+<td style="text-align:right;">
+-6.767371
+</td>
+<td style="text-align:right;">
+63.19999
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+8.221665
+</td>
+<td style="text-align:right;">
+-6.37373
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+0.3208003
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+0.3234176
+</td>
+<td style="text-align:right;">
+0.0790691
+</td>
+<td style="text-align:right;">
+2.763432
+</td>
+<td style="text-align:right;">
+0.3377372
+</td>
+<td style="text-align:right;">
+0.1790663
+</td>
+<td style="text-align:right;">
+2.406817
+</td>
+<td style="text-align:right;">
+0.3787180
+</td>
+<td style="text-align:right;">
+0.0858071
+</td>
+<td style="text-align:right;">
+1.786058e+01
+</td>
+<td style="text-align:right;">
+12.750828
+</td>
+<td style="text-align:right;">
+0.3388726
+</td>
+<td style="text-align:right;">
+0.0765326
+</td>
+<td style="text-align:right;">
+2.427370
+</td>
+<td style="text-align:right;">
+0.1201209
+</td>
+<td style="text-align:right;">
+25
+</td>
+<td style="text-align:right;">
+15.278205
+</td>
+<td style="text-align:right;">
+0.3209760
+</td>
+<td style="text-align:right;">
+0.5527120
+</td>
+<td style="text-align:right;">
+0.0115999
+</td>
+<td style="text-align:right;">
+0.3218719
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+12.42048
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+1.6699055
+</td>
+<td style="text-align:right;">
+0.0746473
+</td>
+<td style="text-align:right;">
+-7.740727
+</td>
+<td style="text-align:right;">
+0.0055239
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+12.402304
+</td>
+<td style="text-align:right;">
+-26.50718
+</td>
+<td style="text-align:right;">
+-7.740727
+</td>
+<td style="text-align:right;">
+0.0113466
+</td>
+<td style="text-align:right;">
+0.0240311
+</td>
+<td style="text-align:right;">
+0.0746473
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+6.572830
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+0.3427627
+</td>
+<td style="text-align:right;">
+0.0000000
+</td>
+<td style="text-align:right;">
+0.2294944
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+Average number of replicates per conc &lt; 2 , No median responses above
+baseline (3*bmad)
+</td>
+<td style="text-align:left;">
+13, 20
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+0.0229
+</td>
+<td style="text-align:right;">
+626
+</td>
+<td style="text-align:left;">
+DTXSID2045232
+</td>
+<td style="text-align:left;">
+Tiratricol
+</td>
+<td style="text-align:left;">
+TP0000904H05
+</td>
+<td style="text-align:right;">
+12887828
+</td>
+<td style="text-align:right;">
+45232
+</td>
+<td style="text-align:left;">
+51-24-1
+</td>
+<td style="text-align:right;">
+4.884792
+</td>
+<td style="text-align:right;">
+0.8775429
+</td>
+<td style="text-align:right;">
+-29.656961
+</td>
+<td style="text-align:right;">
+0.8775429
+</td>
+<td style="text-align:right;">
+0.0686
+</td>
+<td style="text-align:right;">
+0.8775429
+</td>
+<td style="text-align:right;">
+0.0686
+</td>
+<td style="text-align:right;">
+50
+</td>
+<td style="text-align:right;">
+8
+</td>
+<td style="text-align:right;">
+8
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+2
+</td>
+<td style="text-align:right;">
+16379290
+</td>
+<td style="text-align:left;">
+poly2
+</td>
+<td style="text-align:right;">
+0.0000000
+</td>
+<td style="text-align:right;">
+15
+</td>
+<td style="text-align:right;">
+29.30875
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+4
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+20
+</td>
+<td style="text-align:left;">
+mM
+</td>
+<td style="text-align:left;">
+uM
+</td>
+<td style="text-align:left;">
+0.07, 0.20, 50.00, 0.60, 6.00, 2.00, 20.00, 0.02
+</td>
+<td style="text-align:left;">
+0.8775429, -11.2285600, -14.8185082, -0.6182688, -7.8181093,
+-14.0007978, -29.6569605, -0.8775429
+</td>
+<td style="text-align:right;">
+-6.0702045
+</td>
+<td style="text-align:right;">
+0.3000003
+</td>
+<td style="text-align:right;">
+-2711.8427
+</td>
+<td style="text-align:right;">
+7441.886
+</td>
+<td style="text-align:right;">
+-54.581029
+</td>
+<td style="text-align:right;">
+2405.32278
+</td>
+<td style="text-align:right;">
+0.3000006
+</td>
+<td style="text-align:right;">
+0.6175352
+</td>
+<td style="text-align:right;">
+0.9307726
+</td>
+<td style="text-align:right;">
+4.6318012
+</td>
+<td style="text-align:right;">
+0.7400409
+</td>
+<td style="text-align:right;">
+1.760591
+</td>
+<td style="text-align:right;">
+2.380613
+</td>
+<td style="text-align:right;">
+2.071027
+</td>
+<td style="text-align:right;">
+1.748329
+</td>
+<td style="text-align:right;">
+1.7407287
+</td>
+<td style="text-align:right;">
+2.2064235
+</td>
+<td style="text-align:right;">
+-18.458510
+</td>
+<td style="text-align:right;">
+1.7032151
+</td>
+<td style="text-align:right;">
+1.5065018
+</td>
+<td style="text-align:right;">
+-17.860667
+</td>
+<td style="text-align:right;">
+1.6138931
+</td>
+<td style="text-align:right;">
+1.7911313
+</td>
+<td style="text-align:right;">
+56.640545
+</td>
+<td style="text-align:right;">
+-25.24177
+</td>
+<td style="text-align:right;">
+1.6983885
+</td>
+<td style="text-align:right;">
+1.4757200
+</td>
+<td style="text-align:right;">
+-18.738319
+</td>
+<td style="text-align:right;">
+-0.3667076
+</td>
+<td style="text-align:right;">
+138.94066
+</td>
+<td style="text-align:right;">
+-56.94594
+</td>
+<td style="text-align:right;">
+60.35395
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+7.121776
+</td>
+<td style="text-align:right;">
+-19.628852
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+66.57834
+</td>
+<td style="text-align:right;">
+13.621085
+</td>
+<td style="text-align:right;">
+66.22422
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+10.633345
+</td>
+<td style="text-align:right;">
+-18.281476
+</td>
+<td style="text-align:right;">
+62.69192
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+7.293255
+</td>
+<td style="text-align:right;">
+-20.048602
+</td>
+<td style="text-align:right;">
+59.61499
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+6.527632
+</td>
+<td style="text-align:right;">
+-18.458510
+</td>
+<td style="text-align:right;">
+61.04651
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+6.361832
+</td>
+<td style="text-align:right;">
+-17.860667
+</td>
+<td style="text-align:right;">
+64.02799
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+5.968834
+</td>
+<td style="text-align:right;">
+-22.74789
+</td>
+<td style="text-align:right;">
+61.19351
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+6.520715
+</td>
+<td style="text-align:right;">
+-18.738319
+</td>
+<td style="text-align:right;">
+2.072444
+</td>
+<td style="text-align:right;">
+-2.4398694
+</td>
+<td style="text-align:right;">
+0.0428454
+</td>
+<td style="text-align:right;">
+1.327698
+</td>
+<td style="text-align:right;">
+3.220375
+</td>
+<td style="text-align:right;">
+4.960641
+</td>
+<td style="text-align:right;">
+0.1510443
+</td>
+<td style="text-align:right;">
+7.091262
+</td>
+<td style="text-align:right;">
+35210.751
+</td>
+<td style="text-align:right;">
+25.04199
+</td>
+<td style="text-align:right;">
+96416.59
+</td>
+<td style="text-align:right;">
+102.1019
+</td>
+<td style="text-align:right;">
+6.369833
+</td>
+<td style="text-align:right;">
+8433.76
+</td>
+<td style="text-align:right;">
+0.2015822
+</td>
+<td style="text-align:right;">
+2.2064235
+</td>
+<td style="text-align:right;">
+1.5065018
+</td>
+<td style="text-align:right;">
+0.4072550
+</td>
+<td style="text-align:right;">
+1.4475269
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+1.4757200
+</td>
+<td style="text-align:right;">
+0.6919730
+</td>
+<td style="text-align:right;">
+64.21818
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+10.625247
+</td>
+<td style="text-align:right;">
+-18.335379
+</td>
+<td style="text-align:right;">
+55.06349
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+5.370346
+</td>
+<td style="text-align:right;">
+-28.79668
+</td>
+<td style="text-align:right;">
+0.3396369
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+0.3523258
+</td>
+<td style="text-align:right;">
+0.3478201
+</td>
+<td style="text-align:right;">
+0.3322922
+</td>
+<td style="text-align:right;">
+5.9012002
+</td>
+<td style="text-align:right;">
+9.384476
+</td>
+<td style="text-align:right;">
+0.3212946
+</td>
+<td style="text-align:right;">
+1.9544275
+</td>
+<td style="text-align:right;">
+5.597667
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+0.3268034
+</td>
+<td style="text-align:right;">
+2.7312432
+</td>
+<td style="text-align:right;">
+8.136911
+</td>
+<td style="text-align:right;">
+0.1558547
+</td>
+<td style="text-align:right;">
+25
+</td>
+<td style="text-align:right;">
+6.686359
+</td>
+<td style="text-align:right;">
+0.3523339
+</td>
+<td style="text-align:right;">
+0.2283429
+</td>
+<td style="text-align:right;">
+0.0047863
+</td>
+<td style="text-align:right;">
+0.3771307
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:right;">
+58.21765
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+1.3276978
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+0.5963730
+</td>
+<td style="text-align:right;">
+4.2358216
+</td>
+<td style="text-align:right;">
+9.566112
+</td>
+<td style="text-align:right;">
+-24.53175
+</td>
+<td style="text-align:right;">
+-28.796677
+</td>
+<td style="text-align:right;">
+1.2057864
+</td>
+<td style="text-align:right;">
+2.4674210
+</td>
+<td style="text-align:right;">
+6.6863590
+</td>
+<td style="text-align:right;">
+4.0068857
+</td>
+<td style="text-align:right;">
+4.6478221
+</td>
+<td style="text-align:right;">
+5.370346
+</td>
+<td style="text-align:right;">
+3.0721482
+</td>
+<td style="text-align:right;">
+0.0031493
+</td>
+<td style="text-align:right;">
+0.0000000
+</td>
+<td style="text-align:right;">
+0.9825282
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+138.9407
+</td>
+<td style="text-align:right;">
+-56.94594
+</td>
+<td style="text-align:left;">
+Inactive with multiple concs above baseline (3*bmad), Borderline ,
+Average number of replicates per conc &lt; 2
+</td>
+<td style="text-align:left;">
+8, 11, 13
 </td>
 </tr>
 <tr>
@@ -3858,16 +7242,16 @@ uM
 0.3637246
 </td>
 <td style="text-align:right;">
--1.600610e+04
+-16006.1037
 </td>
 <td style="text-align:right;">
-6666.480140
+6666.480
 </td>
 <td style="text-align:right;">
--1057.54594
+-1057.545943
 </td>
 <td style="text-align:right;">
-28861.7286
+28861.72863
 </td>
 <td style="text-align:right;">
 0.3568325
@@ -3897,7 +7281,7 @@ uM
 2.331636
 </td>
 <td style="text-align:right;">
-1.867519
+1.8675187
 </td>
 <td style="text-align:right;">
 3.6442188
@@ -3906,10 +7290,10 @@ uM
 -102.207641
 </td>
 <td style="text-align:right;">
-1.785251
+1.7852515
 </td>
 <td style="text-align:right;">
-3.904866
+3.9048659
 </td>
 <td style="text-align:right;">
 -107.457093
@@ -3924,10 +7308,10 @@ uM
 2959.362489
 </td>
 <td style="text-align:right;">
--119.595929
+-119.59593
 </td>
 <td style="text-align:right;">
-1.670083
+1.6700832
 </td>
 <td style="text-align:right;">
 4.3205451
@@ -3939,7 +7323,7 @@ uM
 -2.3873204
 </td>
 <td style="text-align:right;">
-522.938269
+522.93827
 </td>
 <td style="text-align:right;">
 -69.93971
@@ -3987,7 +7371,7 @@ uM
 10.981882
 </td>
 <td style="text-align:right;">
--115.2425033
+-115.242503
 </td>
 <td style="text-align:right;">
 62.58578
@@ -4023,7 +7407,7 @@ uM
 7.122093
 </td>
 <td style="text-align:right;">
--118.466042
+-118.46604
 </td>
 <td style="text-align:right;">
 61.81808
@@ -4050,7 +7434,7 @@ uM
 2.418036
 </td>
 <td style="text-align:right;">
-5.5044205
+5.504421
 </td>
 <td style="text-align:right;">
 7.435981
@@ -4062,13 +7446,13 @@ uM
 12.293423
 </td>
 <td style="text-align:right;">
-1.353405e+05
+135340.470
 </td>
 <td style="text-align:right;">
 25.04688
 </td>
 <td style="text-align:right;">
-55581.353563
+55581.35
 </td>
 <td style="text-align:right;">
 1751.1093
@@ -4077,7 +7461,7 @@ uM
 7.698586
 </td>
 <td style="text-align:right;">
-114478.9150
+114478.91
 </td>
 <td style="text-align:right;">
 0.0616140
@@ -4086,7 +7470,7 @@ uM
 3.6442188
 </td>
 <td style="text-align:right;">
-3.904866
+3.9048659
 </td>
 <td style="text-align:right;">
 0.1329418
@@ -4116,7 +7500,7 @@ NA
 29.573496
 </td>
 <td style="text-align:right;">
--119.36602
+-119.366022
 </td>
 <td style="text-align:right;">
 72.11000
@@ -4128,7 +7512,7 @@ NA
 15.497474
 </td>
 <td style="text-align:right;">
--106.583911
+-106.58391
 </td>
 <td style="text-align:right;">
 0.2929361
@@ -4233,16 +7617,19 @@ NA
 1
 </td>
 <td style="text-align:right;">
-2963.507749
+2963.50775
 </td>
 <td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
+0.8442281
 </td>
 <td style="text-align:right;">
 1.6700832
+</td>
+<td style="text-align:right;">
+4.3205451
+</td>
+<td style="text-align:right;">
+-119.596345
 </td>
 <td style="text-align:right;">
 0.1320800
@@ -4290,19 +7677,16 @@ NA
 3.9616278
 </td>
 <td style="text-align:right;">
-0.8442281
-</td>
-<td style="text-align:right;">
-4.3205451
-</td>
-<td style="text-align:right;">
--119.596345
-</td>
-<td style="text-align:right;">
-1.1939994
+NA
 </td>
 <td style="text-align:right;">
 NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+1.1939994
 </td>
 <td style="text-align:right;">
 NA
@@ -4317,1152 +7701,10 @@ Average number of replicates per conc &lt; 2
 13
 </td>
 </tr>
-<tr>
-<td style="text-align:right;">
-0.0229
-</td>
-<td style="text-align:right;">
-645
-</td>
-<td style="text-align:left;">
-DTXSID2045232
-</td>
-<td style="text-align:left;">
-Tiratricol
-</td>
-<td style="text-align:left;">
-TP0000904H05
-</td>
-<td style="text-align:right;">
-12889968
-</td>
-<td style="text-align:right;">
-45232
-</td>
-<td style="text-align:left;">
-51-24-1
-</td>
-<td style="text-align:right;">
-3.395555
-</td>
-<td style="text-align:right;">
-9.0909091
-</td>
-<td style="text-align:right;">
--7.386364
-</td>
-<td style="text-align:right;">
-9.0909091
-</td>
-<td style="text-align:right;">
-1.8500
-</td>
-<td style="text-align:right;">
-9.0909091
-</td>
-<td style="text-align:right;">
-1.8500
-</td>
-<td style="text-align:right;">
-50
-</td>
-<td style="text-align:right;">
-8
-</td>
-<td style="text-align:right;">
-8
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-16381430
-</td>
-<td style="text-align:left;">
-gnls
-</td>
-<td style="text-align:right;">
-0.0000000
-</td>
-<td style="text-align:right;">
-13
-</td>
-<td style="text-align:right;">
-20.37333
-</td>
-<td style="text-align:left;">
-NA
-</td>
-<td style="text-align:right;">
-4
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-20
-</td>
-<td style="text-align:left;">
-mM
-</td>
-<td style="text-align:left;">
-uM
-</td>
-<td style="text-align:left;">
-0.07, 0.60, 0.02, 6.00, 0.20, 20.00, 50.00, 2.00
-</td>
-<td style="text-align:left;">
-2.9040404, 8.1439394, -2.9040404, 7.7020202, 0.9469697, 3.5984848,
--7.3863636, 9.0909091
-</td>
-<td style="text-align:right;">
-1.6281112
-</td>
-<td style="text-align:right;">
-0.3000005
-</td>
-<td style="text-align:right;">
--7.938000e-04
-</td>
-<td style="text-align:right;">
-5.472931
-</td>
-<td style="text-align:right;">
--56.45347
-</td>
-<td style="text-align:right;">
-66.5180
-</td>
-<td style="text-align:right;">
-7.3457851
-</td>
-<td style="text-align:right;">
-3.3115619
-</td>
-<td style="text-align:right;">
-4.8884716
-</td>
-<td style="text-align:right;">
-7.9997768
-</td>
-<td style="text-align:right;">
-7.9999728
-</td>
-<td style="text-align:right;">
-1.617106
-</td>
-<td style="text-align:right;">
-1.719985
-</td>
-<td style="text-align:right;">
-1.561091
-</td>
-<td style="text-align:right;">
-1.559389
-</td>
-<td style="text-align:right;">
-1.227976
-</td>
-<td style="text-align:right;">
-0.2008938
-</td>
-<td style="text-align:right;">
-6.206636
-</td>
-<td style="text-align:right;">
-1.141139
-</td>
-<td style="text-align:right;">
-0.308676
-</td>
-<td style="text-align:right;">
-6.560587
-</td>
-<td style="text-align:right;">
-0.6359739
-</td>
-<td style="text-align:right;">
-0.3127712
-</td>
-<td style="text-align:right;">
-16.102756
-</td>
-<td style="text-align:right;">
-8.411357
-</td>
-<td style="text-align:right;">
-1.142566
-</td>
-<td style="text-align:right;">
-0.2568918
-</td>
-<td style="text-align:right;">
-6.562592
-</td>
-<td style="text-align:right;">
--0.1007456
-</td>
-<td style="text-align:right;">
--25.930986
-</td>
-<td style="text-align:right;">
--40.41223
-</td>
-<td style="text-align:right;">
-58.04495
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-6.099178
-</td>
-<td style="text-align:right;">
-5.264728
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-54.82950
-</td>
-<td style="text-align:right;">
-6.057646
-</td>
-<td style="text-align:right;">
-56.77436
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-5.467483
-</td>
-<td style="text-align:right;">
--7.367539
-</td>
-<td style="text-align:right;">
-58.76862
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-5.466010
-</td>
-<td style="text-align:right;">
--7.3788360
-</td>
-<td style="text-align:right;">
-53.66324
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-5.340591
-</td>
-<td style="text-align:right;">
-6.206636
-</td>
-<td style="text-align:right;">
-55.05464
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-5.364671
-</td>
-<td style="text-align:right;">
-6.560587
-</td>
-<td style="text-align:right;">
-50.70637
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-3.007823
-</td>
-<td style="text-align:right;">
-8.411253
-</td>
-<td style="text-align:right;">
-55.07003
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-5.366976
-</td>
-<td style="text-align:right;">
-6.562592
-</td>
-<td style="text-align:right;">
-1.658313
-</td>
-<td style="text-align:right;">
-0.6416619
-</td>
-<td style="text-align:right;">
--0.0158779
-</td>
-<td style="text-align:right;">
-1.374290
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-4.960647
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-9.803930
-</td>
-<td style="text-align:right;">
-1.194270e-02
-</td>
-<td style="text-align:right;">
-46.20704
-</td>
-<td style="text-align:right;">
-9.025174
-</td>
-<td style="text-align:right;">
-1913.9915
-</td>
-<td style="text-align:right;">
-45.685384
-</td>
-<td style="text-align:right;">
-561.0337
-</td>
-<td style="text-align:right;">
-118.3559377
-</td>
-<td style="text-align:right;">
-0.2008938
-</td>
-<td style="text-align:right;">
-0.308676
-</td>
-<td style="text-align:right;">
-5.9168725
-</td>
-<td style="text-align:right;">
-0.3127696
-</td>
-<td style="text-align:right;">
-6.9596055
-</td>
-<td style="text-align:right;">
-78.5746
-</td>
-<td style="text-align:right;">
-0.2568918
-</td>
-<td style="text-align:right;">
-28.0423622
-</td>
-<td style="text-align:right;">
-56.05528
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-5.840678
-</td>
-<td style="text-align:right;">
--5.03728
-</td>
-<td style="text-align:right;">
-53.88316
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-4.602947
-</td>
-<td style="text-align:right;">
--7.611694
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:left;">
-NA
-</td>
-<td style="text-align:right;">
-0.3150839
-</td>
-<td style="text-align:right;">
-0.3151044
-</td>
-<td style="text-align:right;">
-0.3558214
-</td>
-<td style="text-align:right;">
-0.1866054
-</td>
-<td style="text-align:right;">
-2.049082
-</td>
-<td style="text-align:right;">
-0.3736262
-</td>
-<td style="text-align:right;">
-0.2194088
-</td>
-<td style="text-align:right;">
-1.770937
-</td>
-<td style="text-align:right;">
-0.3795771
-</td>
-<td style="text-align:right;">
-0.1923054
-</td>
-<td style="text-align:right;">
-6.119105e+00
-</td>
-<td style="text-align:right;">
-1.25697
-</td>
-<td style="text-align:right;">
-0.3735949
-</td>
-<td style="text-align:right;">
-0.2153388
-</td>
-<td style="text-align:right;">
-1.770644
-</td>
-<td style="text-align:right;">
-0.0983346
-</td>
-<td style="text-align:right;">
-25
-</td>
-<td style="text-align:right;">
-45.661591
-</td>
-<td style="text-align:right;">
-0.3071794
-</td>
-<td style="text-align:right;">
-0.3630279
-</td>
-<td style="text-align:right;">
-0.0075245
-</td>
-<td style="text-align:right;">
-0.3180575
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-16.102806
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-0.6359739
-</td>
-<td style="text-align:right;">
-0.1712537
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-13.225502
-</td>
-<td style="text-align:right;">
--19.35318
-</td>
-<td style="text-align:right;">
-8.411253
-</td>
-<td style="text-align:right;">
-0.1995367
-</td>
-<td style="text-align:right;">
-0.2355408
-</td>
-<td style="text-align:right;">
-0.3127696
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-3.007823
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-0.1128889
-</td>
-<td style="text-align:right;">
-0.0000000
-</td>
-<td style="text-align:right;">
-0.4128561
-</td>
-<td style="text-align:right;">
-4.8884716
-</td>
-<td style="text-align:right;">
-0.3127712
-</td>
-<td style="text-align:right;">
-8.411357
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-7.999777
-</td>
-<td style="text-align:right;">
-16.10276
-</td>
-<td style="text-align:right;">
-16.10281
-</td>
-<td style="text-align:left;">
-Average number of replicates per conc &lt; 2 , No median responses above
-baseline (3*bmad)
-</td>
-<td style="text-align:left;">
-13, 20
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-0.0229
-</td>
-<td style="text-align:right;">
-647
-</td>
-<td style="text-align:left;">
-DTXSID2045232
-</td>
-<td style="text-align:left;">
-Tiratricol
-</td>
-<td style="text-align:left;">
-TP0000904H05
-</td>
-<td style="text-align:right;">
-12890229
-</td>
-<td style="text-align:right;">
-45232
-</td>
-<td style="text-align:left;">
-51-24-1
-</td>
-<td style="text-align:right;">
-2.872463
-</td>
-<td style="text-align:right;">
-15.3441769
-</td>
-<td style="text-align:right;">
--24.591121
-</td>
-<td style="text-align:right;">
-15.3441769
-</td>
-<td style="text-align:right;">
-1.8500
-</td>
-<td style="text-align:right;">
-15.3441769
-</td>
-<td style="text-align:right;">
-1.8500
-</td>
-<td style="text-align:right;">
-50
-</td>
-<td style="text-align:right;">
-8
-</td>
-<td style="text-align:right;">
-8
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-2
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-16381691
-</td>
-<td style="text-align:left;">
-poly1
-</td>
-<td style="text-align:right;">
--0.0117699
-</td>
-<td style="text-align:right;">
-13
-</td>
-<td style="text-align:right;">
-20.00000
-</td>
-<td style="text-align:left;">
-NA
-</td>
-<td style="text-align:right;">
-4
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-20
-</td>
-<td style="text-align:left;">
-mM
-</td>
-<td style="text-align:left;">
-uM
-</td>
-<td style="text-align:left;">
-6.00, 2.00, 0.60, 0.20, 0.07, 0.02, 50.00, 20.00
-</td>
-<td style="text-align:left;">
--4.0842919, 15.3441769, -0.3100288, -24.5911215, 4.2370597, -4.2370597,
-10.6533070, 3.3384256
-</td>
-<td style="text-align:right;">
-0.0534046
-</td>
-<td style="text-align:right;">
-1.3551373
-</td>
-<td style="text-align:right;">
-6.668239e+00
-</td>
-<td style="text-align:right;">
-52.291303
-</td>
-<td style="text-align:right;">
--64.99437
-</td>
-<td style="text-align:right;">
-238.8458
-</td>
-<td style="text-align:right;">
-7.8067883
-</td>
-<td style="text-align:right;">
-7.9987732
-</td>
-<td style="text-align:right;">
-1.0708421
-</td>
-<td style="text-align:right;">
-7.9999980
-</td>
-<td style="text-align:right;">
-7.9852707
-</td>
-<td style="text-align:right;">
-1.923350
-</td>
-<td style="text-align:right;">
-2.149647
-</td>
-<td style="text-align:right;">
-1.924750
-</td>
-<td style="text-align:right;">
-2.150732
-</td>
-<td style="text-align:right;">
-1.937957
-</td>
-<td style="text-align:right;">
-83.4842759
-</td>
-<td style="text-align:right;">
-29.509345
-</td>
-<td style="text-align:right;">
-1.906401
-</td>
-<td style="text-align:right;">
-18.028263
-</td>
-<td style="text-align:right;">
-10.653494
-</td>
-<td style="text-align:right;">
-2.1179928
-</td>
-<td style="text-align:right;">
-0.1255063
-</td>
-<td style="text-align:right;">
-3.969012
-</td>
-<td style="text-align:right;">
-3.784485
-</td>
-<td style="text-align:right;">
-2.149711
-</td>
-<td style="text-align:right;">
-158.1137050
-</td>
-<td style="text-align:right;">
--25.862833
-</td>
-<td style="text-align:right;">
-0.2066597
-</td>
-<td style="text-align:right;">
-5.975901
-</td>
-<td style="text-align:right;">
-53.86266
-</td>
-<td style="text-align:right;">
-65.18398
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-10.577151
-</td>
-<td style="text-align:right;">
-10.713117
-</td>
-<td style="text-align:right;">
-0
-</td>
-<td style="text-align:right;">
-63.28831
-</td>
-<td style="text-align:right;">
-11.277677
-</td>
-<td style="text-align:right;">
-65.18915
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-10.572361
-</td>
-<td style="text-align:right;">
-10.680811
-</td>
-<td style="text-align:right;">
-69.28840
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-11.277715
-</td>
-<td style="text-align:right;">
--0.0003243
-</td>
-<td style="text-align:right;">
-65.25760
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-10.577253
-</td>
-<td style="text-align:right;">
-29.509345
-</td>
-<td style="text-align:right;">
-67.08698
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-10.564415
-</td>
-<td style="text-align:right;">
-10.653494
-</td>
-<td style="text-align:right;">
-73.06896
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-11.473027
-</td>
-<td style="text-align:right;">
-3.585856
-</td>
-<td style="text-align:right;">
-69.28899
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-11.277988
-</td>
-<td style="text-align:right;">
--25.862833
-</td>
-<td style="text-align:right;">
-1.931945
-</td>
-<td style="text-align:right;">
-0.1109470
-</td>
-<td style="text-align:right;">
-0.0020598
-</td>
-<td style="text-align:right;">
-1.925201
-</td>
-<td style="text-align:right;">
-0.4143709
-</td>
-<td style="text-align:right;">
-29.979898
-</td>
-<td style="text-align:right;">
-2.0089114
-</td>
-<td style="text-align:right;">
-10.104414
-</td>
-<td style="text-align:right;">
-6.220817e+01
-</td>
-<td style="text-align:right;">
-30.76146
-</td>
-<td style="text-align:right;">
-318.062123
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-45.751996
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-83.4842759
-</td>
-<td style="text-align:right;">
-18.028263
-</td>
-<td style="text-align:right;">
-115.3562837
-</td>
-<td style="text-align:right;">
-0.1137769
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-158.1137050
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-63.22189
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-10.572346
-</td>
-<td style="text-align:right;">
-10.33298
-</td>
-<td style="text-align:right;">
-65.18659
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-10.573361
-</td>
-<td style="text-align:right;">
-10.696881
-</td>
-<td style="text-align:right;">
-0.3824745
-</td>
-<td style="text-align:left;">
-NA
-</td>
-<td style="text-align:right;">
-0.3808465
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-0.3775815
-</td>
-<td style="text-align:right;">
-381.8953590
-</td>
-<td style="text-align:right;">
-112.565713
-</td>
-<td style="text-align:right;">
-0.3877954
-</td>
-<td style="text-align:right;">
-20.6461923
-</td>
-<td style="text-align:right;">
-6.018394
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-0.1167812
-</td>
-<td style="text-align:right;">
-25
-</td>
-<td style="text-align:right;">
-30.704275
-</td>
-<td style="text-align:right;">
-0.3782977
-</td>
-<td style="text-align:right;">
-0.5227759
-</td>
-<td style="text-align:right;">
-0.0109912
-</td>
-<td style="text-align:right;">
-0.3813636
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-1
-</td>
-<td style="text-align:right;">
-3.998109
-</td>
-<td style="text-align:right;">
-0.2066597
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-1.9319446
-</td>
-<td style="text-align:right;">
-2.5000000
-</td>
-<td style="text-align:right;">
-65.9579772
-</td>
-<td style="text-align:right;">
-13.630854
-</td>
-<td style="text-align:right;">
--29.61095
-</td>
-<td style="text-align:right;">
-10.332984
-</td>
-<td style="text-align:right;">
-5.0000000
-</td>
-<td style="text-align:right;">
-10.0000000
-</td>
-<td style="text-align:right;">
-25.0000000
-</td>
-<td style="text-align:right;">
-33.6192542
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-10.572346
-</td>
-<td style="text-align:right;">
-48.8939786
-</td>
-<td style="text-align:right;">
-0.4916988
-</td>
-<td style="text-align:right;">
--0.0117699
-</td>
-<td style="text-align:right;">
-0.5166492
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:left;">
-Model directionality questionable , Bmd &gt; ac50, indication of high
-baseline variability, Average number of replicates per conc &lt; 2
-</td>
-<td style="text-align:left;">
-5, 9, 13
-</td>
-</tr>
 </tbody>
 </table>
 </div>
-<div class="sourceCode" id="cb7"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># By DTXSID</span></span>
 <span><span class="va">dtxsid_data</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_bioactivity_details.html">get_bioactivity_details</a></span><span class="op">(</span>DTXSID <span class="op">=</span> <span class="st">"DTXSID30944145"</span><span class="op">)</span></span></code></pre></div>
 <div style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:400px; overflow-x: scroll; width:100%; ">
@@ -9436,7 +11678,7 @@ Noisy data
 </tbody>
 </table>
 </div>
-<div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># By aeid</span></span>
 <span><span class="va">aeid_data</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_bioactivity_details.html">get_bioactivity_details</a></span><span class="op">(</span>AEID <span class="op">=</span> <span class="fl">704</span><span class="op">)</span></span></code></pre></div>
 <div style="border: 1px solid #ddd; padding: 0px; overflow-y: scroll; height:400px; overflow-x: scroll; width:100%; ">
@@ -13455,7 +15697,7 @@ of replicates per conc &lt; 2
 <code><a href="../reference/get_bioactivity_details_batch.html">get_bioactivity_details_batch()</a></code> retrieves data for a list
 (or vector) of assay endpoint ids (aeid), sample ids (spid), Level 4 IDs
 (m4id), or chemical DTXSIDs.</p>
-<div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">aeid_data_batch</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_bioactivity_details_batch.html">get_bioactivity_details_batch</a></span><span class="op">(</span>AEID <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">759</span>,<span class="fl">700</span>,<span class="fl">891</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 </div>
 </div>
@@ -13466,9 +15708,14 @@ of replicates per conc &lt; 2
 of data found in the <code>Bioactivity</code> endpoints of the CTX APIs
 were listed. Users are encouraged to explore the data accessible through
 these endpoints to get a better understanding of what data is available.
-Additionally, experienced ToxCast users may find it easier to use the <a href="https://CRAN.R-project.org/package=tcpl" class="external-link">tcpl R package</a>, since
-it has been integrated ctxR’s bioactivity functions and will retrieve
-API data in a more familiar, ‘invitrodb’-like format.</p>
+Not all functions that wrap these endpoints have been listed here with
+examples, so the user may explore these either through the R package
+documentation or the CTX APIs <code>Bioactivity</code> endpoint
+documentation. Additionally, experienced ToxCast users may find it
+easier to use the <a href="https://CRAN.R-project.org/package=tcpl" class="external-link">tcpl
+R package</a>, since it has been integrated ctxR’s bioactivity functions
+and will retrieve API data in a more familiar, ‘invitrodb’-like
+format.</p>
 </div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
     </nav></aside>

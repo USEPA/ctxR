@@ -7,6 +7,7 @@ Retrieve annotations for AEID
 ``` r
 get_annotation_by_aeid(
   AEID = NULL,
+  Projection = "assay-all",
   API_key = NULL,
   Server = bioactivity_api_server,
   verbose = FALSE
@@ -18,6 +19,13 @@ get_annotation_by_aeid(
 - AEID:
 
   The assay endpoint identifier AEID
+
+- Projection:
+
+  The format and assay data returned. Allowed values are
+  'ccd-assay-annotation', 'ccd-assay-gene', 'ccd-assay-citations',
+  'ccd-assay-tcpl', 'ccd-assay-reagents', and 'assay-all'. The default
+  format is 'assay-all'.
 
 - API_key:
 
@@ -33,7 +41,7 @@ get_annotation_by_aeid(
 
 ## Value
 
-A data.frame containing the annotated assays corresponding to the input
+A data.table containing the annotated assays corresponding to the input
 AEID parameter
 
 ## Examples

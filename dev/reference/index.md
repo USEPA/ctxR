@@ -2,6 +2,18 @@
 
 ## All functions
 
+- [`assay_contains()`](https://usepa.github.io/ctxR/dev/reference/assay_contains.md)
+  : Retrieve assays by substring
+- [`assay_contains_batch()`](https://usepa.github.io/ctxR/dev/reference/assay_contains_batch.md)
+  : Retrieve assays by substring batch
+- [`assay_equal()`](https://usepa.github.io/ctxR/dev/reference/assay_equal.md)
+  : Retrieve assays by exact match
+- [`assay_equal_batch()`](https://usepa.github.io/ctxR/dev/reference/assay_equal_batch.md)
+  : Retrieve assays by exact match batch
+- [`assay_starts_with()`](https://usepa.github.io/ctxR/dev/reference/assay_starts_with.md)
+  : Retrieve assays by starting characters
+- [`assay_starts_with_batch()`](https://usepa.github.io/ctxR/dev/reference/assay_starts_with_batch.md)
+  : Retrieve assays by starting characters batch
 - [`bioactivity_api_server`](https://usepa.github.io/ctxR/dev/reference/bioactivity_api_server.md)
   : Bioactivity API Server url
 - [`check_api_key()`](https://usepa.github.io/ctxR/dev/reference/check_api_key.md)
@@ -30,6 +42,13 @@
   : ctxR Options
 - [`exposure_api_server`](https://usepa.github.io/ctxR/dev/reference/exposure_api_server.md)
   : Exposure API Server url
+- [`get_aed_data()`](https://usepa.github.io/ctxR/dev/reference/get_aed_data.md)
+  : Get administered equivalent dose (AED) data for a given chemical
+- [`get_aed_data_batch()`](https://usepa.github.io/ctxR/dev/reference/get_aed_data_batch.md)
+  : Get administered equivalent dose (AED) data for a given chemical
+  batch
+- [`get_aeid_by_endpoint()`](https://usepa.github.io/ctxR/dev/reference/get_aeid_by_endpoint.md)
+  : Get AEID by assay component endpoint name
 - [`get_aggregate_records_by_dtxsid()`](https://usepa.github.io/ctxR/dev/reference/get_aggregate_records_by_dtxsid.md)
   : Get aggregate records by DTXSID
 - [`get_aggregate_records_by_dtxsid_batch()`](https://usepa.github.io/ctxR/dev/reference/get_aggregate_records_by_dtxsid_batch.md)
@@ -44,10 +63,18 @@
   : Get all list types
 - [`get_all_public_chemical_lists()`](https://usepa.github.io/ctxR/dev/reference/get_all_public_chemical_lists.md)
   : Get all public chemical lists
+- [`get_analytical_qc()`](https://usepa.github.io/ctxR/dev/reference/get_analytical_qc.md)
+  : Get analytical QC data for a chemical
+- [`get_analytical_qc_batch()`](https://usepa.github.io/ctxR/dev/reference/get_analytical_qc_batch.md)
+  : Get analytical QC data for a chemical batch
 - [`get_annotation_by_aeid()`](https://usepa.github.io/ctxR/dev/reference/get_annotation_by_aeid.md)
   : Retrieve annotations for AEID
 - [`get_annotation_by_aeid_batch()`](https://usepa.github.io/ctxR/dev/reference/get_annotation_by_aeid_batch.md)
   : Retrieve annotations for AEID batch
+- [`get_assay_summary_by_gene()`](https://usepa.github.io/ctxR/dev/reference/get_assay_summary_by_gene.md)
+  : Get assay summary data by gene symbol
+- [`get_assay_summary_by_gene_batch()`](https://usepa.github.io/ctxR/dev/reference/get_assay_summary_by_gene_batch.md)
+  : Get assay summary data by gene symbol batch
 - [`get_bioactivity_details()`](https://usepa.github.io/ctxR/dev/reference/get_bioactivity_details.md)
   : Retrieve bioactivity data from DTXSID, AEID, SPID, or m4id
 - [`get_bioactivity_details_batch()`](https://usepa.github.io/ctxR/dev/reference/get_bioactivity_details_batch.md)
@@ -114,6 +141,10 @@
   : Get Chemical Weight Fractions
 - [`get_chemical_weight_fraction_batch()`](https://usepa.github.io/ctxR/dev/reference/get_chemical_weight_fraction_batch.md)
   : Get chemical weight fraction via batch
+- [`get_chemicals_by_assay()`](https://usepa.github.io/ctxR/dev/reference/get_chemicals_by_assay.md)
+  : Get list of chemical DTXSIDs for a given assay
+- [`get_chemicals_by_assay_batch()`](https://usepa.github.io/ctxR/dev/reference/get_chemicals_by_assay_batch.md)
+  : Get list of chemical DTXSIDs for a given assay batch
 - [`get_chemicals_in_list()`](https://usepa.github.io/ctxR/dev/reference/get_chemicals_in_list.md)
   : Get chemicals in a given chemical list
 - [`get_chemicals_in_list_batch()`](https://usepa.github.io/ctxR/dev/reference/get_chemicals_in_list_batch.md)
@@ -214,6 +245,14 @@
   : Get ms ready by mass batch search
 - [`get_msready_by_mass_with_error_batch()`](https://usepa.github.io/ctxR/dev/reference/get_msready_by_mass_with_error_batch.md)
   : Get msready by mass and error offset
+- [`get_predictions_by_dtxsid()`](https://usepa.github.io/ctxR/dev/reference/get_predictions_by_dtxsid.md)
+  : Get bioactivity model predictions by DTXSID
+- [`get_predictions_by_dtxsid_and_model()`](https://usepa.github.io/ctxR/dev/reference/get_predictions_by_dtxsid_and_model.md)
+  : Get bioactivity model predictions by DTXSID and Model
+- [`get_predictions_by_dtxsid_and_model_batch()`](https://usepa.github.io/ctxR/dev/reference/get_predictions_by_dtxsid_and_model_batch.md)
+  : Get bioactivity model predictions by DTXSID and Model batch
+- [`get_predictions_by_dtxsid_batch()`](https://usepa.github.io/ctxR/dev/reference/get_predictions_by_dtxsid_batch.md)
+  : Get bioactivity model predictions by DTXSID batch
 - [`get_product_use_categories_batch()`](https://usepa.github.io/ctxR/dev/reference/get_product_use_categories_batch.md)
   : Get Product Use categories via batch
 - [`get_product_use_category()`](https://usepa.github.io/ctxR/dev/reference/get_product_use_category.md)
@@ -230,6 +269,10 @@
   : Get Reported Functional Use
 - [`get_reported_functional_use_batch()`](https://usepa.github.io/ctxR/dev/reference/get_reported_functional_use_batch.md)
   : Get reported functional use via batch
+- [`get_single_concentration()`](https://usepa.github.io/ctxR/dev/reference/get_single_concentration.md)
+  : Get single concentration data
+- [`get_single_concentration_batch()`](https://usepa.github.io/ctxR/dev/reference/get_single_concentration_batch.md)
+  : Get single concentration data batch
 - [`get_single_sample_records_by_dtxsid()`](https://usepa.github.io/ctxR/dev/reference/get_single_sample_records_by_dtxsid.md)
   : Get single sample records by DTXSID
 - [`get_single_sample_records_by_dtxsid_batch()`](https://usepa.github.io/ctxR/dev/reference/get_single_sample_records_by_dtxsid_batch.md)
@@ -244,6 +287,8 @@
   : Get skin and eye hazard batch
 - [`get_smiles()`](https://usepa.github.io/ctxR/dev/reference/get_smiles.md)
   : Get Smiles
+- [`get_total_assay_count()`](https://usepa.github.io/ctxR/dev/reference/get_total_assay_count.md)
+  : Get total assay count
 - [`hazard_api_server`](https://usepa.github.io/ctxR/dev/reference/hazard_api_server.md)
   : Hazard API Server url
 - [`showing_key()`](https://usepa.github.io/ctxR/dev/reference/register_ctx_api_key.md)
