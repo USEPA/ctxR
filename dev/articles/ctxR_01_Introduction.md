@@ -23,8 +23,8 @@ resource for environmental
 chemistry](https://link.springer.com/article/10.1186/s13321-017-0247-6),
 the CCD contains information on over 1.2 million chemicals as of May
 2024 and has been cited 612 times according to CrossRef. To learn more
-about the CCD, please visit the page [About
-CCD](https://www.epa.gov/comptox-tools/comptox-chemicals-dashboard-about).
+about the CCD, please visit the page [Resource Hub
+CCD](https://www.epa.gov/comptox-tools/comptox-chemicals-dashboard-resource-hub).
 
 The CCD includes chemical information from many different domains,
 including physicochemical, environmental fate and transport, exposure,
@@ -160,12 +160,11 @@ exploration and retrieval can alleviate these concerns.
 
 ## Introduction to the CTX APIs
 
-Recently, the [US EPA’s Center for Computational Toxicology and Exposure
-(CCTE)](https://www.epa.gov/aboutepa/about-center-computational-toxicology-and-exposure-ccte)
-developed a set of Application Programming Interfaces (APIs) that allows
-programmatic access to the CCD, bypassing the manual steps of the
-web-based batch search workflow. APIs effectively automate the process
-of accessing and downloading the data that populates the CCD.
+Recently, the US EPA developed a set of Application Programming
+Interfaces (APIs) that allows programmatic access to the CCD, bypassing
+the manual steps of the web-based batch search workflow. APIs
+effectively automate the process of accessing and downloading the data
+that populates the CCD.
 
 The [Computational Toxicology and Exposure (CTX)
 APIs](https://www.epa.gov/comptox-tools/computational-toxicology-and-exposure-apis)
