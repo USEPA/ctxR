@@ -1,4 +1,4 @@
-# ctxR 1.1.4
+# ctxR 1.2.0
 
 ## Minor improvements and fixes
 
