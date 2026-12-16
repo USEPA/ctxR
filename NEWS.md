@@ -1,10 +1,32 @@
-# ctxR (development version)
+# ctxR 1.2.0
 
 ## Minor improvements and fixes
 
 * Removed columns no longer returned from API in `get_fate_by_dtxsid_batch()` (#81)
 * Correct endpoints used in experimental and predicted property batch functions (#83)
 * Update columns returned from API in `get_chemical_synonym` and `get_chemical_synonym_batch` functions (#85)
+* Update internal function logic to return data correctly in `get_chemicals_in_list()` (@mahonmb, @tmweigand #89)
+* Update email address hyperlink for API requests (#91)
+* Add citation block to start up message (#94)
+* Update author lines in description (#96)
+* Update data source names and descriptions (#98)
+* Fixed data handling in `get_all_assays()` function (#62, #50)
+
+## New features
+
+* Added functions for the Bioactivity domain CCD endpoints `assay_contains()`, 
+`assay_contains_batch()`, `assay_equal()`, `assay_equal_batch()`, `assay_starts_with()`, 
+`assay_starts_with_batch()`, `get_aed_data()`, `get_aed_data_batch()`, `get_aeid_by_endpoint()`,
+`get_analytical_qc()`, `get_analytical_qc_batch()`, `get_assay_summary_by_gene()`, 
+`get_analytical_summary_by_gene_batch()`, `get_chemicals_by_assay()`, `get_chemicals_by_assay_batch()`,
+`get_predictions_by_dtxsid()`, `get_predictions_by_dtxsid_batch()`, `get_predictions_by_dtxsid_and_model()`,
+`get_predictions_by_dtxsid_and_model_batch()`, `get_single_concentration()`, `get_single_concentration_batch()`,
+`get_total_assay_count()` (#50)
+
+* Updated exposition and example in `ctxR_03_Bioactivity.Rmd` vignette (#50)
+* Removed troublesome URLs in `ctxR_03_Bioactivity.Rmd` vignette (#100)
+* Updated exposition and URLS in `ctxR_01_Introduction.Rmd` and URLs in `ctxR_04_Exposure.Rmd`
+vignette (#100)
 
 # ctxR 1.1.3
 

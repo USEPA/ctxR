@@ -1,256 +1,186 @@
 [
     {
-        "id": 221654,
+        "id": 257528,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "monomers",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257529,
         "dtxsid": "DTXSID7020182",
         "datatype": "Function",
         "docid": 1631119,
-        "doctitle": "4",
-        "docdate": "",
+        "doctitle": "4,4'-Dihydroxy-2,2-diphenylpropane",
+        "docdate": null,
         "reportedfunction": "phenolics",
         "functioncategory": null
     },
     {
-        "id": 221655,
+        "id": 257530,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1784260,
+        "doctitle": "CDR 2020 consumer and commercial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "intermediates",
+        "functioncategory": "Intermediate"
+    },
+    {
+        "id": 257531,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "used as a reactant with formaldehyde, phenol and cresols.",
+        "functioncategory": null
+    },
+    {
+        "id": 257532,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "intermediates",
+        "functioncategory": "Intermediate"
+    },
+    {
+        "id": 257533,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1784260,
+        "doctitle": "CDR 2020 consumer and commercial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "used in blend for vinyl ester resin. composites.",
+        "functioncategory": null
+    },
+    {
+        "id": 257534,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1764686,
+        "doctitle": "CDR 2020 manufacturing and import uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "hydraulic fluids",
+        "functioncategory": "Hydraulic fluids"
+    },
+    {
+        "id": 257535,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "hydraulic fluids",
+        "functioncategory": "Hydraulic fluids"
+    },
+    {
+        "id": 257536,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1784260,
+        "doctitle": "CDR 2020 consumer and commercial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "hydraulic fluids",
+        "functioncategory": "Hydraulic fluids"
+    },
+    {
+        "id": 257537,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1784260,
+        "doctitle": "CDR 2020 consumer and commercial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "paint additives and coating additives not described by other categories",
+        "functioncategory": "Processing aids not otherwise specified"
+    },
+    {
+        "id": 257538,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "paint additives and coating additives not described by other categories",
+        "functioncategory": "Processing aids not otherwise specified"
+    },
+    {
+        "id": 257539,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "adhesives and sealant chemicals",
+        "functioncategory": null
+    },
+    {
+        "id": 257540,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "urethane additive",
+        "functioncategory": null
+    },
+    {
+        "id": 257541,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "lubricating agent",
+        "functioncategory": "Lubricating agent"
+    },
+    {
+        "id": 257542,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1784260,
+        "doctitle": "CDR 2020 consumer and commercial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "lubricating agent",
+        "functioncategory": "Lubricating agent"
+    },
+    {
+        "id": 257543,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "propellants and blowing agents",
+        "functioncategory": "Propellants, non-motive (blowing agents)"
+    },
+    {
+        "id": 257544,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1784260,
+        "doctitle": "CDR 2020 consumer and commercial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "propellants and blowing agents",
+        "functioncategory": "Propellants, non-motive (blowing agents)"
+    },
+    {
+        "id": 257545,
         "dtxsid": "DTXSID7020182",
         "datatype": "Function",
         "docid": 1630343,
         "doctitle": "Octolite 485",
-        "docdate": "",
+        "docdate": null,
         "reportedfunction": "antioxidants>phenolics",
         "functioncategory": "Antioxidant"
     },
     {
-        "id": 221656,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Chemical presence list",
-        "docid": 1371471,
-        "doctitle": "The 25 Chemicals Found in All Nine of the Biosolids Studied",
-        "docdate": "",
-        "reportedfunction": "fire retardant",
-        "functioncategory": "Flame retardant"
-    },
-    {
-        "id": 221657,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Function",
-        "docid": 1514560,
-        "doctitle": "4,4'-isopropylidenediphenol",
-        "docdate": "",
-        "reportedfunction": "not reported",
-        "functioncategory": "No specific technical function"
-    },
-    {
-        "id": 221658,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1550827,
-        "doctitle": "Thin-Set_Epoxy_Terrazzo_Flooring-Master_Terrazzo_Technologies-2017-02-02",
-        "docdate": "february 2, 2017",
-        "reportedfunction": "epoxy hardener",
-        "functioncategory": null
-    },
-    {
-        "id": 221659,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1550827,
-        "doctitle": "Thin-Set_Epoxy_Terrazzo_Flooring-Master_Terrazzo_Technologies-2017-02-02",
-        "docdate": "february 2, 2017",
-        "reportedfunction": "curing agent",
-        "functioncategory": "Hardener"
-    },
-    {
-        "id": 221660,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1550807,
-        "doctitle": "Terroxy_Binder_Resin_Part_B-Terrazzo_and_Marble_Supply-2017-04-13",
-        "docdate": "april 13, 2017",
-        "reportedfunction": "catalyst",
-        "functioncategory": "Catalyst"
-    },
-    {
-        "id": 221661,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1390773,
-        "doctitle": "universal litter and recycling receptacle - 30 gallon with",
-        "docdate": "2016-03-15",
-        "reportedfunction": "monomer, polycarbonate",
-        "functioncategory": "Monomers"
-    },
-    {
-        "id": 221662,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1390728,
-        "doctitle": "triad litter and recycling receptacle",
-        "docdate": "2015-11-17",
-        "reportedfunction": "monomer, polycarbonate",
-        "functioncategory": "Monomers"
-    },
-    {
-        "id": 221663,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1390640,
-        "doctitle": "laticrete supercap moisture vapor control",
-        "docdate": "2016-01-06",
-        "reportedfunction": "hardener",
-        "functioncategory": "Hardener"
-    },
-    {
-        "id": 221664,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389981,
-        "doctitle": "lightweight polymer aluminum reinforced stone panels",
-        "docdate": "2014-03-01",
-        "reportedfunction": "monomer, epichlorohydrin-bisphenol a resin",
-        "functioncategory": "Monomers"
-    },
-    {
-        "id": 221665,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389980,
-        "doctitle": "lightweight honeycomb reinforced stone panels for interior",
-        "docdate": "2014-03-03",
-        "reportedfunction": "monomer, epichlorohydrin-bisphenol a resin",
-        "functioncategory": "Monomers"
-    },
-    {
-        "id": 221666,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389979,
-        "doctitle": "lightweight honeycomb reinforced stone panels for exterior",
-        "docdate": "2014-03-03",
-        "reportedfunction": "monomer, epichlorohydrin-bisphenol a resin",
-        "functioncategory": "Monomers"
-    },
-    {
-        "id": 221667,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389978,
-        "doctitle": "lightweight honeycomb reinforced stone panels",
-        "docdate": "2014-02-20",
-        "reportedfunction": "monomer, epichlorohydrin bisphenol a resin",
-        "functioncategory": "Monomers"
-    },
-    {
-        "id": 221668,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389977,
-        "doctitle": "lightweight fiberglass reinforced stone panels",
-        "docdate": "2014-03-04",
-        "reportedfunction": "monomer, epichlorohydrin-bisphenol a resin",
-        "functioncategory": "Monomers"
-    },
-    {
-        "id": 221669,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389976,
-        "doctitle": "lightweight ceramic backed stone panels",
-        "docdate": "2014-03-04",
-        "reportedfunction": "monomer, epichlorohydrin-bisphenol a resin",
-        "functioncategory": "Monomers"
-    },
-    {
-        "id": 221670,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389969,
-        "doctitle": "levele wall cladding system",
-        "docdate": "2014-03-17",
-        "reportedfunction": "monomer, bisphenol a-epichlorohydrin acrylate",
-        "functioncategory": "Monomers"
-    },
-    {
-        "id": 221671,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389956,
-        "doctitle": "laticrete supercap moisture vapor control",
-        "docdate": "2016-01-06",
-        "reportedfunction": "hardener",
-        "functioncategory": "Hardener"
-    },
-    {
-        "id": 221672,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389947,
-        "doctitle": "laticrete nxttm vapor reduction coating",
-        "docdate": "2016-01-06",
-        "reportedfunction": "hardener",
-        "functioncategory": "Hardener"
-    },
-    {
-        "id": 221673,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389871,
-        "doctitle": "laticrete nxttm vapor reduction coating",
-        "docdate": "2016-01-06",
-        "reportedfunction": "hardener",
-        "functioncategory": "Hardener"
-    },
-    {
-        "id": 221674,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389695,
-        "doctitle": "kerapoxy 410- part b",
-        "docdate": "2015-01-19",
-        "reportedfunction": "resin amide",
-        "functioncategory": null
-    },
-    {
-        "id": 221675,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389481,
-        "doctitle": "halcyon radiant barrier shades",
-        "docdate": "2015-08-25",
-        "reportedfunction": "monomer, polycarbonate",
-        "functioncategory": "Monomers"
-    },
-    {
-        "id": 221676,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389222,
-        "doctitle": "drytek moisture vapor barrier for pigments",
-        "docdate": "2016-04-13",
-        "reportedfunction": "hardener",
-        "functioncategory": "Hardener"
-    },
-    {
-        "id": 221677,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389221,
-        "doctitle": "drytek moisture vapor barrier",
-        "docdate": "2016-01-05",
-        "reportedfunction": "hardener",
-        "functioncategory": "Hardener"
-    },
-    {
-        "id": 221678,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1389212,
-        "doctitle": "drytek moisture vapor barrier",
-        "docdate": "2016-01-05",
-        "reportedfunction": "hardener",
-        "functioncategory": "Hardener"
-    },
-    {
-        "id": 221679,
+        "id": 257546,
         "dtxsid": "DTXSID7020182",
         "datatype": "Chemical presence list",
         "docid": 1497376,
@@ -260,47 +190,77 @@
         "functioncategory": null
     },
     {
-        "id": 221680,
+        "id": 257547,
         "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1388864,
-        "doctitle": "ardex ep 2000 part b",
-        "docdate": "2015-04-22",
-        "reportedfunction": "binder",
-        "functioncategory": "Binder"
+        "datatype": "Function",
+        "docid": 1514560,
+        "doctitle": "4,4'-isopropylidenediphenol",
+        "docdate": null,
+        "reportedfunction": "not reported",
+        "functioncategory": "No specific technical function"
     },
     {
-        "id": 221681,
+        "id": 257548,
         "dtxsid": "DTXSID7020182",
         "datatype": "Composition",
-        "docid": 1388497,
-        "doctitle": "laticrete nxt vapor reduction coating (part a)",
-        "docdate": "2014-04-03",
+        "docid": 1550827,
+        "doctitle": "Thin-Set_Epoxy_Terrazzo_Flooring-Master_Terrazzo_Technologies-2017-02-02",
+        "docdate": "february 2, 2017",
+        "reportedfunction": "curing agent",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257549,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1550807,
+        "doctitle": "Terroxy_Binder_Resin_Part_B-Terrazzo_and_Marble_Supply-2017-04-13",
+        "docdate": "april 13, 2017",
+        "reportedfunction": "catalyst",
+        "functioncategory": "Catalyst"
+    },
+    {
+        "id": 257550,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Chemical presence list",
+        "docid": 1724076,
+        "doctitle": "ESCO food contact materials in rubber",
+        "docdate": null,
+        "reportedfunction": "additive",
+        "functioncategory": "Processing aids not otherwise specified"
+    },
+    {
+        "id": 257551,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Chemical presence list",
+        "docid": 1724075,
+        "doctitle": "ESCO food contact materials in printing inks",
+        "docdate": null,
+        "reportedfunction": "additive",
+        "functioncategory": "Processing aids not otherwise specified"
+    },
+    {
+        "id": 257552,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Chemical presence list",
+        "docid": 1724075,
+        "doctitle": "ESCO food contact materials in printing inks",
+        "docdate": null,
+        "reportedfunction": "monomer",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257553,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1784260,
+        "doctitle": "CDR 2020 consumer and commercial uses 80-05-7",
+        "docdate": null,
         "reportedfunction": "hardener",
         "functioncategory": "Hardener"
     },
     {
-        "id": 221682,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1388496,
-        "doctitle": "laticrete supercap moisture vapor control",
-        "docdate": "2014-04-03",
-        "reportedfunction": "hardener",
-        "functioncategory": "Hardener"
-    },
-    {
-        "id": 221683,
-        "dtxsid": "DTXSID7020182",
-        "datatype": "Composition",
-        "docid": 1388383,
-        "doctitle": "laticrete nxt vapor reduction coating",
-        "docdate": "2014-04-03",
-        "reportedfunction": "hardener",
-        "functioncategory": "Hardener"
-    },
-    {
-        "id": 221684,
+        "id": 257554,
         "dtxsid": "DTXSID7020182",
         "datatype": "Composition",
         "docid": 1388287,
@@ -310,7 +270,217 @@
         "functioncategory": "Hardener"
     },
     {
-        "id": 221685,
+        "id": 257555,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1388497,
+        "doctitle": "laticrete nxt vapor reduction coating (part a)",
+        "docdate": "2014-04-03",
+        "reportedfunction": "hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257556,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1388383,
+        "doctitle": "laticrete nxt vapor reduction coating",
+        "docdate": "2014-04-03",
+        "reportedfunction": "hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257557,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389871,
+        "doctitle": "laticrete nxttm vapor reduction coating",
+        "docdate": "2016-01-06",
+        "reportedfunction": "hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257558,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389947,
+        "doctitle": "laticrete nxttm vapor reduction coating",
+        "docdate": "2016-01-06",
+        "reportedfunction": "hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257559,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389212,
+        "doctitle": "drytek moisture vapor barrier",
+        "docdate": "2016-01-05",
+        "reportedfunction": "hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257560,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1390640,
+        "doctitle": "laticrete supercap moisture vapor control",
+        "docdate": "2016-01-06",
+        "reportedfunction": "hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257561,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389956,
+        "doctitle": "laticrete supercap moisture vapor control",
+        "docdate": "2016-01-06",
+        "reportedfunction": "hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257562,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1388496,
+        "doctitle": "laticrete supercap moisture vapor control",
+        "docdate": "2014-04-03",
+        "reportedfunction": "hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257563,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389221,
+        "doctitle": "drytek moisture vapor barrier",
+        "docdate": "2016-01-05",
+        "reportedfunction": "hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257564,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389222,
+        "doctitle": "drytek moisture vapor barrier for pigments",
+        "docdate": "2016-04-13",
+        "reportedfunction": "hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257565,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257566,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1550827,
+        "doctitle": "Thin-Set_Epoxy_Terrazzo_Flooring-Master_Terrazzo_Technologies-2017-02-02",
+        "docdate": "february 2, 2017",
+        "reportedfunction": "epoxy hardener",
+        "functioncategory": "Hardener"
+    },
+    {
+        "id": 257567,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389969,
+        "doctitle": "levele wall cladding system",
+        "docdate": "2014-03-17",
+        "reportedfunction": "monomer, bisphenol a-epichlorohydrin acrylate",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257568,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "intermediate",
+        "functioncategory": "Intermediate"
+    },
+    {
+        "id": 257569,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1388208,
+        "doctitle": "lightweight honeycomb reinforced stone panels for exterior",
+        "docdate": "2014-03-03",
+        "reportedfunction": "monom er, epichlorohydrin-bisphenol a resin",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257570,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389978,
+        "doctitle": "lightweight honeycomb reinforced stone panels",
+        "docdate": "2014-02-20",
+        "reportedfunction": "monomer, epichlorohydrin bisphenol a resin",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257571,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389481,
+        "doctitle": "halcyon radiant barrier shades",
+        "docdate": "2015-08-25",
+        "reportedfunction": "monomer, polycarbonate",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257572,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1390728,
+        "doctitle": "triad litter and recycling receptacle",
+        "docdate": "2015-11-17",
+        "reportedfunction": "monomer, polycarbonate",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257573,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1390773,
+        "doctitle": "universal litter and recycling receptacle - 30 gallon with",
+        "docdate": "2016-03-15",
+        "reportedfunction": "monomer, polycarbonate",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257574,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1388205,
+        "doctitle": "lightweight ceramic backed stone panels",
+        "docdate": "2014-03-04",
+        "reportedfunction": "monomer, epichlorohydrin-bisphenol a resin",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257575,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389976,
+        "doctitle": "lightweight ceramic backed stone panels",
+        "docdate": "2014-03-04",
+        "reportedfunction": "monomer, epichlorohydrin-bisphenol a resin",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257576,
         "dtxsid": "DTXSID7020182",
         "datatype": "Composition",
         "docid": 1388210,
@@ -320,7 +490,17 @@
         "functioncategory": "Monomers"
     },
     {
-        "id": 221686,
+        "id": 257577,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389981,
+        "doctitle": "lightweight polymer aluminum reinforced stone panels",
+        "docdate": "2014-03-01",
+        "reportedfunction": "monomer, epichlorohydrin-bisphenol a resin",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257578,
         "dtxsid": "DTXSID7020182",
         "datatype": "Composition",
         "docid": 1388209,
@@ -330,17 +510,17 @@
         "functioncategory": "Monomers"
     },
     {
-        "id": 221687,
+        "id": 257579,
         "dtxsid": "DTXSID7020182",
         "datatype": "Composition",
-        "docid": 1388208,
-        "doctitle": "lightweight honeycomb reinforced stone panels for exterior",
-        "docdate": "2014-03-03",
-        "reportedfunction": "monom er, epichlorohydrin-bisphenol a resin",
-        "functioncategory": null
+        "docid": 1389977,
+        "doctitle": "lightweight fiberglass reinforced stone panels",
+        "docdate": "2014-03-04",
+        "reportedfunction": "monomer, epichlorohydrin-bisphenol a resin",
+        "functioncategory": "Monomers"
     },
     {
-        "id": 221688,
+        "id": 257580,
         "dtxsid": "DTXSID7020182",
         "datatype": "Composition",
         "docid": 1388207,
@@ -350,13 +530,63 @@
         "functioncategory": "Monomers"
     },
     {
-        "id": 221689,
+        "id": 257581,
         "dtxsid": "DTXSID7020182",
         "datatype": "Composition",
-        "docid": 1388205,
-        "doctitle": "lightweight ceramic backed stone panels",
-        "docdate": "2014-03-04",
+        "docid": 1389979,
+        "doctitle": "lightweight honeycomb reinforced stone panels for exterior",
+        "docdate": "2014-03-03",
         "reportedfunction": "monomer, epichlorohydrin-bisphenol a resin",
         "functioncategory": "Monomers"
+    },
+    {
+        "id": 257582,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389980,
+        "doctitle": "lightweight honeycomb reinforced stone panels for interior",
+        "docdate": "2014-03-03",
+        "reportedfunction": "monomer, epichlorohydrin-bisphenol a resin",
+        "functioncategory": "Monomers"
+    },
+    {
+        "id": 257583,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Function",
+        "docid": 1779409,
+        "doctitle": "CDR 2020 industrial uses 80-05-7",
+        "docdate": null,
+        "reportedfunction": "Flame retardants",
+        "functioncategory": "Flame retardant"
+    },
+    {
+        "id": 257584,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1388864,
+        "doctitle": "ardex ep 2000 part b",
+        "docdate": "2015-04-22",
+        "reportedfunction": "binder",
+        "functioncategory": "Binder"
+    },
+    {
+        "id": 257585,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Composition",
+        "docid": 1389695,
+        "doctitle": "kerapoxy 410- part b",
+        "docdate": "2015-01-19",
+        "reportedfunction": "resin amide",
+        "functioncategory": null
+    },
+    {
+        "id": 257586,
+        "dtxsid": "DTXSID7020182",
+        "datatype": "Chemical presence list",
+        "docid": 1371471,
+        "doctitle": "The 25 Chemicals Found in All Nine of the Biosolids Studied",
+        "docdate": null,
+        "reportedfunction": "fire retardant",
+        "functioncategory": "Flame retardant"
     }
 ]
