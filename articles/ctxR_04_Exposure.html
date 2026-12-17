@@ -19,7 +19,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">ctxR</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">1.1.3</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">1.2.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -60,9 +60,8 @@
   <main id="main" class="col-md-9"><div class="page-header">
 
       <h1>ctxR: Exposure API</h1>
-                        <h4 data-toc-skip class="author">US EPA’s Center
-for Computational Toxicology and Exposure <a href="mailto:ccte@epa.gov" class="email">ccte@epa.gov</a>
-</h4>
+                        <h4 data-toc-skip class="author">US EPA Office
+of Chemical Safety and Pollution Prevention</h4>
             
       
       <small class="dont-index">Source: <a href="https://github.com/USEPA/ctxR/blob/main/vignettes/ctxR_04_Exposure.Rmd" class="external-link"><code>vignettes/ctxR_04_Exposure.Rmd</code></a></small>
@@ -266,12 +265,12 @@ at what quantities they occur in consumer and industrial products; see
 al. 2018)</a> for more information on CPDat.</p></li>
 <li><p>The data provided by the Functional Use Probability endpoint are
 predictions from EPA’s Quantitative Structure Use Relationship (QSUR)
-models <a href="https://pubs.rsc.org/en/content/articlelanding/2017/gc/c6gc02744j" class="external-link">(Phillips
-et al. 2017)</a>.</p></li>
+models <a href="https://doi.org/10.1039/c6gc02744j" class="external-link">(Phillips et
+al. 2016)</a>.</p></li>
 <li><p>HTTK data are represented by predictions from the <a href="https://CRAN.R-project.org/package=httk" class="external-link"><code>httk</code></a> R
 package, introduced in <a href="https://doi.org/10.18637%2Fjss.v079.i04" class="external-link">(Pearce, R. et
 al. 2017)</a>. These data are particularly relevant for examining <em>in
-vitro</em> to <em>in vitro</em> extrapolation (IVIVE).</p></li>
+vitro</em> to <em>in vivo</em> extrapolation (IVIVE).</p></li>
 <li><p>Exposure estimates are provided via several exposure models,
 including the SEEM models. Information on the SEEM2 model can be found
 at <a href="http://dx.doi.org/10.1021/es503583j" class="external-link">(Wambaugh, J. et
@@ -309,14 +308,15 @@ consumer products which are noted as being developed by EPA). These
 categories have been augmented with additional categories needed to
 describe chemicals in personal care, pharmaceutical, or other commercial
 sectors. The reported function data form the basis for ORD’s QSUR models
-<a href="https://pubs.rsc.org/en/content/articlelanding/2017/GC/C6GC02744J" class="external-link">(Phillips
-et al. 2016)</a>. These models provide the structure-based predictions
-of chemical function available in the Functional Use Probability
-endpoint. Note that these models were developed prior to the OECD
-function categories, so their function categories are not yet aligned
-with the harmonized categories used in the reported data. Updated models
-for the harmonized categories are under development. The associated
-endpoints are organized within the <a href="#functional-use-resource">Functional Use Resource</a>.</p>
+<a href="https://doi.org/10.1039/c6gc02744j" class="external-link">(Phillips et al. 2016)</a>.
+These models provide the structure-based predictions of chemical
+function available in the Functional Use Probability endpoint. Note that
+these models were developed prior to the OECD function categories, so
+their function categories are not yet aligned with the harmonized
+categories used in the reported data. Updated models for the harmonized
+categories are under development. The associated endpoints are organized
+within the <a href="#functional-use-resource">Functional Use
+Resource</a>.</p>
 <p>The R package <code>httk</code> provides users with a variety of
 tools to incorporate toxicokinetics and IVIVE into bioinformatics and
 comes with pre-made models that can be used with specific chemical data.
@@ -386,7 +386,33 @@ functioncategory
 <tbody>
 <tr>
 <td style="text-align:right;">
-221654
+257528
+</td>
+<td style="text-align:left;">
+DTXSID7020182
+</td>
+<td style="text-align:left;">
+Function
+</td>
+<td style="text-align:right;">
+1779409
+</td>
+<td style="text-align:left;">
+CDR 2020 industrial uses 80-05-7
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+monomers
+</td>
+<td style="text-align:left;">
+Monomers
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+257529
 </td>
 <td style="text-align:left;">
 DTXSID7020182
@@ -398,9 +424,10 @@ Function
 1631119
 </td>
 <td style="text-align:left;">
-4
+4,4’-Dihydroxy-2,2-diphenylpropane
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
 phenolics
@@ -411,7 +438,7 @@ NA
 </tr>
 <tr>
 <td style="text-align:right;">
-221655
+257530
 </td>
 <td style="text-align:left;">
 DTXSID7020182
@@ -420,48 +447,24 @@ DTXSID7020182
 Function
 </td>
 <td style="text-align:right;">
-1630343
+1784260
 </td>
 <td style="text-align:left;">
-Octolite 485
+CDR 2020 consumer and commercial uses 80-05-7
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
-antioxidants&gt;phenolics
+intermediates
 </td>
 <td style="text-align:left;">
-Antioxidant
+Intermediate
 </td>
 </tr>
 <tr>
 <td style="text-align:right;">
-221656
-</td>
-<td style="text-align:left;">
-DTXSID7020182
-</td>
-<td style="text-align:left;">
-Chemical presence list
-</td>
-<td style="text-align:right;">
-1371471
-</td>
-<td style="text-align:left;">
-The 25 Chemicals Found in All Nine of the Biosolids Studied
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-fire retardant
-</td>
-<td style="text-align:left;">
-Flame retardant
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-221657
+257531
 </td>
 <td style="text-align:left;">
 DTXSID7020182
@@ -470,41 +473,16 @@ DTXSID7020182
 Function
 </td>
 <td style="text-align:right;">
-1514560
+1779409
 </td>
 <td style="text-align:left;">
-4,4’-isopropylidenediphenol
+CDR 2020 industrial uses 80-05-7
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
-not reported
-</td>
-<td style="text-align:left;">
-No specific technical function
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-221658
-</td>
-<td style="text-align:left;">
-DTXSID7020182
-</td>
-<td style="text-align:left;">
-Composition
-</td>
-<td style="text-align:right;">
-1550827
-</td>
-<td style="text-align:left;">
-Thin-Set_Epoxy_Terrazzo_Flooring-Master_Terrazzo_Technologies-2017-02-02
-</td>
-<td style="text-align:left;">
-february 2, 2017
-</td>
-<td style="text-align:left;">
-epoxy hardener
+used as a reactant with formaldehyde, phenol and cresols.
 </td>
 <td style="text-align:left;">
 NA
@@ -512,28 +490,54 @@ NA
 </tr>
 <tr>
 <td style="text-align:right;">
-221659
+257532
 </td>
 <td style="text-align:left;">
 DTXSID7020182
 </td>
 <td style="text-align:left;">
-Composition
+Function
 </td>
 <td style="text-align:right;">
-1550827
+1779409
 </td>
 <td style="text-align:left;">
-Thin-Set_Epoxy_Terrazzo_Flooring-Master_Terrazzo_Technologies-2017-02-02
+CDR 2020 industrial uses 80-05-7
 </td>
 <td style="text-align:left;">
-february 2, 2017
+NA
 </td>
 <td style="text-align:left;">
-curing agent
+intermediates
 </td>
 <td style="text-align:left;">
-Hardener
+Intermediate
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+257533
+</td>
+<td style="text-align:left;">
+DTXSID7020182
+</td>
+<td style="text-align:left;">
+Function
+</td>
+<td style="text-align:right;">
+1784260
+</td>
+<td style="text-align:left;">
+CDR 2020 consumer and commercial uses 80-05-7
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+used in blend for vinyl ester resin. composites.
+</td>
+<td style="text-align:left;">
+NA
 </td>
 </tr>
 </tbody>
@@ -643,8 +647,8 @@ chemical, but rather a list of all FCs.</p>
 <table class="table">
 <colgroup>
 <col width="0%">
-<col width="4%">
-<col width="95%">
+<col width="5%">
+<col width="93%">
 </colgroup>
 <thead><tr class="header">
 <th align="right">id</th>
@@ -653,52 +657,55 @@ chemical, but rather a list of all FCs.</p>
 </tr></thead>
 <tbody>
 <tr class="odd">
-<td align="right">36</td>
-<td align="left">Deflocculant</td>
-<td align="left">Chemical substance used to fluidize concentrated
-slurries to reduce their bulk viscosity or stickiness in processing or
-handling. See closely related: anti-caking agent.</td>
+<td align="right">1</td>
+<td align="left">Abrasive</td>
+<td align="left">Chemical substance used to abrade, smooth, or polish an
+object. Used to smooth, scour, scrub, clean, wear down, or polish
+surfaces by rubbing against the surface and removing imperfections from
+a surface. May be used in processes such as sputter etching and physical
+dry etching. Also referred to as a grinding agent; usually in the form
+of fine powders of hard substances; e.g., sandstones; pumice; quartz;
+silicates; aluminium oxides; and glass. See closely related: etching
+agent.</td>
 </tr>
 <tr class="even">
-<td align="right">37</td>
-<td align="left">Defoamer</td>
-<td align="left">Chemical substance that controls foam; prevents foam
-from forming; breaks down any foam that does form; and reduces foaming
-from proteins, gases, or nitrogenous materials. Reduces the tendency of
-finished products to generate foam upon shaking or agitation. The
-ability of a material to act as antifoam depends on its tendency to
-concentrate on the surface of existing or forming bubbles and to disrupt
-the continuous films of liquid surrounding them. Used as a process aid
-to improve filtration, dewatering, washing, and drainage of many types
-of suspensions, mixtures, and slurries. Also referred to as an
-antifoaming agent.</td>
-</tr>
-<tr class="odd">
-<td align="right">38</td>
-<td align="left">Degradant/impurity (EPA)</td>
-<td align="left">Chemical substance reported as a degradant, impurity,
-contaminant, etc.</td>
-</tr>
-<tr class="even">
-<td align="right">39</td>
-<td align="left">Dehydrating agent (desiccant)</td>
-<td align="left">Chemical substance used to absorb and remove water from
-gases or liquids to induce or maintain a state of dryness. Substances
-are usually hygroscopic materials. See closely related: humectant;
+<td align="right">2</td>
+<td align="left">Absorbent</td>
+<td align="left">Chemical substance used to retain other substances by
+assimilation. Also referred to as an antisiccative. See closely related:
 adsorbent.</td>
 </tr>
 <tr class="odd">
-<td align="right">40</td>
-<td align="left">Demulsifier</td>
-<td align="left">Chemical substance used to destroy an emulsion or
-prevent its formation.</td>
+<td align="right">3</td>
+<td align="left">Adhesion/cohesion promoter</td>
+<td align="left">Chemical substance, either inorganic or organic,
+natural or synthetic, used to join opposite surfaces to each other; to
+promote bonding between other substances; to promote adhesion of
+surfaces; or to fasten other materials together. Generally applied from
+a solvent solution and allowed to dry on the two facing surfaces. Also
+referred to as glue; paste; coupling agent; gum; adhesive cement;
+bonding agent; inner coating; and anchor coating.</td>
 </tr>
 <tr class="even">
-<td align="right">41</td>
-<td align="left">Density modifier</td>
-<td align="left">Chemical substance that modifies the density of a
-material. Also referred to as density modifying agents. See closely
-related: viscosity modifier; thickening agent.</td>
+<td align="right">4</td>
+<td align="left">Adsorbent</td>
+<td align="left">Chemical substance used to retain other substances by
+accumulation on their surface; Exhibits a large surface area which can
+attract dissolved or finely dispersed substances from another medium.
+See closely related: absorbent; dehydrating agent.</td>
+</tr>
+<tr class="odd">
+<td align="right">5</td>
+<td align="left">Aerating and deaerating agents</td>
+<td align="left">Chemical substance that influences the amount of air or
+gases entrained in a material.</td>
+</tr>
+<tr class="even">
+<td align="right">6</td>
+<td align="left">Alloying element</td>
+<td align="left">Chemical substances that are added to materials/metals
+to modify properties such as strength, hardness, or to facilitate
+treatment.</td>
 </tr>
 </tbody>
 </table>
@@ -781,50 +788,52 @@ component
 <tbody>
 <tr>
 <td style="text-align:right;">
-10934
+141375
 </td>
 <td style="text-align:left;">
 DTXSID7020182
 </td>
 <td style="text-align:right;">
-1098930
+1107836
 </td>
 <td style="text-align:left;">
-EPOLITE 2152 HARDENER
+SRS SURFACE RENEWAL SYSTEM ONE, 82733
 </td>
 <td style="text-align:left;">
-03/09/1992
+01/22/1996
 </td>
 <td style="text-align:left;">
-epolite 2152 hardener
+srs surface renewal system one_ 82733
 </td>
 <td style="text-align:left;">
-Raw materials
+NA
 </td>
 <td style="text-align:left;">
-adhesives
+NA
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
-Manual Batch
+NA
 </td>
 <td style="text-align:left;">
-30
+NA
 </td>
 <td style="text-align:left;">
-45
+NA
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
-percent
+NA
 </td>
 <td style="text-align:right;">
-0.30
+NA
 </td>
 <td style="text-align:right;">
-0.45
+NA
 </td>
 <td style="text-align:right;">
 NA
@@ -833,37 +842,39 @@ NA
 reported
 </td>
 <td style="text-align:left;">
+NA
 </td>
 </tr>
 <tr>
 <td style="text-align:right;">
-12328
+167771
 </td>
 <td style="text-align:left;">
 DTXSID7020182
 </td>
 <td style="text-align:right;">
-1099279
+1115279
 </td>
 <td style="text-align:left;">
-HYSOL KS4008 PART B KB4008, KS4008
+M-O-NC
 </td>
 <td style="text-align:left;">
-02/12/1992
+09/17/1986
 </td>
 <td style="text-align:left;">
-hysol ks4008 part b kb4008_ ks4008
+m-o-nc
 </td>
 <td style="text-align:left;">
-Specialty occupational products
+Industrial products
 </td>
 <td style="text-align:left;">
-aviation
+industrial lubricants
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
-Manual Batch
+Automatic
 </td>
 <td style="text-align:left;">
 1
@@ -872,6 +883,7 @@ Manual Batch
 15
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
 percent
@@ -889,208 +901,48 @@ NA
 reported
 </td>
 <td style="text-align:left;">
+NA
 </td>
 </tr>
 <tr>
 <td style="text-align:right;">
-169768
+184123
 </td>
 <td style="text-align:left;">
 DTXSID7020182
 </td>
 <td style="text-align:right;">
-1153212
+1120161
 </td>
 <td style="text-align:left;">
-PRIMER COATING, EPOXY PART B 09 ID724116
+DER 317
 </td>
 <td style="text-align:left;">
-08/16/1988
+01/01/1985
 </td>
 <td style="text-align:left;">
-primer coating_ epoxy part b 09 id724116
-</td>
-<td style="text-align:left;">
-Home maintenance
-</td>
-<td style="text-align:left;">
-paint/stain and related products
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-Manual Batch
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:left;">
-reported
-</td>
-<td style="text-align:left;">
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-18357
-</td>
-<td style="text-align:left;">
-DTXSID7020182
-</td>
-<td style="text-align:right;">
-1100923
-</td>
-<td style="text-align:left;">
-SCOTCH-WELD EC-3578 B/A PART A STRUCTURAL (SUPDAT)
-</td>
-<td style="text-align:left;">
-08/12/1993
-</td>
-<td style="text-align:left;">
-scotch-weld ec-3578 b/a part a structural (supdat)
-</td>
-<td style="text-align:left;">
-Home maintenance
-</td>
-<td style="text-align:left;">
-adhesives and adhesive removers
-</td>
-<td style="text-align:left;">
-multipurpose adhesive
-</td>
-<td style="text-align:left;">
-Manual Batch
-</td>
-<td style="text-align:left;">
-1
-</td>
-<td style="text-align:left;">
-10
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-percent
-</td>
-<td style="text-align:right;">
-0.01
-</td>
-<td style="text-align:right;">
-0.10
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:left;">
-reported
-</td>
-<td style="text-align:left;">
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-174406
-</td>
-<td style="text-align:left;">
-DTXSID7020182
-</td>
-<td style="text-align:right;">
-1154642
-</td>
-<td style="text-align:left;">
-RP 1250 HARDENER
-</td>
-<td style="text-align:left;">
-12/07/1989
-</td>
-<td style="text-align:left;">
-rp 1250 hardener
-</td>
-<td style="text-align:left;">
-Raw materials
-</td>
-<td style="text-align:left;">
-coatings
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-Manual Batch
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-1.665
-</td>
-<td style="text-align:left;">
-percent
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-0.01665
-</td>
-<td style="text-align:left;">
-reported
-</td>
-<td style="text-align:left;">
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-22439
-</td>
-<td style="text-align:left;">
-DTXSID7020182
-</td>
-<td style="text-align:right;">
-1102189
-</td>
-<td style="text-align:left;">
-CHEMLOK 805 ELASTOMER ADHESIVE, 98050W
-</td>
-<td style="text-align:left;">
-01/28/1993
-</td>
-<td style="text-align:left;">
-chemlok 805 elastomer adhesive_ 98050w
+der 317
 </td>
 <td style="text-align:left;">
 Laboratory supplies
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
-Manual Batch
+Automatic
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
 NA
@@ -1108,6 +960,184 @@ NA
 reported
 </td>
 <td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+184129
+</td>
+<td style="text-align:left;">
+DTXSID7020182
+</td>
+<td style="text-align:right;">
+1120164
+</td>
+<td style="text-align:left;">
+D.E.R.337
+</td>
+<td style="text-align:left;">
+01/01/1985
+</td>
+<td style="text-align:left;">
+d.e.r.337
+</td>
+<td style="text-align:left;">
+Laboratory supplies
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+Automatic
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+reported
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+184131
+</td>
+<td style="text-align:left;">
+DTXSID7020182
+</td>
+<td style="text-align:right;">
+1120165
+</td>
+<td style="text-align:left;">
+D.E.R.341
+</td>
+<td style="text-align:left;">
+01/01/1985
+</td>
+<td style="text-align:left;">
+d.e.r.341
+</td>
+<td style="text-align:left;">
+Laboratory supplies
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+Automatic
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+reported
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+206726
+</td>
+<td style="text-align:left;">
+DTXSID7020182
+</td>
+<td style="text-align:right;">
+1128658
+</td>
+<td style="text-align:left;">
+EPON 826
+</td>
+<td style="text-align:left;">
+01/01/1985
+</td>
+<td style="text-align:left;">
+epon 826
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+reported
+</td>
+<td style="text-align:left;">
+NA
 </td>
 </tr>
 </tbody>
@@ -1124,12 +1154,12 @@ rather a list of all PUCs.</p>
 <code class="sourceCode R"><span><span class="va">exp_prod_data_puc</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_exposure_product_data_puc.html">get_exposure_product_data_puc</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <table class="table">
 <colgroup>
-<col width="2%">
-<col width="6%">
-<col width="7%">
-<col width="14%">
-<col width="14%">
-<col width="54%">
+<col width="0%">
+<col width="1%">
+<col width="11%">
+<col width="1%">
+<col width="1%">
+<col width="82%">
 </colgroup>
 <thead><tr class="header">
 <th align="right">id</th>
@@ -1141,56 +1171,66 @@ rather a list of all PUCs.</p>
 </tr></thead>
 <tbody>
 <tr class="odd">
-<td align="right">254</td>
-<td align="left">Formulation</td>
-<td align="left">Personal care</td>
-<td align="left">sexual wellness</td>
-<td align="left"></td>
-<td align="left">sexual wellness products, including personal
-lubricants</td>
+<td align="right">1</td>
+<td align="left">Article</td>
+<td align="left">Cons. electronics, mech. appliances, and machinery</td>
+<td align="left">NA</td>
+<td align="left">NA</td>
+<td align="left">Including small and large consumer electronics
+appliances (e.g. refrigerator, washing machine, vacuum cleaner,
+computer, phone, smoke detector, electric tools, lamps); includes small
+electronics with direct personal contact such as massagers; excludes
+electronics specifically intended for use by children; excludes
+electronics with direct food contact (e.g. electric blender)</td>
 </tr>
 <tr class="even">
-<td align="right">255</td>
-<td align="left">Formulation</td>
-<td align="left">Personal care</td>
-<td align="left">shaving and hair removal</td>
-<td align="left"></td>
-<td align="left">shaving or hair removal products which do not fit into
-a more refined category</td>
+<td align="right">2</td>
+<td align="left">Article</td>
+<td align="left">Industrial machinery</td>
+<td align="left">NA</td>
+<td align="left">NA</td>
+<td align="left">Large scale stationary industrial machines/tools</td>
 </tr>
 <tr class="odd">
-<td align="right">256</td>
-<td align="left">Formulation</td>
-<td align="left">Personal care</td>
-<td align="left">shaving and hair removal</td>
-<td align="left">aftershave</td>
-<td align="left">products applied to the skin following shaving to
-provide scent, or improve skin characteristics</td>
+<td align="right">3</td>
+<td align="left">Article</td>
+<td align="left">Road vehicles</td>
+<td align="left">NA</td>
+<td align="left">NA</td>
+<td align="left">Road vehicles for passengers and goods (e.g. cars,
+trucks, vans)</td>
 </tr>
 <tr class="even">
-<td align="right">257</td>
-<td align="left">Formulation</td>
-<td align="left">Personal care</td>
-<td align="left">shaving and hair removal</td>
-<td align="left">clipper lubricant/cleaner</td>
-<td align="left">cleaning and lubricating products for hair
-clippers</td>
+<td align="right">4</td>
+<td align="left">Article</td>
+<td align="left">Other vehicles/mass transit</td>
+<td align="left">NA</td>
+<td align="left">NA</td>
+<td align="left">Vehicles beyond standard road vehicles for passengers
+and goods (e.g. planes, trains, boats, <em>not</em> cars, trucks, vans);
+also including mass transit vehicles</td>
 </tr>
 <tr class="odd">
-<td align="right">258</td>
-<td align="left">Formulation</td>
-<td align="left">Personal care</td>
-<td align="left">shaving and hair removal</td>
-<td align="left">depilatory</td>
-<td align="left">products for removal of body or facial hair</td>
+<td align="right">5</td>
+<td align="left">Article</td>
+<td align="left">Construction and building materials</td>
+<td align="left">NA</td>
+<td align="left">NA</td>
+<td align="left">Materials used for construction (e.g. flooring, tile,
+sinks, bathtubs, mirrors, wall materials/drywall, wall-to-wall carpets,
+insulation, playground surfaces); includes semi-permanent fixtures such
+as faucets and light fixtures</td>
 </tr>
 <tr class="even">
-<td align="right">259</td>
-<td align="left">Formulation</td>
-<td align="left">Personal care</td>
-<td align="left">shaving and hair removal</td>
-<td align="left">shaving cream</td>
-<td align="left">shaving creams, foams, balms and soaps</td>
+<td align="right">6</td>
+<td align="left">Article</td>
+<td align="left">Toys and children’s products</td>
+<td align="left">NA</td>
+<td align="left">NA</td>
+<td align="left">Toys and articles intended for use by children (not
+including formulations) (e.g. stuffed toys, blankets, games, baby
+bottles and pacifiers, dolls); includes electronics specifically
+intended for use by children</td>
 </tr>
 </tbody>
 </table>
@@ -1210,14 +1250,14 @@ when available.</p>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">bpa_httk</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_httk_data.html">get_httk_data</a></span><span class="op">(</span>DTXSID <span class="op">=</span> <span class="st">'DTXSID7020182'</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="fu">data.table</span><span class="op">(</span><span class="va">bpa_httk</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="co">#&gt;        id        dtxsid    parameter measuredText measured predictedText</span></span>
-<span><span class="co">#&gt;     &lt;int&gt;        &lt;char&gt;       &lt;char&gt;       &lt;char&gt;    &lt;num&gt;        &lt;char&gt;</span></span>
-<span><span class="co">#&gt; 1: 101171 DTXSID7020182          Css       0.0083   0.0083         1.114</span></span>
-<span><span class="co">#&gt; 2: 101172 DTXSID7020182          Css       0.0083   0.0083        0.5297</span></span>
-<span><span class="co">#&gt; 3: 101173 DTXSID7020182          Css       0.0083   0.0083         1.076</span></span>
-<span><span class="co">#&gt; 4: 101174 DTXSID7020182          Css       0.0083   0.0083        0.5116</span></span>
-<span><span class="co">#&gt; 5: 101175 DTXSID7020182 TK.Half.Life         0.19   0.1900         139.5</span></span>
-<span><span class="co">#&gt; 6: 101176 DTXSID7020182     Days.Css           NA       NA           112</span></span>
+<span><span class="co">#&gt;       id        dtxsid parameter measuredText    measured predictedText</span></span>
+<span><span class="co">#&gt;    &lt;int&gt;        &lt;char&gt;    &lt;char&gt;       &lt;char&gt;       &lt;num&gt;        &lt;char&gt;</span></span>
+<span><span class="co">#&gt; 1:  9167 DTXSID7020182     Clint  24.40491992 24.40491992            NA</span></span>
+<span><span class="co">#&gt; 2:  9168 DTXSID7020182     Clint  19.29333671 19.29333671            NA</span></span>
+<span><span class="co">#&gt; 3:  9169 DTXSID7020182     Clint         22.2 22.20000000            NA</span></span>
+<span><span class="co">#&gt; 4:  9170 DTXSID7020182     Clint         22.2 22.20000000            NA</span></span>
+<span><span class="co">#&gt; 5:  9171 DTXSID7020182       Fup    0.0385423  0.03854230            NA</span></span>
+<span><span class="co">#&gt; 6:  9172 DTXSID7020182       Fup   0.06821704  0.06821704            NA</span></span>
 <span><span class="co">#&gt; 7 variables not shown: [predicted &lt;num&gt;, units &lt;char&gt;, model &lt;char&gt;, reference &lt;char&gt;, percentile &lt;char&gt;, species &lt;char&gt;, dataSourceSpecies &lt;char&gt;]</span></span></code></pre></div>
 </div>
 </div>
@@ -1239,10 +1279,10 @@ referring to specific products (e.g., ingredient list).</p>
 <code class="sourceCode R"><span><span class="va">exp_list_tags</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_exposure_list_presence_tags.html">get_exposure_list_presence_tags</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <table class="table">
 <colgroup>
-<col width="0%">
-<col width="15%">
-<col width="79%">
-<col width="4%">
+<col width="1%">
+<col width="10%">
+<col width="76%">
+<col width="11%">
 </colgroup>
 <thead><tr class="header">
 <th align="right">id</th>
@@ -1252,53 +1292,44 @@ referring to specific products (e.g., ingredient list).</p>
 </tr></thead>
 <tbody>
 <tr class="odd">
-<td align="right">46</td>
-<td align="left">Cleaning products and household care - shoes</td>
-<td align="left">Products related to the care of footwear which do not
-fit into a more refined category</td>
-<td align="left">PUC - formulation</td>
+<td align="right">1</td>
+<td align="left">active_ingredient</td>
+<td align="left">active ingredients in a product</td>
+<td align="left">Modifiers</td>
 </tr>
 <tr class="even">
-<td align="right">47</td>
-<td align="left">Cleaning products and household care - shoes - shoe
-polish or protectant</td>
-<td align="left">products applied to footwear to color, polish, clean,
-or add a protective surface</td>
-<td align="left">PUC - formulation</td>
-</tr>
-<tr class="odd">
-<td align="right">48</td>
-<td align="left">Cons electronics mech appliances and machinery</td>
-<td align="left">Including small and large consumer electronics
-appliances (e.g. refrigerator, washing machine, vacuum cleaner,
-computer, phone, smoke detector, electric tools, lamps); includes small
-electronics with direct personal contact such as massagers; excludes
-electronics specifically intended for use by children; excludes
-electronics with direct food contact (e.g. electric blender)</td>
-<td align="left">PUC - article</td>
-</tr>
-<tr class="even">
-<td align="right">49</td>
-<td align="left">Construction and building materials</td>
-<td align="left">Materials used for construction (e.g. flooring, tile,
-sinks, bathtubs, mirrors, wall materials/drywall, wall-to-wall carpets,
-insulation, playground surfaces); includes semi-permanent fixtures such
-as faucets and light fixtures</td>
-<td align="left">PUC - article</td>
-</tr>
-<tr class="odd">
-<td align="right">50</td>
-<td align="left">consumer_product</td>
-<td align="left">Indicated as related to, or in, consumer products, but
-with no more specific information designating product category</td>
-<td align="left">General use</td>
-</tr>
-<tr class="even">
-<td align="right">51</td>
-<td align="left">cotton</td>
-<td align="left">of or related to the growing of cotton, or processed
-cotton used as a textile for consumer goods</td>
+<td align="right">2</td>
+<td align="left">agricultural</td>
+<td align="left">general term pertaining to agriculture or agricultural
+practices, including the raising and farming of animals and growing of
+crops</td>
 <td align="left">Foods &amp; Agriculture</td>
+</tr>
+<tr class="odd">
+<td align="right">3</td>
+<td align="left">air</td>
+<td align="left">air - media specific to the chemical presence</td>
+<td align="left">Media</td>
+</tr>
+<tr class="even">
+<td align="right">4</td>
+<td align="left">animal_feed</td>
+<td align="left">Includes hay, alfalfa hay, and pastures/rangeland</td>
+<td align="left">Foods &amp; Agriculture</td>
+</tr>
+<tr class="odd">
+<td align="right">5</td>
+<td align="left">animal_products</td>
+<td align="left">Meat, poultry, fish and eggs (includes honey)</td>
+<td align="left">Foods &amp; Agriculture</td>
+</tr>
+<tr class="even">
+<td align="right">6</td>
+<td align="left">applied</td>
+<td align="left">modifier, e.g. for a pesticide applied to a particular
+crop (as compared to a pesticide being detected in that crop or food
+product)</td>
+<td align="left">Modifiers</td>
 </tr>
 </tbody>
 </table>
@@ -1350,7 +1381,42 @@ keywordset
 <tbody>
 <tr>
 <td style="text-align:right;">
-24597
+9996
+</td>
+<td style="text-align:left;">
+DTXSID7020182
+</td>
+<td style="text-align:right;">
+1359540
+</td>
+<td style="text-align:left;">
+Actively Registered AI’s by Common Name
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+California Department of Pesticide Regulation
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+active_ingredient; Pesticides
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+25951
 </td>
 <td style="text-align:left;">
 DTXSID7020182
@@ -1366,6 +1432,7 @@ median concentrations are normalized to organic carbon and are given in
 micorgrams per kilogram of organic carbon (µg/kg OC)
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
 USGS
@@ -1377,6 +1444,7 @@ fire retardant
 Flame retardant
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
 detected; wastewater
@@ -1384,77 +1452,7 @@ detected; wastewater
 </tr>
 <tr>
 <td style="text-align:right;">
-31967
-</td>
-<td style="text-align:left;">
-DTXSID7020182
-</td>
-<td style="text-align:right;">
-1372153
-</td>
-<td style="text-align:left;">
-Emission and evaluation of chemical substances from selected electrical
-and electronic products- Table 2.10
-</td>
-<td style="text-align:left;">
-Table 2.10 Unwanted substances in electric and electronic equipment
-according to the UMP system.
-</td>
-<td style="text-align:left;">
-2003
-</td>
-<td style="text-align:left;">
-Danish Environmental Protection Agency
-</td>
-<td style="text-align:left;">
-NA
-</td>
-<td style="text-align:left;">
-NA
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-Cons electronics mech appliances and machinery; Europe
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-21358
-</td>
-<td style="text-align:left;">
-DTXSID7020182
-</td>
-<td style="text-align:right;">
-1370059
-</td>
-<td style="text-align:left;">
-FDA Cumulative Estimated Daily Intake
-</td>
-<td style="text-align:left;">
-The database lists publicly available cumulative estimated daily intakes
-(CEDIs) for a large number of food contact substances
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-FDA
-</td>
-<td style="text-align:left;">
-NA
-</td>
-<td style="text-align:left;">
-NA
-</td>
-<td style="text-align:left;">
-</td>
-<td style="text-align:left;">
-CEDI
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-28659
+32342
 </td>
 <td style="text-align:left;">
 DTXSID7020182
@@ -1483,6 +1481,7 @@ NA
 NA
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
 drinking_water; Europe; manufacturing; plastic_additive
@@ -1490,7 +1489,7 @@ drinking_water; Europe; manufacturing; plastic_additive
 </tr>
 <tr>
 <td style="text-align:right;">
-43751
+48235
 </td>
 <td style="text-align:left;">
 DTXSID7020182
@@ -1520,6 +1519,7 @@ NA
 NA
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
 Indirect additives food contact (10/2018)
@@ -1527,23 +1527,26 @@ Indirect additives food contact (10/2018)
 </tr>
 <tr>
 <td style="text-align:right;">
-9996
+82714
 </td>
 <td style="text-align:left;">
 DTXSID7020182
 </td>
 <td style="text-align:right;">
-1359540
+1373534
 </td>
 <td style="text-align:left;">
-Actively Registered AI’s by Common Name
+Exposure of children and unborn children to selected chemical substances
+- Table 4.2.5
 </td>
 <td style="text-align:left;">
+Table 4.2.5 Regulation of substances in toys
 </td>
 <td style="text-align:left;">
+Apr-17
 </td>
 <td style="text-align:left;">
-California Department of Pesticide Regulation
+Danish Environmental Protection Agency
 </td>
 <td style="text-align:left;">
 NA
@@ -1552,9 +1555,46 @@ NA
 NA
 </td>
 <td style="text-align:left;">
+NA
 </td>
 <td style="text-align:left;">
-active_ingredient; Pesticides
+Europe; Toys and children’s products
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+82847
+</td>
+<td style="text-align:left;">
+DTXSID7020182
+</td>
+<td style="text-align:right;">
+1373540
+</td>
+<td style="text-align:left;">
+Exposure of children and unborn children to selected chemical substances
+- Table 4.2.3
+</td>
+<td style="text-align:left;">
+Table 4.2.3 Regulation in the food area
+</td>
+<td style="text-align:left;">
+Apr-17
+</td>
+<td style="text-align:left;">
+Danish Environmental Protection Agency
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+Europe; Food contact items
 </td>
 </tr>
 </tbody>
@@ -1623,12 +1663,12 @@ available from the CCD.</p>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="fu">data.table</span><span class="op">(</span><span class="va">caffeine_product_use</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="co">#&gt;       id        dtxsid                displayPuc     pucKind prodCount</span></span>
 <span><span class="co">#&gt;    &lt;int&gt;        &lt;char&gt;                    &lt;char&gt;      &lt;char&gt;     &lt;int&gt;</span></span>
-<span><span class="co">#&gt; 1: 54945 DTXSID0020232 Personal care:acne treatm Formulation         2</span></span>
-<span><span class="co">#&gt; 2: 55118 DTXSID0020232 Personal care:after sun p Formulation        13</span></span>
-<span><span class="co">#&gt; 3: 55433 DTXSID0020232 Personal care:eye care an Formulation       130</span></span>
-<span><span class="co">#&gt; 4: 55438 DTXSID0020232 Personal care:facial clea Formulation       175</span></span>
-<span><span class="co">#&gt; 5: 56864 DTXSID0020232 Food and drug:pharmaceuti Formulation         2</span></span>
-<span><span class="co">#&gt; 6: 57096 DTXSID0020232 Personal care:self-tanner Formulation        19</span></span>
+<span><span class="co">#&gt; 1:  1221 DTXSID0020232 Food and drug:pharmaceuti Formulation         2</span></span>
+<span><span class="co">#&gt; 2: 10532 DTXSID0020232 Personal care:eye care an Formulation         1</span></span>
+<span><span class="co">#&gt; 3: 11109 DTXSID0020232 Personal care:hair stylin Formulation         1</span></span>
+<span><span class="co">#&gt; 4: 18736 DTXSID0020232 Personal care:eye care an Formulation       134</span></span>
+<span><span class="co">#&gt; 5: 22609 DTXSID0020232       Not yet Categorized        &lt;NA&gt;        48</span></span>
+<span><span class="co">#&gt; 6: 25815 DTXSID0020232 Personal care:body hygien Formulation         1</span></span>
 <span><span class="co">#&gt; 4 variables not shown: [genCat &lt;char&gt;, prodfam &lt;char&gt;, prodtype &lt;char&gt;, definition &lt;char&gt;]</span></span></code></pre></div>
 <p>Retrieve production volume data via
 <code><a href="../reference/get_production_volume.html">get_production_volume()</a></code>.</p>
@@ -1673,41 +1713,41 @@ available from the CCD.</p>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="fu">data.table</span><span class="op">(</span><span class="va">bpa_gen_use</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="co">#&gt;       id                keywordset sourceCount        dtxsid</span></span>
 <span><span class="co">#&gt;    &lt;int&gt;                    &lt;char&gt;       &lt;int&gt;        &lt;char&gt;</span></span>
-<span><span class="co">#&gt; 1: 40511 OEHHA Proposition 65 (3/2           1 DTXSID7020182</span></span>
-<span><span class="co">#&gt; 2: 40512 detected, Europe, Toys an           2 DTXSID7020182</span></span>
-<span><span class="co">#&gt; 3: 40513 Europe, nondetect, Other            3 DTXSID7020182</span></span>
-<span><span class="co">#&gt; 4: 40514 detected, Europe, Other d           6 DTXSID7020182</span></span>
-<span><span class="co">#&gt; 5: 40515 artificial_sweat, detecte           2 DTXSID7020182</span></span>
-<span><span class="co">#&gt; 6: 40516 detected, MN Chemical Scr           8 DTXSID7020182</span></span></code></pre></div>
+<span><span class="co">#&gt; 1: 49020    Canada, pharmaceutical           1 DTXSID7020182</span></span>
+<span><span class="co">#&gt; 2: 49021                  children           2 DTXSID7020182</span></span>
+<span><span class="co">#&gt; 3: 49022 Cons electronics mech app           1 DTXSID7020182</span></span>
+<span><span class="co">#&gt; 4: 49023                      CEDI           1 DTXSID7020182</span></span>
+<span><span class="co">#&gt; 5: 49024 Indirect additives food c           1 DTXSID7020182</span></span>
+<span><span class="co">#&gt; 6: 49025 Food contact items, Japan           9 DTXSID7020182</span></span></code></pre></div>
 <p>Retrieve functional use via
 <code><a href="../reference/get_reported_functional_use.html">get_reported_functional_use()</a></code>.</p>
 <div class="sourceCode" id="cb19"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># BPA reported functional use</span></span>
 <span><span class="va">bpa_reported_use</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_reported_functional_use.html">get_reported_functional_use</a></span><span class="op">(</span><span class="st">'DTXSID7020182'</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="fu">data.table</span><span class="op">(</span><span class="va">bpa_reported_use</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="co">#&gt;       id        dtxsid        category             definition</span></span>
-<span><span class="co">#&gt;    &lt;int&gt;        &lt;char&gt;          &lt;char&gt;                 &lt;char&gt;</span></span>
-<span><span class="co">#&gt; 1: 28665 DTXSID7020182        Hardener               hardener</span></span>
-<span><span class="co">#&gt; 2:  3071 DTXSID7020182     Antioxidant antioxidants&gt;phenolics</span></span>
-<span><span class="co">#&gt; 3:  4351 DTXSID7020182          Binder                 binder</span></span>
-<span><span class="co">#&gt; 4:  5717 DTXSID7020182        Catalyst               catalyst</span></span>
-<span><span class="co">#&gt; 5:  9261 DTXSID7020182        Hardener           curing agent</span></span>
-<span><span class="co">#&gt; 6: 14100 DTXSID7020182 Flame retardant         fire retardant</span></span></code></pre></div>
+<span><span class="co">#&gt;       id        dtxsid                  category             definition</span></span>
+<span><span class="co">#&gt;    &lt;int&gt;        &lt;char&gt;                    &lt;char&gt;                 &lt;char&gt;</span></span>
+<span><span class="co">#&gt; 1:  1300 DTXSID7020182 Processing aids not other               additive</span></span>
+<span><span class="co">#&gt; 2:  5448 DTXSID7020182               Antioxidant antioxidants&gt;phenolics</span></span>
+<span><span class="co">#&gt; 3:  6803 DTXSID7020182                    Binder                 binder</span></span>
+<span><span class="co">#&gt; 4:  9033 DTXSID7020182                  Catalyst               catalyst</span></span>
+<span><span class="co">#&gt; 5: 14018 DTXSID7020182                  Hardener           curing agent</span></span>
+<span><span class="co">#&gt; 6: 19210 DTXSID7020182                  Hardener         epoxy hardener</span></span></code></pre></div>
 <p>Retrieve chemical weight fractions via
 <code><a href="../reference/get_chemical_weight_fraction.html">get_chemical_weight_fraction()</a></code>.</p>
 <div class="sourceCode" id="cb20"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># BPA chemical weight fractions</span></span>
 <span><span class="va">bpa_weight_fractions</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_chemical_weight_fraction.html">get_chemical_weight_fraction</a></span><span class="op">(</span><span class="st">'DTXSID7020182'</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="fu">data.table</span><span class="op">(</span><span class="va">bpa_weight_fractions</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="co">#&gt;         id        dtxsid                  prodName          displayPuc pucKind</span></span>
-<span><span class="co">#&gt;      &lt;int&gt;        &lt;char&gt;                    &lt;char&gt;              &lt;char&gt;  &lt;char&gt;</span></span>
-<span><span class="co">#&gt; 1: 1322890 DTXSID7020182     cr-180 hardener_ pt b Not yet Categorized    &lt;NA&gt;</span></span>
-<span><span class="co">#&gt; 2: 1322891 DTXSID7020182       curing agent ta30-b Not yet Categorized    &lt;NA&gt;</span></span>
-<span><span class="co">#&gt; 3: 1322892 DTXSID7020182 cw 1661 cronasphere harde Not yet Categorized    &lt;NA&gt;</span></span>
-<span><span class="co">#&gt; 4: 1322889 DTXSID7020182 concresive 1001 lpl part  Not yet Categorized    &lt;NA&gt;</span></span>
-<span><span class="co">#&gt; 5: 1322811 DTXSID7020182  cat-l-ink 50-407r medium Not yet Categorized    &lt;NA&gt;</span></span>
-<span><span class="co">#&gt; 6: 1322808 DTXSID7020182          3197 steel works Not yet Categorized    &lt;NA&gt;</span></span>
-<span><span class="co">#&gt; 12 variables not shown: [lowerweightfraction &lt;num&gt;, upperweightfraction &lt;num&gt;, weightfractiontype &lt;char&gt;, gencat &lt;char&gt;, prodfam &lt;char&gt;, prod_type &lt;char&gt;, pucDefinition &lt;char&gt;, sourceName &lt;char&gt;, sourceDescription &lt;char&gt;, sourceUrl &lt;char&gt;, ...]</span></span></code></pre></div>
+<span><span class="co">#&gt;         id        dtxsid                  prodName             displayPuc</span></span>
+<span><span class="co">#&gt;      &lt;int&gt;        &lt;char&gt;                    &lt;char&gt;                 &lt;char&gt;</span></span>
+<span><span class="co">#&gt; 1: 1629694 DTXSID7020182 3mtm velvet lexan label m    Not yet Categorized</span></span>
+<span><span class="co">#&gt; 2: 1629695 DTXSID7020182           carboguard 1340 Raw materials:coatings</span></span>
+<span><span class="co">#&gt; 3: 1629696 DTXSID7020182         carbomastic 94 tl Raw materials:coatings</span></span>
+<span><span class="co">#&gt; 4: 1629697 DTXSID7020182         carbomastic 94 mc Raw materials:coatings</span></span>
+<span><span class="co">#&gt; 5: 1629698 DTXSID7020182            carbomastic 94 Raw materials:coatings</span></span>
+<span><span class="co">#&gt; 6: 1629699 DTXSID7020182          carbozinc 608 hb Raw materials:coatings</span></span>
+<span><span class="co">#&gt; 13 variables not shown: [pucKind &lt;char&gt;, lowerweightfraction &lt;num&gt;, upperweightfraction &lt;num&gt;, weightfractiontype &lt;char&gt;, gencat &lt;char&gt;, prodfam &lt;char&gt;, prod_type &lt;char&gt;, pucDefinition &lt;char&gt;, sourceName &lt;char&gt;, sourceDescription &lt;char&gt;, ...]</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level2">
@@ -1751,10 +1791,10 @@ by medium.</p>
 <span><span class="co">#&gt;       &lt;int&gt;                    &lt;char&gt;             &lt;char&gt;          &lt;char&gt;</span></span>
 <span><span class="co">#&gt; 1: 18925051 Chem Theatre              methylphenanthrene DTXSID001025673</span></span>
 <span><span class="co">#&gt; 2: 18926743 Chem Theatre              methylphenanthrene DTXSID001025673</span></span>
-<span><span class="co">#&gt; 3: 18924367 Chem Theatre              methylphenanthrene DTXSID001025673</span></span>
-<span><span class="co">#&gt; 4: 18925501 Chem Theatre              methylphenanthrene DTXSID001025673</span></span>
-<span><span class="co">#&gt; 5: 18925267 Chem Theatre              methylphenanthrene DTXSID001025673</span></span>
-<span><span class="co">#&gt; 6: 18926365 Chem Theatre              methylphenanthrene DTXSID001025673</span></span>
+<span><span class="co">#&gt; 3: 18924709 Chem Theatre              methylphenanthrene DTXSID001025673</span></span>
+<span><span class="co">#&gt; 4: 18926653 Chem Theatre              methylphenanthrene DTXSID001025673</span></span>
+<span><span class="co">#&gt; 5: 18925303 Chem Theatre              methylphenanthrene DTXSID001025673</span></span>
+<span><span class="co">#&gt; 6: 18925267 Chem Theatre              methylphenanthrene DTXSID001025673</span></span>
 <span><span class="co">#&gt; 33 variables not shown: [preferredName &lt;char&gt;, casrn &lt;char&gt;, result &lt;char&gt;, units &lt;char&gt;, cleanedUnits &lt;char&gt;, lod &lt;lgcl&gt;, loq &lt;lgcl&gt;, detectionFlag &lt;lgcl&gt;, resultFlag &lt;lgcl&gt;, detected &lt;int&gt;, ...]</span></span>
 <span></span>
 <span><span class="co"># Data from soil</span></span>
@@ -1781,12 +1821,12 @@ by medium.</p>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="fu">data.table</span><span class="op">(</span><span class="va">caffeine_agg</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="co">#&gt;          id            fullSourceName chemicalName        dtxsid preferredName</span></span>
 <span><span class="co">#&gt;       &lt;int&gt;                    &lt;char&gt;       &lt;char&gt;        &lt;char&gt;        &lt;char&gt;</span></span>
-<span><span class="co">#&gt; 1: 61423179 EPA Discharge Monitoring      Caffeine DTXSID0020232      Caffeine</span></span>
-<span><span class="co">#&gt; 2: 34309226 Information Platform for      Caffeine DTXSID0020232      Caffeine</span></span>
-<span><span class="co">#&gt; 3: 61425076 EPA Discharge Monitoring      Caffeine DTXSID0020232      Caffeine</span></span>
-<span><span class="co">#&gt; 4: 63662830 Comparative Toxicogenomic     Caffeine DTXSID0020232      Caffeine</span></span>
-<span><span class="co">#&gt; 5: 48499404 EPA Discharge Monitoring      Caffeine DTXSID0020232      Caffeine</span></span>
-<span><span class="co">#&gt; 6: 61426047 EPA Discharge Monitoring      Caffeine DTXSID0020232      Caffeine</span></span>
+<span><span class="co">#&gt; 1: 63662830 Comparative Toxicogenomic     Caffeine DTXSID0020232      Caffeine</span></span>
+<span><span class="co">#&gt; 2: 32908670 Information Platform for      Caffeine DTXSID0020232      Caffeine</span></span>
+<span><span class="co">#&gt; 3: 31793825 Information Platform for      Caffeine DTXSID0020232      Caffeine</span></span>
+<span><span class="co">#&gt; 4: 59423937 EPA Discharge Monitoring      Caffeine DTXSID0020232      Caffeine</span></span>
+<span><span class="co">#&gt; 5: 63662823 Comparative Toxicogenomic     Caffeine DTXSID0020232      Caffeine</span></span>
+<span><span class="co">#&gt; 6: 30652058 Information Platform for      Caffeine DTXSID0020232      Caffeine</span></span>
 <span><span class="co">#&gt; 32 variables not shown: [casrn &lt;char&gt;, result &lt;char&gt;, units &lt;char&gt;, cleanedUnits &lt;char&gt;, statistic &lt;char&gt;, sampleSize &lt;char&gt;, lod &lt;lgcl&gt;, loq &lt;char&gt;, numDetects &lt;lgcl&gt;, numNonDetects &lt;char&gt;, ...]</span></span>
 <span></span>
 <span><span class="co"># Data from soil</span></span>

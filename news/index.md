@@ -1,5 +1,74 @@
 # Changelog
 
+## ctxR 1.2.0
+
+CRAN release: 2026-12-17
+
+### Minor improvements and fixes
+
+- Removed columns no longer returned from API in
+  [`get_fate_by_dtxsid_batch()`](https://usepa.github.io/ctxR/reference/get_fate_by_dtxsid_batch.md)
+  ([\#81](https://github.com/USEPA/ctxR/issues/81))
+- Correct endpoints used in experimental and predicted property batch
+  functions ([\#83](https://github.com/USEPA/ctxR/issues/83))
+- Update columns returned from API in `get_chemical_synonym` and
+  `get_chemical_synonym_batch` functions
+  ([\#85](https://github.com/USEPA/ctxR/issues/85))
+- Update internal function logic to return data correctly in
+  [`get_chemicals_in_list()`](https://usepa.github.io/ctxR/reference/get_chemicals_in_list.md)
+  ([@mahonmb](https://github.com/mahonmb),
+  [@tmweigand](https://github.com/tmweigand)
+  [\#89](https://github.com/USEPA/ctxR/issues/89))
+- Update email address hyperlink for API requests
+  ([\#91](https://github.com/USEPA/ctxR/issues/91))
+- Add citation block to start up message
+  ([\#94](https://github.com/USEPA/ctxR/issues/94))
+- Update author lines in description
+  ([\#96](https://github.com/USEPA/ctxR/issues/96))
+- Update data source names and descriptions
+  ([\#98](https://github.com/USEPA/ctxR/issues/98))
+- Fixed data handling in
+  [`get_all_assays()`](https://usepa.github.io/ctxR/reference/get_all_assays.md)
+  function ([\#62](https://github.com/USEPA/ctxR/issues/62),
+  [\#50](https://github.com/USEPA/ctxR/issues/50))
+
+### New features
+
+- Added functions for the Bioactivity domain CCD endpoints
+  [`assay_contains()`](https://usepa.github.io/ctxR/reference/assay_contains.md),
+  [`assay_contains_batch()`](https://usepa.github.io/ctxR/reference/assay_contains_batch.md),
+  [`assay_equal()`](https://usepa.github.io/ctxR/reference/assay_equal.md),
+  [`assay_equal_batch()`](https://usepa.github.io/ctxR/reference/assay_equal_batch.md),
+  [`assay_starts_with()`](https://usepa.github.io/ctxR/reference/assay_starts_with.md),
+  [`assay_starts_with_batch()`](https://usepa.github.io/ctxR/reference/assay_starts_with_batch.md),
+  [`get_aed_data()`](https://usepa.github.io/ctxR/reference/get_aed_data.md),
+  [`get_aed_data_batch()`](https://usepa.github.io/ctxR/reference/get_aed_data_batch.md),
+  [`get_aeid_by_endpoint()`](https://usepa.github.io/ctxR/reference/get_aeid_by_endpoint.md),
+  [`get_analytical_qc()`](https://usepa.github.io/ctxR/reference/get_analytical_qc.md),
+  [`get_analytical_qc_batch()`](https://usepa.github.io/ctxR/reference/get_analytical_qc_batch.md),
+  [`get_assay_summary_by_gene()`](https://usepa.github.io/ctxR/reference/get_assay_summary_by_gene.md),
+  `get_analytical_summary_by_gene_batch()`,
+  [`get_chemicals_by_assay()`](https://usepa.github.io/ctxR/reference/get_chemicals_by_assay.md),
+  [`get_chemicals_by_assay_batch()`](https://usepa.github.io/ctxR/reference/get_chemicals_by_assay_batch.md),
+  [`get_predictions_by_dtxsid()`](https://usepa.github.io/ctxR/reference/get_predictions_by_dtxsid.md),
+  [`get_predictions_by_dtxsid_batch()`](https://usepa.github.io/ctxR/reference/get_predictions_by_dtxsid_batch.md),
+  [`get_predictions_by_dtxsid_and_model()`](https://usepa.github.io/ctxR/reference/get_predictions_by_dtxsid_and_model.md),
+  [`get_predictions_by_dtxsid_and_model_batch()`](https://usepa.github.io/ctxR/reference/get_predictions_by_dtxsid_and_model_batch.md),
+  [`get_single_concentration()`](https://usepa.github.io/ctxR/reference/get_single_concentration.md),
+  [`get_single_concentration_batch()`](https://usepa.github.io/ctxR/reference/get_single_concentration_batch.md),
+  [`get_total_assay_count()`](https://usepa.github.io/ctxR/reference/get_total_assay_count.md)
+  ([\#50](https://github.com/USEPA/ctxR/issues/50))
+
+- Updated exposition and example in `ctxR_03_Bioactivity.Rmd` vignette
+  ([\#50](https://github.com/USEPA/ctxR/issues/50))
+
+- Removed troublesome URLs in `ctxR_03_Bioactivity.Rmd` vignette
+  ([\#100](https://github.com/USEPA/ctxR/issues/100))
+
+- Updated exposition and URLS in `ctxR_01_Introduction.Rmd` and URLs in
+  `ctxR_04_Exposure.Rmd` vignette
+  ([\#100](https://github.com/USEPA/ctxR/issues/100))
+
 ## ctxR 1.1.3
 
 CRAN release: 2025-10-08

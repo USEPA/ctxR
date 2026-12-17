@@ -28,14 +28,13 @@ Throughput Toxicokinetic (HTTK) parameters, and Exposure estimates.
 
 - The data provided by the Functional Use Probability endpoint are
   predictions from EPA’s Quantitative Structure Use Relationship (QSUR)
-  models [(Phillips et
-  al. 2017)](https://pubs.rsc.org/en/content/articlelanding/2017/gc/c6gc02744j).
+  models [(Phillips et al. 2016)](https://doi.org/10.1039/c6gc02744j).
 
 - HTTK data are represented by predictions from the
   [`httk`](https://CRAN.R-project.org/package=httk) R package,
   introduced in [(Pearce, R. et
   al. 2017)](https://doi.org/10.18637%2Fjss.v079.i04). These data are
-  particularly relevant for examining *in vitro* to *in vitro*
+  particularly relevant for examining *in vitro* to *in vivo*
   extrapolation (IVIVE).
 
 - Exposure estimates are provided via several exposure models, including
@@ -82,15 +81,14 @@ consumer products which are noted as being developed by EPA). These
 categories have been augmented with additional categories needed to
 describe chemicals in personal care, pharmaceutical, or other commercial
 sectors. The reported function data form the basis for ORD’s QSUR models
-[(Phillips et
-al. 2016)](https://pubs.rsc.org/en/content/articlelanding/2017/GC/C6GC02744J).
-These models provide the structure-based predictions of chemical
-function available in the Functional Use Probability endpoint. Note that
-these models were developed prior to the OECD function categories, so
-their function categories are not yet aligned with the harmonized
-categories used in the reported data. Updated models for the harmonized
-categories are under development. The associated endpoints are organized
-within the [Functional Use Resource](#functional-use-resource).
+[(Phillips et al. 2016)](https://doi.org/10.1039/c6gc02744j). These
+models provide the structure-based predictions of chemical function
+available in the Functional Use Probability endpoint. Note that these
+models were developed prior to the OECD function categories, so their
+function categories are not yet aligned with the harmonized categories
+used in the reported data. Updated models for the harmonized categories
+are under development. The associated endpoints are organized within the
+[Functional Use Resource](#functional-use-resource).
 
 The R package `httk` provides users with a variety of tools to
 incorporate toxicokinetics and IVIVE into bioinformatics and comes with
@@ -138,12 +136,12 @@ exp_fun_use <- get_exposure_functional_use(DTXSID = 'DTXSID7020182')
 
 | id | dtxsid | datatype | docid | doctitle | docdate | reportedfunction | functioncategory |
 |---:|:---|:---|---:|:---|:---|:---|:---|
-| 221654 | DTXSID7020182 | Function | 1631119 | 4 |  | phenolics | NA |
-| 221655 | DTXSID7020182 | Function | 1630343 | Octolite 485 |  | antioxidants\>phenolics | Antioxidant |
-| 221656 | DTXSID7020182 | Chemical presence list | 1371471 | The 25 Chemicals Found in All Nine of the Biosolids Studied |  | fire retardant | Flame retardant |
-| 221657 | DTXSID7020182 | Function | 1514560 | 4,4’-isopropylidenediphenol |  | not reported | No specific technical function |
-| 221658 | DTXSID7020182 | Composition | 1550827 | Thin-Set_Epoxy_Terrazzo_Flooring-Master_Terrazzo_Technologies-2017-02-02 | february 2, 2017 | epoxy hardener | NA |
-| 221659 | DTXSID7020182 | Composition | 1550827 | Thin-Set_Epoxy_Terrazzo_Flooring-Master_Terrazzo_Technologies-2017-02-02 | february 2, 2017 | curing agent | Hardener |
+| 257528 | DTXSID7020182 | Function | 1779409 | CDR 2020 industrial uses 80-05-7 | NA | monomers | Monomers |
+| 257529 | DTXSID7020182 | Function | 1631119 | 4,4’-Dihydroxy-2,2-diphenylpropane | NA | phenolics | NA |
+| 257530 | DTXSID7020182 | Function | 1784260 | CDR 2020 consumer and commercial uses 80-05-7 | NA | intermediates | Intermediate |
+| 257531 | DTXSID7020182 | Function | 1779409 | CDR 2020 industrial uses 80-05-7 | NA | used as a reactant with formaldehyde, phenol and cresols. | NA |
+| 257532 | DTXSID7020182 | Function | 1779409 | CDR 2020 industrial uses 80-05-7 | NA | intermediates | Intermediate |
+| 257533 | DTXSID7020182 | Function | 1784260 | CDR 2020 consumer and commercial uses 80-05-7 | NA | used in blend for vinyl ester resin. composites. | NA |
 
 ### Functional Use Probability
 
@@ -228,12 +226,12 @@ exp_fun_use_cat <- get_exposure_functional_use_category()
 
 | id | category | definition |
 |---:|:---|:---|
-| 36 | Deflocculant | Chemical substance used to fluidize concentrated slurries to reduce their bulk viscosity or stickiness in processing or handling. See closely related: anti-caking agent. |
-| 37 | Defoamer | Chemical substance that controls foam; prevents foam from forming; breaks down any foam that does form; and reduces foaming from proteins, gases, or nitrogenous materials. Reduces the tendency of finished products to generate foam upon shaking or agitation. The ability of a material to act as antifoam depends on its tendency to concentrate on the surface of existing or forming bubbles and to disrupt the continuous films of liquid surrounding them. Used as a process aid to improve filtration, dewatering, washing, and drainage of many types of suspensions, mixtures, and slurries. Also referred to as an antifoaming agent. |
-| 38 | Degradant/impurity (EPA) | Chemical substance reported as a degradant, impurity, contaminant, etc. |
-| 39 | Dehydrating agent (desiccant) | Chemical substance used to absorb and remove water from gases or liquids to induce or maintain a state of dryness. Substances are usually hygroscopic materials. See closely related: humectant; adsorbent. |
-| 40 | Demulsifier | Chemical substance used to destroy an emulsion or prevent its formation. |
-| 41 | Density modifier | Chemical substance that modifies the density of a material. Also referred to as density modifying agents. See closely related: viscosity modifier; thickening agent. |
+| 1 | Abrasive | Chemical substance used to abrade, smooth, or polish an object. Used to smooth, scour, scrub, clean, wear down, or polish surfaces by rubbing against the surface and removing imperfections from a surface. May be used in processes such as sputter etching and physical dry etching. Also referred to as a grinding agent; usually in the form of fine powders of hard substances; e.g., sandstones; pumice; quartz; silicates; aluminium oxides; and glass. See closely related: etching agent. |
+| 2 | Absorbent | Chemical substance used to retain other substances by assimilation. Also referred to as an antisiccative. See closely related: adsorbent. |
+| 3 | Adhesion/cohesion promoter | Chemical substance, either inorganic or organic, natural or synthetic, used to join opposite surfaces to each other; to promote bonding between other substances; to promote adhesion of surfaces; or to fasten other materials together. Generally applied from a solvent solution and allowed to dry on the two facing surfaces. Also referred to as glue; paste; coupling agent; gum; adhesive cement; bonding agent; inner coating; and anchor coating. |
+| 4 | Adsorbent | Chemical substance used to retain other substances by accumulation on their surface; Exhibits a large surface area which can attract dissolved or finely dispersed substances from another medium. See closely related: absorbent; dehydrating agent. |
+| 5 | Aerating and deaerating agents | Chemical substance that influences the amount of air or gases entrained in a material. |
+| 6 | Alloying element | Chemical substances that are added to materials/metals to modify properties such as strength, hardness, or to facilitate treatment. |
 
 ## Product Data Resource
 
@@ -253,12 +251,12 @@ exp_prod_dat <- get_exposure_product_data(DTXSID = 'DTXSID7020182')
 
 | id | dtxsid | docid | doctitle | docdate | productname | gencat | prodfam | prodtype | classificationmethod | rawmincomp | rawmaxcomp | rawcentralcomp | unittype | lowerweightfraction | upperweightfraction | centralweightfraction | weightfractiontype | component |
 |---:|:---|---:|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|---:|---:|---:|:---|:---|
-| 10934 | DTXSID7020182 | 1098930 | EPOLITE 2152 HARDENER | 03/09/1992 | epolite 2152 hardener | Raw materials | adhesives |  | Manual Batch | 30 | 45 |  | percent | 0.30 | 0.45 | NA | reported |  |
-| 12328 | DTXSID7020182 | 1099279 | HYSOL KS4008 PART B KB4008, KS4008 | 02/12/1992 | hysol ks4008 part b kb4008\_ ks4008 | Specialty occupational products | aviation |  | Manual Batch | 1 | 15 |  | percent | 0.01 | 0.15 | NA | reported |  |
-| 169768 | DTXSID7020182 | 1153212 | PRIMER COATING, EPOXY PART B 09 ID724116 | 08/16/1988 | primer coating\_ epoxy part b 09 id724116 | Home maintenance | paint/stain and related products |  | Manual Batch |  |  |  | NA | NA | NA | NA | reported |  |
-| 18357 | DTXSID7020182 | 1100923 | SCOTCH-WELD EC-3578 B/A PART A STRUCTURAL (SUPDAT) | 08/12/1993 | scotch-weld ec-3578 b/a part a structural (supdat) | Home maintenance | adhesives and adhesive removers | multipurpose adhesive | Manual Batch | 1 | 10 |  | percent | 0.01 | 0.10 | NA | reported |  |
-| 174406 | DTXSID7020182 | 1154642 | RP 1250 HARDENER | 12/07/1989 | rp 1250 hardener | Raw materials | coatings |  | Manual Batch |  |  | 1.665 | percent | NA | NA | 0.01665 | reported |  |
-| 22439 | DTXSID7020182 | 1102189 | CHEMLOK 805 ELASTOMER ADHESIVE, 98050W | 01/28/1993 | chemlok 805 elastomer adhesive\_ 98050w | Laboratory supplies |  |  | Manual Batch |  |  |  | NA | NA | NA | NA | reported |  |
+| 141375 | DTXSID7020182 | 1107836 | SRS SURFACE RENEWAL SYSTEM ONE, 82733 | 01/22/1996 | srs surface renewal system one\_ 82733 | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | reported | NA |
+| 167771 | DTXSID7020182 | 1115279 | M-O-NC | 09/17/1986 | m-o-nc | Industrial products | industrial lubricants | NA | Automatic | 1 | 15 | NA | percent | 0.01 | 0.15 | NA | reported | NA |
+| 184123 | DTXSID7020182 | 1120161 | DER 317 | 01/01/1985 | der 317 | Laboratory supplies | NA | NA | Automatic | NA | NA | NA | NA | NA | NA | NA | reported | NA |
+| 184129 | DTXSID7020182 | 1120164 | D.E.R.337 | 01/01/1985 | d.e.r.337 | Laboratory supplies | NA | NA | Automatic | NA | NA | NA | NA | NA | NA | NA | reported | NA |
+| 184131 | DTXSID7020182 | 1120165 | D.E.R.341 | 01/01/1985 | d.e.r.341 | Laboratory supplies | NA | NA | Automatic | NA | NA | NA | NA | NA | NA | NA | reported | NA |
+| 206726 | DTXSID7020182 | 1128658 | EPON 826 | 01/01/1985 | epon 826 | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | reported | NA |
 
 ### Product Use Category Data
 
@@ -273,12 +271,12 @@ exp_prod_data_puc <- get_exposure_product_data_puc()
 
 | id | kindName | genCat | prodfam | prodtype | definition |
 |---:|:---|:---|:---|:---|:---|
-| 254 | Formulation | Personal care | sexual wellness |  | sexual wellness products, including personal lubricants |
-| 255 | Formulation | Personal care | shaving and hair removal |  | shaving or hair removal products which do not fit into a more refined category |
-| 256 | Formulation | Personal care | shaving and hair removal | aftershave | products applied to the skin following shaving to provide scent, or improve skin characteristics |
-| 257 | Formulation | Personal care | shaving and hair removal | clipper lubricant/cleaner | cleaning and lubricating products for hair clippers |
-| 258 | Formulation | Personal care | shaving and hair removal | depilatory | products for removal of body or facial hair |
-| 259 | Formulation | Personal care | shaving and hair removal | shaving cream | shaving creams, foams, balms and soaps |
+| 1 | Article | Cons. electronics, mech. appliances, and machinery | NA | NA | Including small and large consumer electronics appliances (e.g. refrigerator, washing machine, vacuum cleaner, computer, phone, smoke detector, electric tools, lamps); includes small electronics with direct personal contact such as massagers; excludes electronics specifically intended for use by children; excludes electronics with direct food contact (e.g. electric blender) |
+| 2 | Article | Industrial machinery | NA | NA | Large scale stationary industrial machines/tools |
+| 3 | Article | Road vehicles | NA | NA | Road vehicles for passengers and goods (e.g. cars, trucks, vans) |
+| 4 | Article | Other vehicles/mass transit | NA | NA | Vehicles beyond standard road vehicles for passengers and goods (e.g. planes, trains, boats, *not* cars, trucks, vans); also including mass transit vehicles |
+| 5 | Article | Construction and building materials | NA | NA | Materials used for construction (e.g. flooring, tile, sinks, bathtubs, mirrors, wall materials/drywall, wall-to-wall carpets, insulation, playground surfaces); includes semi-permanent fixtures such as faucets and light fixtures |
+| 6 | Article | Toys and children’s products | NA | NA | Toys and articles intended for use by children (not including formulations) (e.g. stuffed toys, blankets, games, baby bottles and pacifiers, dolls); includes electronics specifically intended for use by children |
 
 ## `httk` Data Resource
 
@@ -293,14 +291,14 @@ available.
 
 bpa_httk <- get_httk_data(DTXSID = 'DTXSID7020182')
 head(data.table(bpa_httk))
-#>        id        dtxsid    parameter measuredText measured predictedText
-#>     <int>        <char>       <char>       <char>    <num>        <char>
-#> 1: 101171 DTXSID7020182          Css       0.0083   0.0083         1.114
-#> 2: 101172 DTXSID7020182          Css       0.0083   0.0083        0.5297
-#> 3: 101173 DTXSID7020182          Css       0.0083   0.0083         1.076
-#> 4: 101174 DTXSID7020182          Css       0.0083   0.0083        0.5116
-#> 5: 101175 DTXSID7020182 TK.Half.Life         0.19   0.1900         139.5
-#> 6: 101176 DTXSID7020182     Days.Css           NA       NA           112
+#>       id        dtxsid parameter measuredText    measured predictedText
+#>    <int>        <char>    <char>       <char>       <num>        <char>
+#> 1:  9167 DTXSID7020182     Clint  24.40491992 24.40491992            NA
+#> 2:  9168 DTXSID7020182     Clint  19.29333671 19.29333671            NA
+#> 3:  9169 DTXSID7020182     Clint         22.2 22.20000000            NA
+#> 4:  9170 DTXSID7020182     Clint         22.2 22.20000000            NA
+#> 5:  9171 DTXSID7020182       Fup    0.0385423  0.03854230            NA
+#> 6:  9172 DTXSID7020182       Fup   0.06821704  0.06821704            NA
 #> 7 variables not shown: [predicted <num>, units <char>, model <char>, reference <char>, percentile <char>, species <char>, dataSourceSpecies <char>]
 ```
 
@@ -326,12 +324,12 @@ exp_list_tags <- get_exposure_list_presence_tags()
 
 | id | tagName | tagDefinition | tagKind |
 |---:|:---|:---|:---|
-| 46 | Cleaning products and household care - shoes | Products related to the care of footwear which do not fit into a more refined category | PUC - formulation |
-| 47 | Cleaning products and household care - shoes - shoe polish or protectant | products applied to footwear to color, polish, clean, or add a protective surface | PUC - formulation |
-| 48 | Cons electronics mech appliances and machinery | Including small and large consumer electronics appliances (e.g. refrigerator, washing machine, vacuum cleaner, computer, phone, smoke detector, electric tools, lamps); includes small electronics with direct personal contact such as massagers; excludes electronics specifically intended for use by children; excludes electronics with direct food contact (e.g. electric blender) | PUC - article |
-| 49 | Construction and building materials | Materials used for construction (e.g. flooring, tile, sinks, bathtubs, mirrors, wall materials/drywall, wall-to-wall carpets, insulation, playground surfaces); includes semi-permanent fixtures such as faucets and light fixtures | PUC - article |
-| 50 | consumer_product | Indicated as related to, or in, consumer products, but with no more specific information designating product category | General use |
-| 51 | cotton | of or related to the growing of cotton, or processed cotton used as a textile for consumer goods | Foods & Agriculture |
+| 1 | active_ingredient | active ingredients in a product | Modifiers |
+| 2 | agricultural | general term pertaining to agriculture or agricultural practices, including the raising and farming of animals and growing of crops | Foods & Agriculture |
+| 3 | air | air - media specific to the chemical presence | Media |
+| 4 | animal_feed | Includes hay, alfalfa hay, and pastures/rangeland | Foods & Agriculture |
+| 5 | animal_products | Meat, poultry, fish and eggs (includes honey) | Foods & Agriculture |
+| 6 | applied | modifier, e.g. for a pesticide applied to a particular crop (as compared to a pesticide being detected in that crop or food product) | Modifiers |
 
 ### List Presence Tag Data
 
@@ -345,12 +343,12 @@ exp_list_tags_dat <- get_exposure_list_presence_tags_by_dtxsid(DTXSID = 'DTXSID7
 
 | id | dtxsid | docid | doctitle | docsubtitle | docdate | organization | reportedfunction | functioncategory | component | keywordset |
 |---:|:---|---:|:---|:---|:---|:---|:---|:---|:---|:---|
-| 24597 | DTXSID7020182 | 1371471 | The 25 Chemicals Found in All Nine of the Biosolids Studied | median concentrations are normalized to organic carbon and are given in micorgrams per kilogram of organic carbon (µg/kg OC) |  | USGS | fire retardant | Flame retardant |  | detected; wastewater |
-| 31967 | DTXSID7020182 | 1372153 | Emission and evaluation of chemical substances from selected electrical and electronic products- Table 2.10 | Table 2.10 Unwanted substances in electric and electronic equipment according to the UMP system. | 2003 | Danish Environmental Protection Agency | NA | NA |  | Cons electronics mech appliances and machinery; Europe |
-| 21358 | DTXSID7020182 | 1370059 | FDA Cumulative Estimated Daily Intake | The database lists publicly available cumulative estimated daily intakes (CEDIs) for a large number of food contact substances |  | FDA | NA | NA |  | CEDI |
-| 28659 | DTXSID7020182 | 1372108 | Annex to the HYDROCHECK procedure for acceptance of Materials in contact with Drinking Water | 1.2 Compounds that may be used in the manufacture of plastics, elastomers and natural and synthetic rubber products | 23 March 2010 | Belgaqua | NA | NA |  | drinking_water; Europe; manufacturing; plastic_additive |
-| 43751 | DTXSID7020182 | 1372213 | Indirect Additives used in Food Contact Substances | FDA authorizes Indirect Food Additives by identity, intended use, and conditions of use; the presence of a substance in this list indicates that only certain intended uses and use conditions are authorized by FDA regulations | 10/4/2018 | FDA | NA | NA |  | Indirect additives food contact (10/2018) |
-| 9996 | DTXSID7020182 | 1359540 | Actively Registered AI’s by Common Name |  |  | California Department of Pesticide Regulation | NA | NA |  | active_ingredient; Pesticides |
+| 9996 | DTXSID7020182 | 1359540 | Actively Registered AI’s by Common Name | NA | NA | California Department of Pesticide Regulation | NA | NA | NA | active_ingredient; Pesticides |
+| 25951 | DTXSID7020182 | 1371471 | The 25 Chemicals Found in All Nine of the Biosolids Studied | median concentrations are normalized to organic carbon and are given in micorgrams per kilogram of organic carbon (µg/kg OC) | NA | USGS | fire retardant | Flame retardant | NA | detected; wastewater |
+| 32342 | DTXSID7020182 | 1372108 | Annex to the HYDROCHECK procedure for acceptance of Materials in contact with Drinking Water | 1.2 Compounds that may be used in the manufacture of plastics, elastomers and natural and synthetic rubber products | 23 March 2010 | Belgaqua | NA | NA | NA | drinking_water; Europe; manufacturing; plastic_additive |
+| 48235 | DTXSID7020182 | 1372213 | Indirect Additives used in Food Contact Substances | FDA authorizes Indirect Food Additives by identity, intended use, and conditions of use; the presence of a substance in this list indicates that only certain intended uses and use conditions are authorized by FDA regulations | 10/4/2018 | FDA | NA | NA | NA | Indirect additives food contact (10/2018) |
+| 82714 | DTXSID7020182 | 1373534 | Exposure of children and unborn children to selected chemical substances - Table 4.2.5 | Table 4.2.5 Regulation of substances in toys | Apr-17 | Danish Environmental Protection Agency | NA | NA | NA | Europe; Toys and children’s products |
+| 82847 | DTXSID7020182 | 1373540 | Exposure of children and unborn children to selected chemical substances - Table 4.2.3 | Table 4.2.3 Regulation in the food area | Apr-17 | Danish Environmental Protection Agency | NA | NA | NA | Europe; Food contact items |
 
 ## Exposure Predictions
 
@@ -417,12 +415,12 @@ caffeine_product_use <- get_product_use_category('DTXSID0020232')
 head(data.table(caffeine_product_use))
 #>       id        dtxsid                displayPuc     pucKind prodCount
 #>    <int>        <char>                    <char>      <char>     <int>
-#> 1: 54945 DTXSID0020232 Personal care:acne treatm Formulation         2
-#> 2: 55118 DTXSID0020232 Personal care:after sun p Formulation        13
-#> 3: 55433 DTXSID0020232 Personal care:eye care an Formulation       130
-#> 4: 55438 DTXSID0020232 Personal care:facial clea Formulation       175
-#> 5: 56864 DTXSID0020232 Food and drug:pharmaceuti Formulation         2
-#> 6: 57096 DTXSID0020232 Personal care:self-tanner Formulation        19
+#> 1:  1221 DTXSID0020232 Food and drug:pharmaceuti Formulation         2
+#> 2: 10532 DTXSID0020232 Personal care:eye care an Formulation         1
+#> 3: 11109 DTXSID0020232 Personal care:hair stylin Formulation         1
+#> 4: 18736 DTXSID0020232 Personal care:eye care an Formulation       134
+#> 5: 22609 DTXSID0020232       Not yet Categorized        <NA>        48
+#> 6: 25815 DTXSID0020232 Personal care:body hygien Formulation         1
 #> 4 variables not shown: [genCat <char>, prodfam <char>, prodtype <char>, definition <char>]
 ```
 
@@ -475,12 +473,12 @@ bpa_gen_use <- get_general_use_keywords('DTXSID7020182')
 head(data.table(bpa_gen_use))
 #>       id                keywordset sourceCount        dtxsid
 #>    <int>                    <char>       <int>        <char>
-#> 1: 40511 OEHHA Proposition 65 (3/2           1 DTXSID7020182
-#> 2: 40512 detected, Europe, Toys an           2 DTXSID7020182
-#> 3: 40513 Europe, nondetect, Other            3 DTXSID7020182
-#> 4: 40514 detected, Europe, Other d           6 DTXSID7020182
-#> 5: 40515 artificial_sweat, detecte           2 DTXSID7020182
-#> 6: 40516 detected, MN Chemical Scr           8 DTXSID7020182
+#> 1: 49020    Canada, pharmaceutical           1 DTXSID7020182
+#> 2: 49021                  children           2 DTXSID7020182
+#> 3: 49022 Cons electronics mech app           1 DTXSID7020182
+#> 4: 49023                      CEDI           1 DTXSID7020182
+#> 5: 49024 Indirect additives food c           1 DTXSID7020182
+#> 6: 49025 Food contact items, Japan           9 DTXSID7020182
 ```
 
 Retrieve functional use via
@@ -491,14 +489,14 @@ Retrieve functional use via
 # BPA reported functional use
 bpa_reported_use <- get_reported_functional_use('DTXSID7020182')
 head(data.table(bpa_reported_use))
-#>       id        dtxsid        category             definition
-#>    <int>        <char>          <char>                 <char>
-#> 1: 28665 DTXSID7020182        Hardener               hardener
-#> 2:  3071 DTXSID7020182     Antioxidant antioxidants>phenolics
-#> 3:  4351 DTXSID7020182          Binder                 binder
-#> 4:  5717 DTXSID7020182        Catalyst               catalyst
-#> 5:  9261 DTXSID7020182        Hardener           curing agent
-#> 6: 14100 DTXSID7020182 Flame retardant         fire retardant
+#>       id        dtxsid                  category             definition
+#>    <int>        <char>                    <char>                 <char>
+#> 1:  1300 DTXSID7020182 Processing aids not other               additive
+#> 2:  5448 DTXSID7020182               Antioxidant antioxidants>phenolics
+#> 3:  6803 DTXSID7020182                    Binder                 binder
+#> 4:  9033 DTXSID7020182                  Catalyst               catalyst
+#> 5: 14018 DTXSID7020182                  Hardener           curing agent
+#> 6: 19210 DTXSID7020182                  Hardener         epoxy hardener
 ```
 
 Retrieve chemical weight fractions via
@@ -509,15 +507,15 @@ Retrieve chemical weight fractions via
 # BPA chemical weight fractions
 bpa_weight_fractions <- get_chemical_weight_fraction('DTXSID7020182')
 head(data.table(bpa_weight_fractions))
-#>         id        dtxsid                  prodName          displayPuc pucKind
-#>      <int>        <char>                    <char>              <char>  <char>
-#> 1: 1322890 DTXSID7020182     cr-180 hardener_ pt b Not yet Categorized    <NA>
-#> 2: 1322891 DTXSID7020182       curing agent ta30-b Not yet Categorized    <NA>
-#> 3: 1322892 DTXSID7020182 cw 1661 cronasphere harde Not yet Categorized    <NA>
-#> 4: 1322889 DTXSID7020182 concresive 1001 lpl part  Not yet Categorized    <NA>
-#> 5: 1322811 DTXSID7020182  cat-l-ink 50-407r medium Not yet Categorized    <NA>
-#> 6: 1322808 DTXSID7020182          3197 steel works Not yet Categorized    <NA>
-#> 12 variables not shown: [lowerweightfraction <num>, upperweightfraction <num>, weightfractiontype <char>, gencat <char>, prodfam <char>, prod_type <char>, pucDefinition <char>, sourceName <char>, sourceDescription <char>, sourceUrl <char>, ...]
+#>         id        dtxsid                  prodName             displayPuc
+#>      <int>        <char>                    <char>                 <char>
+#> 1: 1629694 DTXSID7020182 3mtm velvet lexan label m    Not yet Categorized
+#> 2: 1629695 DTXSID7020182           carboguard 1340 Raw materials:coatings
+#> 3: 1629696 DTXSID7020182         carbomastic 94 tl Raw materials:coatings
+#> 4: 1629697 DTXSID7020182         carbomastic 94 mc Raw materials:coatings
+#> 5: 1629698 DTXSID7020182            carbomastic 94 Raw materials:coatings
+#> 6: 1629699 DTXSID7020182          carbozinc 608 hb Raw materials:coatings
+#> 13 variables not shown: [pucKind <char>, lowerweightfraction <num>, upperweightfraction <num>, weightfractiontype <char>, gencat <char>, prodfam <char>, prod_type <char>, pucDefinition <char>, sourceName <char>, sourceDescription <char>, ...]
 ```
 
 ## Multimedia Database (MMDB)
@@ -563,10 +561,10 @@ head(data.table(methylphenanthrene))
 #>       <int>                    <char>             <char>          <char>
 #> 1: 18925051 Chem Theatre              methylphenanthrene DTXSID001025673
 #> 2: 18926743 Chem Theatre              methylphenanthrene DTXSID001025673
-#> 3: 18924367 Chem Theatre              methylphenanthrene DTXSID001025673
-#> 4: 18925501 Chem Theatre              methylphenanthrene DTXSID001025673
-#> 5: 18925267 Chem Theatre              methylphenanthrene DTXSID001025673
-#> 6: 18926365 Chem Theatre              methylphenanthrene DTXSID001025673
+#> 3: 18924709 Chem Theatre              methylphenanthrene DTXSID001025673
+#> 4: 18926653 Chem Theatre              methylphenanthrene DTXSID001025673
+#> 5: 18925303 Chem Theatre              methylphenanthrene DTXSID001025673
+#> 6: 18925267 Chem Theatre              methylphenanthrene DTXSID001025673
 #> 33 variables not shown: [preferredName <char>, casrn <char>, result <char>, units <char>, cleanedUnits <char>, lod <lgcl>, loq <lgcl>, detectionFlag <lgcl>, resultFlag <lgcl>, detected <int>, ...]
 
 # Data from soil
@@ -595,12 +593,12 @@ caffeine_agg <- get_aggregate_records_by_dtxsid(DTXSID = 'DTXSID0020232')
 head(data.table(caffeine_agg))
 #>          id            fullSourceName chemicalName        dtxsid preferredName
 #>       <int>                    <char>       <char>        <char>        <char>
-#> 1: 61423179 EPA Discharge Monitoring      Caffeine DTXSID0020232      Caffeine
-#> 2: 34309226 Information Platform for      Caffeine DTXSID0020232      Caffeine
-#> 3: 61425076 EPA Discharge Monitoring      Caffeine DTXSID0020232      Caffeine
-#> 4: 63662830 Comparative Toxicogenomic     Caffeine DTXSID0020232      Caffeine
-#> 5: 48499404 EPA Discharge Monitoring      Caffeine DTXSID0020232      Caffeine
-#> 6: 61426047 EPA Discharge Monitoring      Caffeine DTXSID0020232      Caffeine
+#> 1: 63662830 Comparative Toxicogenomic     Caffeine DTXSID0020232      Caffeine
+#> 2: 32908670 Information Platform for      Caffeine DTXSID0020232      Caffeine
+#> 3: 31793825 Information Platform for      Caffeine DTXSID0020232      Caffeine
+#> 4: 59423937 EPA Discharge Monitoring      Caffeine DTXSID0020232      Caffeine
+#> 5: 63662823 Comparative Toxicogenomic     Caffeine DTXSID0020232      Caffeine
+#> 6: 30652058 Information Platform for      Caffeine DTXSID0020232      Caffeine
 #> 32 variables not shown: [casrn <char>, result <char>, units <char>, cleanedUnits <char>, statistic <char>, sampleSize <char>, lod <lgcl>, loq <char>, numDetects <lgcl>, numNonDetects <char>, ...]
 
 # Data from soil

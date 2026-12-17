@@ -6,6 +6,7 @@ Retrieve all assays
 
 ``` r
 get_all_assays(
+  Projection = "assay-all",
   API_key = NULL,
   Server = bioactivity_api_server,
   verbose = FALSE
@@ -13,6 +14,11 @@ get_all_assays(
 ```
 
 ## Arguments
+
+- Projection:
+
+  The format and assay data returned. Allowed values are 'assay-all' and
+  'ccd-assay-list'. The default format is 'assay-all'.
 
 - API_key:
 

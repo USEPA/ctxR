@@ -20,11 +20,11 @@ maintained by the United States Environmental Protection Agency, is
 particularly well-designed and suitable for these purposes. Originally
 introduced in [The CompTox Chemistry Dashboard: a community data
 resource for environmental
-chemistry](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-017-0247-6),
+chemistry](https://link.springer.com/article/10.1186/s13321-017-0247-6),
 the CCD contains information on over 1.2 million chemicals as of May
 2024 and has been cited 612 times according to CrossRef. To learn more
-about the CCD, please visit the page [About
-CCD](https://www.epa.gov/comptox-tools/comptox-chemicals-dashboard-about).
+about the CCD, please visit the page [Resource Hub
+CCD](https://www.epa.gov/comptox-tools/comptox-chemicals-dashboard-resource-hub).
 
 The CCD includes chemical information from many different domains,
 including physicochemical, environmental fate and transport, exposure,
@@ -160,12 +160,11 @@ exploration and retrieval can alleviate these concerns.
 
 ## Introduction to the CTX APIs
 
-Recently, the [US EPA’s Center for Computational Toxicology and Exposure
-(CCTE)](https://www.epa.gov/aboutepa/about-center-computational-toxicology-and-exposure-ccte)
-developed a set of Application Programming Interfaces (APIs) that allows
-programmatic access to the CCD, bypassing the manual steps of the
-web-based batch search workflow. APIs effectively automate the process
-of accessing and downloading the data that populates the CCD.
+Recently, the US EPA developed a set of Application Programming
+Interfaces (APIs) that allows programmatic access to the CCD, bypassing
+the manual steps of the web-based batch search workflow. APIs
+effectively automate the process of accessing and downloading the data
+that populates the CCD.
 
 The [Computational Toxicology and Exposure (CTX)
 APIs](https://www.epa.gov/comptox-tools/computational-toxicology-and-exposure-apis)
@@ -173,7 +172,8 @@ are publicly available at no cost to the user. However, in order to use
 the CTX APIs, users must have a individual API key. The API key uniquely
 identifies the user to the CCD servers and verifies that you have
 permission to access the database. Getting an API key is free, but
-requires contacting the API support team at <ccte_api@epa.gov>.
+requires contacting the API support team at
+[ccte_api@epa.gov](mailto:ccte_api@epa.gov?subject=CTX%20API%20Key%20Request&body=Please%20provide%20the%20following%20information%3A%0A%0AName%3A%0AEmail%3A%0AOrganization%20(optional)%3A%0AOrg%20Type%20(optional)%3A%20(Government%7CIndustry%7CUniversity%7CResearch%7CPrivate)%0AIntended%20Use%20(optional)%3A%0A).
 
 The APIs are organized into sets of “endpoints” by data domains:
 `Chemical`, `Hazard`, and `Bioactivity`. An endpoint provides access to
@@ -201,7 +201,8 @@ information; and so on.
 `Authentication`, found in upper left tab on each web interface page, is
 required to use the APIs. To authenticate themselves in the API web
 interface, the user must input their unique API key. To request an API
-key, please contact the API support team at <ccte_api@epa.gov>.
+key, please contact the API support team at
+[ccte_api@epa.gov](mailto:ccte_api@epa.gov?subject=CTX%20API%20Key%20Request&body=Please%20provide%20the%20following%20information%3A%0A%0AName%3A%0AEmail%3A%0AOrganization%20(optional)%3A%0AOrg%20Type%20(optional)%3A%20(Government%7CIndustry%7CUniversity%7CResearch%7CPrivate)%0AIntended%20Use%20(optional)%3A%0A).
 
 ![Figure 5: API Key
 Authentication](Pictures/CTX_API_Key_authentication.png)
@@ -292,8 +293,10 @@ devtools::install_github("USEPA/ctxR")
 
 As previously described, a user must have an API key to use in order to
 access the CTX APIs. A *FREE* API key can be obtained by emailing the
-[CTX API Admins](mailto:ccte_api@epa.gov). In the example code, the API
-key will be stored as the variable `my_key`.
+[CTX API
+Admins](mailto:ccte_api@epa.gov?subject=CTX%20API%20Key%20Request&body=Please%20provide%20the%20following%20information%3A%0A%0AName%3A%0AEmail%3A%0AOrganization%20(optional)%3A%0AOrg%20Type%20(optional)%3A%20(Government%7CIndustry%7CUniversity%7CResearch%7CPrivate)%0AIntended%20Use%20(optional)%3A%0A).
+In the example code, the API key will be stored as the variable
+`my_key`.
 
 ``` r
 
