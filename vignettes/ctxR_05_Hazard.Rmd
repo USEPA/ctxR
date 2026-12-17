@@ -1,6 +1,6 @@
 ---
 title: "ctxR: Hazard API"
-author: US EPA's Center for Computational Toxicology and Exposure ccte@epa.gov
+author: US EPA Office of Chemical Safety and Pollution Prevention
 output:
   rmarkdown::html_vignette:
     fig_width: 7
@@ -25,9 +25,9 @@ start_vignette("3")
 ```
 
 ```{r setup, echo=FALSE, message=FALSE, warning=FALSE}
-if (!library(ctxR, logical.return = TRUE)){
+#if (!library(ctxR, logical.return = TRUE)){
   devtools::load_all()
-}
+#}
 old_options <- options("width")
 ```
 
@@ -59,7 +59,7 @@ registerS3method(
 
 In this vignette, [CTX Hazard API](https://comptox.epa.gov/ctx-api/docs/hazard.html) will be explored. 
 
-Data for the Hazard API come from the Toxicity Value Database [(ToxValDB)](https://cfpub.epa.gov/si/si_public_record_Report.cfm?dirEntryId=344315&Lab=NCCT). ToxValDB includes data on thousands of chemicals from tens of thousands of records, with an emphasis on quantitative estimates of relevant points-of-departure from in vivo toxicology studies, such as no- and low-observable adverse effect levels, screening levels, reference doses, tolerable daily intake, etc. 
+Data for the Hazard API come from the Toxicity Value Database [(ToxValDB)](https://doi.org/10.23645/epacomptox.20394501.v10) and the Toxicity Reference Database [(ToxRefDB)](https://github.com/USEPA/CompTox-ToxRefDB). ToxValDB is a compilation of information sourced from multiple public datasets, databases and open literature, and includes data on thousands of chemicals from tens of thousands of records, with an emphasis on quantitative estimates of relevant points-of-departure from in vivo toxicology studies, such as NOAELs and LOAELs, screening levels, Reference Doses (RfDs), tolerable daily intakes, etc. ToxRefDB contains in vivo study data from over 6000 guideline or guideline-like studies for over 1000 chemicals.
 
 The Aggregated Computational Toxicology Resource [(ACToR)](https://www.epa.gov/comptox-tools/downloadable-computational-toxicology-data#actor) is currently being integrated into ToxValDB. ACToR, as described in [Judson et al (2008)](https://doi.org/10.1016/j.taap.2007.12.037), was designed to serve as a central location for information on chemical structure ***in vitro*** bioassays, and ***in vivo*** toxicology assays used in various [Computational Toxicology](https://www.epa.gov/comptox-tools) efforts at US EPA.
 
@@ -243,7 +243,7 @@ natadb_genetox_details[, .(DTXSIDs = length(unique(dtxsid))),
                        by = .(assayResult)]
 ```
 
-For CCL4, there are 63 unique chemicals that have a negative assay result, 53 that have a positive result, and 14 that have an equivocal result. For NATADB, there are 139 unique chemicals that have a negative assay result, 129 that have a positive result, and 47 that have an equivocal result. Observe that since there are 71 unique `dtxsid` values with assay results in CCL4 and 153 in NATADB, there are several chemicals that have multiple assay results.
+For CCL4, there are 63 unique chemicals that have a negative assay result, 51 that have a positive result, 14 that have an equivocal result, and 13 that return NA. For NATADB, there are 139 unique chemicals that have a negative assay result, 125 that have a positive result, 45 that have an equivocal result, and 35 that retrun NA. Observe that since there are 71 unique `dtxsid` values with assay results in CCL4 and 153 in NATADB, there are several chemicals that have multiple assay results.
 
 Next, determine the chemicals from each chemical list that are known to have genotoxic effects. For this, examine which chemicals produce at least one positive response in the `assayResult` column.
 
@@ -263,7 +263,7 @@ ccl4_genetox_details[dtxsid == 'DTXSID0020153' & assayResult == 'positive',
                      .(Number_of_assays = .N), by = .(assayType)][order(-Number_of_assays),]
 ```
 
-There were five assays that produced a negative result, 20 that produced a positive result, and one that produced an equivocal result. Of the 22 positive assays, "bacterial reverse mutation assay" and "Ames" are among those that are most numerous, with three each.
+There were five assays that produced a negative result, 20 that produced a positive result, and one that produced an equivocal result. Of the 22 positive assays, "bacterial reverse mutation assay" and "Ames" are among those that are most numerous, with two each.
 
 
 # Conclusion

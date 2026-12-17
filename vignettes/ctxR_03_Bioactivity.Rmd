@@ -1,6 +1,6 @@
 ---
 title: "ctxR: Bioactivity API"
-author: US EPA's Center for Computational Toxicology and Exposure ccte@epa.gov
+author: US EPA Office of Chemical Safety and Pollution Prevention
 output:
   rmarkdown::html_vignette:
     fig_width: 7
@@ -99,6 +99,9 @@ assay <- get_annotation_by_aeid(AEID = "891")
 ```
 
 ```{r, echo=FALSE}
+# invitrodb v4.2 data on Bioactivity API returns bad PubMed links so drop citations column
+assay$citations <-  NULL
+assay$citations_url <- NULL
 knitr::kable(head(assay))%>% 
  kableExtra::kable_styling("striped") %>% 
  kableExtra::scroll_box(width = "100%")
@@ -109,12 +112,13 @@ knitr::kable(head(assay))%>%
 ```{r ctxR annotation by aeid batch, message=FALSE}
 assays <- get_annotation_by_aeid_batch(AEID = c(759,700,891))
 # return is in list form by aeid, convert to table for output
-assays <- data.table::rbindlist(assays)
+assays <- data.table::rbindlist(assays, fill=TRUE)
 ```
 
 ```{r, echo=FALSE}
 # invitrodb v4.2 data on Bioactivity API returns bad PubMed links so drop citations column
 assays$citations <-  NULL
+assays$citations_url <- NULL
 knitr::kable(head(assays))%>%
  kableExtra::kable_styling("striped") %>% 
  kableExtra::scroll_box(width = "100%", height="400px")
@@ -208,7 +212,7 @@ aeid_data_batch <- get_bioactivity_details_batch(AEID = c(759,700,891))
 
 # Conclusion
 
-In this vignette, a variety of functions that access different types of data found in the `Bioactivity` endpoints of the CTX APIs were listed. Users are encouraged to explore the data accessible through these endpoints to get a better understanding of what data is available. Additionally, experienced ToxCast users may find it easier to use the [tcpl R package](https://CRAN.R-project.org/package=tcpl), since it has been integrated ctxR's bioactivity functions and will retrieve API data in a more familiar, 'invitrodb'-like format.
+In this vignette, a variety of functions that access different types of data found in the `Bioactivity` endpoints of the CTX APIs were listed. Users are encouraged to explore the data accessible through these endpoints to get a better understanding of what data is available. Not all functions that wrap these endpoints have been listed here with examples, so the user may explore these either through the R package documentation or the CTX APIs `Bioactivity` endpoint documentation. Additionally, experienced ToxCast users may find it easier to use the [tcpl R package](https://CRAN.R-project.org/package=tcpl), since it has been integrated ctxR's bioactivity functions and will retrieve API data in a more familiar, 'invitrodb'-like format.
 
 ```{r breakdown, echo = FALSE, results = 'hide'}
 # This chunk will be hidden in the final product. It serves to undo defining the

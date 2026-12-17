@@ -1,13 +1,13 @@
 structure(list(url = "https://comptox.epa.gov/ctx-api/chemical/file/mol/search/by-dtxsid/", 
-    status_code = 404L, headers = structure(list(date = "Tue, 30 Sep 2025 14:32:52 GMT", 
+    status_code = 404L, headers = structure(list(date = "Mon, 14 Dec 2026 19:51:22 GMT", 
         server = "Apache", `strict-transport-security` = "max-age=63072000; includeSubDomains; preload“", 
-        vary = "Origin,Access-Control-Request-Method,Access-Control-Request-Headers", 
+        `access-control-allow-origin` = "*", vary = "Origin,Access-Control-Request-Method,Access-Control-Request-Headers", 
         `cache-control` = "max-age=0, must-revalidate, no-transform", 
         `content-type` = "application/problem+json", `transfer-encoding` = "chunked"), class = c("insensitive", 
     "list")), all_headers = list(list(status = 404L, version = "HTTP/1.1", 
-        headers = structure(list(date = "Tue, 30 Sep 2025 14:32:52 GMT", 
+        headers = structure(list(date = "Mon, 14 Dec 2026 19:51:22 GMT", 
             server = "Apache", `strict-transport-security` = "max-age=63072000; includeSubDomains; preload“", 
-            vary = "Origin,Access-Control-Request-Method,Access-Control-Request-Headers", 
+            `access-control-allow-origin` = "*", vary = "Origin,Access-Control-Request-Method,Access-Control-Request-Headers", 
             `cache-control` = "max-age=0, must-revalidate, no-transform", 
             `content-type` = "application/problem+json", `transfer-encoding` = "chunked"), class = c("insensitive", 
         "list")))), cookies = structure(list(domain = logical(0), 
@@ -34,7 +34,7 @@ structure(list(url = "https://comptox.epa.gov/ctx-api/chemical/file/mol/search/b
     0x2f, 0x66, 0x69, 0x6c, 0x65, 0x2f, 0x6d, 0x6f, 0x6c, 0x2f, 
     0x73, 0x65, 0x61, 0x72, 0x63, 0x68, 0x2f, 0x62, 0x79, 0x2d, 
     0x64, 0x74, 0x78, 0x73, 0x69, 0x64, 0x2f, 0x22, 0x0a, 0x7d
-    )), date = structure(1759242772, class = c("POSIXct", "POSIXt"
-    ), tzone = "GMT"), times = c(redirect = 0, namelookup = 3.8e-05, 
-    connect = 0, pretransfer = 0.000163, starttransfer = 0.034951, 
-    total = 0.034983)), class = "response")
+    )), date = structure(1797277882, class = c("POSIXct", "POSIXt"
+    ), tzone = "GMT"), times = c(redirect = 0, namelookup = 2.7e-05, 
+    connect = 0, pretransfer = 0.000224, starttransfer = 0.04056, 
+    total = 0.040605)), class = "response")

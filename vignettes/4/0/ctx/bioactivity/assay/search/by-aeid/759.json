@@ -1,11 +1,11 @@
 [
     {
         "aeid": 759,
+        "assayList": null,
         "assayName": "TOX21_AR_BLA_Agonist",
         "assayComponentName": "TOX21_AR_BLA_Agonist_ch1",
         "assayComponentEndpointName": "TOX21_AR_BLA_Agonist_ch1",
         "assayComponentEndpointDesc": "Data from the assay component TOX21_AR_BLA_Agonist_ch1 was analyzed into 1 assay endpoint. This assay endpoint, TOX21_AR_BLA_Agonist_ch1, was analyzed in the positive analysis fitting direction relative to DMSO as the negative control and baseline of activity. Using a type of inducible reporter, loss-of-signal activity can be used to understand changes in the reporter gene as they relate to the gene AR. Furthermore, this assay endpoint can be referred to as a secondary readout, because this assay has produced multiple assay endpoints where this one serves as artifact detection function.",
-        "assayList": null,
         "assayFunctionType": "substrate",
         "normalizedDataType": "percent_activity",
         "burstAssay": 0,
@@ -23,9 +23,9 @@
         "assayDesignType": "background reporter",
         "assayDesignTypeSub": "artifact detection",
         "biologicalProcessTarget": "regulation of transcription factor activity",
-        "detectionTechnologyType": "Fluorescence",
-        "detectionTechnologyTypeSub": "Fluorescence intensity",
-        "detectionTechnology": "GAL4 b-lactamase reporter gene",
+        "detectionTechnologyType": "fluorescence",
+        "detectionTechnologyTypeSub": "fluorescence intensity",
+        "detectionTechnology": "GeneBLAzer beta-lactamase reporterÂ gene",
         "keyAssayReagentType": "substrate",
         "keyAssayReagent": "CCF4-AM",
         "technologicalTargetType": "protein",
@@ -48,8 +48,8 @@
         "dilutionSolventPercentMax": 0.5,
         "asid": 7,
         "assaySourceName": "TOX21",
-        "assaySourceLongName": "Tox21/NCGC",
-        "assaySourceDesc": "Tox21 is an interagency agreement between the NIH, NTP, FDA and EPA. NIH Chemical Genomics Center (NCGC) is the primary screening facility running ultra high-throughput screening assays across a large interagency-developed chemical library.",
+        "assaySourceLongName": "Toxicology in the 21st Century federal research collaboration",
+        "assaySourceDesc": "The Toxicology in the 21st Century (Tox21) program aims to develop better toxicity assessment methods to quickly and efficiently test whether certain chemical compounds have the potential to disrupt processes in the human body that may lead to negative health effects. The Tox21 consortium is a federal collaboration between EPA, the National Toxicology Program (NTP) headquartered at the National Institute of Environmental Health Sciences (NIEHS), the National Center for Advancing Translational Sciences (NCATS) and the Food and Drug Administration (FDA). The NIH Chemical Genomics Center (NCGC) is the primary screening facility running ultra high-throughput screening assays across a large interagency-developed chemical library, often referred to as the Tox21 10K Library.",
         "gene": null,
         "citations": [
             {
@@ -59,9 +59,9 @@
                 "title": "Chemical genomics profiling of environmental chemical modulation of human nuclear receptors",
                 "author": "Huang R, Xia M, Cho MH, Sakamuru S, Shinn P, Houck KA, Dix DJ, Judson RS, Witt KL, Kavlock RJ, Tice RR, Austin CP",
                 "citation": "Huang R, Xia M, Cho MH, Sakamuru S, Shinn P, Houck KA, Dix DJ, Judson RS, Witt KL, Kavlock RJ, Tice RR, Austin CP. Chemical genomics profiling of environmental chemical modulation of human nuclear receptors. Environ Health Perspect. 2011 Aug;119(8):1142-8. doi: 10.1289/ehp.1002952. Epub 2011 May 4. PubMed PMID: 21543282; PubMed Central PMCID: PMC3237348.",
-                "otherId": "0",
+                "otherId": "NA",
                 "citationId": 221,
-                "otherSource": ""
+                "otherSource": "NA"
             },
             {
                 "doi": "10.1021/acs.chemrestox.6b00347",
@@ -70,9 +70,9 @@
                 "title": "Development and Validation of a Computational Model for Androgen Receptor Activity",
                 "author": "Kleinstreuer NC, Ceger P, Watt ED, Martin M, Houck K, Browne P, Thomas RS, Casey WM, Dix DJ, Allen D, Sakamuru S, Xia M, Huang R, Judson R",
                 "citation": "Kleinstreuer NC, Ceger P, Watt ED, Martin M, Houck K, Browne P, Thomas RS, Casey WM, Dix DJ, Allen D, Sakamuru S, Xia M, Huang R, Judson R. Development and Validation of a Computational Model for Androgen Receptor Activity. Chem Res Toxicol. 2017 Apr 17;30(4):946-964. doi: 10.1021/acs.chemrestox.6b00347. Epub 2016 Dec 9. PMID: 27933809; PMCID: PMC5396026.",
-                "otherId": "0",
+                "otherId": "NA",
                 "citationId": 266,
-                "otherSource": ""
+                "otherSource": "NA"
             }
         ]
     }

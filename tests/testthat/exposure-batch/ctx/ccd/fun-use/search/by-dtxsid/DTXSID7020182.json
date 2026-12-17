@@ -1,68 +1,140 @@
 [
     {
-        "id": 28665,
+        "id": 1300,
         "dtxsid": "DTXSID7020182",
-        "category": "Hardener",
-        "definition": "hardener"
+        "category": "Processing aids not otherwise specified",
+        "definition": "additive"
     },
     {
-        "id": 3071,
+        "id": 5448,
         "dtxsid": "DTXSID7020182",
         "category": "Antioxidant",
         "definition": "antioxidants>phenolics"
     },
     {
-        "id": 4351,
+        "id": 6803,
         "dtxsid": "DTXSID7020182",
         "category": "Binder",
         "definition": "binder"
     },
     {
-        "id": 5717,
+        "id": 9033,
         "dtxsid": "DTXSID7020182",
         "category": "Catalyst",
         "definition": "catalyst"
     },
     {
-        "id": 9261,
+        "id": 14018,
         "dtxsid": "DTXSID7020182",
         "category": "Hardener",
         "definition": "curing agent"
     },
     {
-        "id": 14100,
+        "id": 19210,
+        "dtxsid": "DTXSID7020182",
+        "category": "Hardener",
+        "definition": "epoxy hardener"
+    },
+    {
+        "id": 20725,
         "dtxsid": "DTXSID7020182",
         "category": "Flame retardant",
         "definition": "fire retardant"
     },
     {
-        "id": 31944,
+        "id": 21023,
+        "dtxsid": "DTXSID7020182",
+        "category": "Flame retardant",
+        "definition": "Flame retardants"
+    },
+    {
+        "id": 36961,
+        "dtxsid": "DTXSID7020182",
+        "category": "Hardener",
+        "definition": "hardener"
+    },
+    {
+        "id": 38344,
+        "dtxsid": "DTXSID7020182",
+        "category": "Hydraulic fluids",
+        "definition": "hydraulic fluids"
+    },
+    {
+        "id": 39480,
+        "dtxsid": "DTXSID7020182",
+        "category": "Intermediate",
+        "definition": "intermediate"
+    },
+    {
+        "id": 41167,
+        "dtxsid": "DTXSID7020182",
+        "category": "Intermediate",
+        "definition": "intermediates"
+    },
+    {
+        "id": 44361,
+        "dtxsid": "DTXSID7020182",
+        "category": "Lubricating agent",
+        "definition": "lubricating agent"
+    },
+    {
+        "id": 45825,
+        "dtxsid": "DTXSID7020182",
+        "category": "Monomers",
+        "definition": "monom er, epichlorohydrin-bisphenol a resin"
+    },
+    {
+        "id": 45875,
+        "dtxsid": "DTXSID7020182",
+        "category": "Monomers",
+        "definition": "monomer"
+    },
+    {
+        "id": 46196,
         "dtxsid": "DTXSID7020182",
         "category": "Monomers",
         "definition": "monomer, bisphenol a-epichlorohydrin acrylate"
     },
     {
-        "id": 31947,
+        "id": 46199,
         "dtxsid": "DTXSID7020182",
         "category": "Monomers",
         "definition": "monomer, epichlorohydrin bisphenol a resin"
     },
     {
-        "id": 31949,
+        "id": 46201,
         "dtxsid": "DTXSID7020182",
         "category": "Monomers",
         "definition": "monomer, epichlorohydrin-bisphenol a resin"
     },
     {
-        "id": 31968,
+        "id": 46220,
         "dtxsid": "DTXSID7020182",
         "category": "Monomers",
         "definition": "monomer, polycarbonate"
     },
     {
-        "id": 32323,
+        "id": 46275,
+        "dtxsid": "DTXSID7020182",
+        "category": "Monomers",
+        "definition": "monomers"
+    },
+    {
+        "id": 46884,
         "dtxsid": "DTXSID7020182",
         "category": "No specific technical function",
         "definition": "not reported"
+    },
+    {
+        "id": 49012,
+        "dtxsid": "DTXSID7020182",
+        "category": "Processing aids not otherwise specified",
+        "definition": "paint additives and coating additives not described by other categories"
+    },
+    {
+        "id": 58369,
+        "dtxsid": "DTXSID7020182",
+        "category": "Propellants, non-motive (blowing agents)",
+        "definition": "propellants and blowing agents"
     }
 ]
