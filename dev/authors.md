@@ -20,7 +20,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/USEPA/ctxR/blob/dev/inst/CITATION)
+[`inst/CITATION`](https://github.com/USEPA/ctxR/blob/v1.2.0/inst/CITATION)
 
 Kruse PM, Ring CL, Paul Friedman K, Feshuk M, Brown J, Thunes C, Rashid
 A (2025). ctxR: Utilities for interacting with the CTX APIs. NAM

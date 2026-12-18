@@ -2,6 +2,8 @@
 
 ## ctxR 1.2.0
 
+CRAN release: 2026-12-17
+
 ### Minor improvements and fixes
 
 - Removed columns no longer returned from API in
